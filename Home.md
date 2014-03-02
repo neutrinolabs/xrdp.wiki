@@ -1,4 +1,5 @@
 Welcome to the xrdp wiki!!
 
-o [xrdp unchained](https://github.com/neutrinolabs/xrdp/wiki/xrdp-unchained) <br>
-o [Keyboard notes] (https://github.com/neutrinolabs/xrdp/wiki/Keyboard-notes)
+* [xrdp unchained](https://github.com/neutrinolabs/xrdp/wiki/xrdp-unchained) <br>
+* [Keyboard notes] (https://github.com/neutrinolabs/xrdp/wiki/Keyboard-notes) <br>
+* [Building on CentOS] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-CentOS)
