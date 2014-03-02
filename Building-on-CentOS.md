@@ -4,12 +4,12 @@ Pre-requisites
 yum update<br>
 yum install finger cmake patch gcc make autoconf libtool automake pkgconfig openssl-devel gettext file \  <br>
 yum install pam-devel libX11-devel libXfixes-devel libjpeg-devel \ <br>
-yum install flex bison gcc-c++ libxslt perl-libxml-perl xorg-x11-font-utils \ <br>
+yum install flex bison gcc-c++ libxslt perl-libxml-perl xorg-x11-font-utils
 </code>
 
 
-git<br>
-----<br>
+git
+------
 if 'yum install git' fails<br>
 wget http://git-core.googlecode.com/files/git-1.8.0.2.tar.gz<br>
 tar -zxvf git-1.8.0.2.tar.gz<br>
