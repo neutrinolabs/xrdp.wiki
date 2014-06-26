@@ -1,0 +1,1 @@
+![XRDP Architecture](http://oi41.tinypic.com/1zo9nwi.jpg)
