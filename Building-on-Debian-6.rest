@@ -1,0 +1,45 @@
+# install Debian 6
+
+# as root
+apt-get update
+apt-get upgrade
+reboot
+
+apt-get install git autoconf libtool pkg-config gcc g++ make
+apt-get install libssl-dev libpam0g-dev libjpeg-dev libx11-dev libxfixes-dev
+apt-get install flex bison libxml2-dev intltool xsltproc xutils-dev python-libxml2 g++ xutils
+
+reboot
+
+cd
+mkdir git
+cd git
+
+mkdir freerdp
+cd freerdp
+
+git clone git://github.com/FreeRDP/xrdp.git
+
+#xrdp server building
+cd xrdp
+./bootstrap
+./configure --enable-jpeg
+make
+make install
+
+#X11rdp building
+cd xorg
+cd X11R7.6
+./buildx.sh /opt/X11rdp
+# create the symbolic link for sesman
+ln -s /opt/X11rdp/bin/X11rdp /usr/local/bin/X11rdp
+
+
+# start on boot
+
+cp /etc/xrdp/xrdp.sh /etc/init.d/
+
+update-rc.d xrdp.sh defaults
+reboot
+
+ 
