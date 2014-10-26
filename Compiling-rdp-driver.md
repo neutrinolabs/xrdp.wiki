@@ -1,0 +1,22 @@
+The rdp driver is a module to be used with the xorg install from linux. You don't have to recompile the whole X11R6 install it next your system along X11rdp, but instead, install the rdp driver onto the system, next to other drivers.
+
+# Driver compilation 
+In the base directory from xrdp:
+```shell
+ cd xorg/server
+ ./bootstrap
+ ./configure
+ make
+ sudo make install
+```
+
+You'll get new files into the xorg install:
+ 
+  * /usr/lib/xorg/modules/input/xrdpkeyb_drv.so
+  * /usr/lib/xorg/modules/input/xrdpmouse_drv.so
+  * /usr/lib/xorg/modules/drivers/xrdpdev_drv.so
+  * /usr/lib/xorg/modules/libxorgxrdp.so
+
+
+# Usage
+Use the "Session manager" entry in xrdp chooser at connection. The main difference is the ''code=20'' which make usage of Xorg driver instead of X11rdp
