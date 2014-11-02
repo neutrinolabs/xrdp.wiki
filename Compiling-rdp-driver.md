@@ -16,6 +16,7 @@ You'll get new files into the xorg install:
   * /usr/lib/xorg/modules/input/xrdpmouse_drv.so
   * /usr/lib/xorg/modules/drivers/xrdpdev_drv.so
   * /usr/lib/xorg/modules/libxorgxrdp.so
+  * /etc/X11/xrdp/xorg.conf
 
 
 # Usage
