@@ -1,4 +1,4 @@
-The rdp driver is a module to be used with the xorg install from linux. You don't have to recompile the whole X11R6 install it next your system along X11rdp, but instead, install the rdp driver onto the system, next to other drivers.
+The rdp driver is a module to be used with the Xorg install from your distribution. You don't have to recompile the whole X11R6 install it with X11rdp on  your system, but instead, install the rdp driver onto the system, next to other drivers.
 
 # Driver compilation 
 In the base directory from xrdp:
