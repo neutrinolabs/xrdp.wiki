@@ -1,6 +1,6 @@
 Hello,
 
-xrdp is now supports TLS security layer connections from RDP clients.<BR>
+xrdp is now accepts TLS security layer connections from RDP clients.<BR>
 in order to use TLS in xrdp server, you will need:<br>
 
 1. an x509 certificate and a private key.<br>
