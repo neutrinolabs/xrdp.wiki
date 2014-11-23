@@ -38,5 +38,5 @@
 
 * Start xrdp on boot
    cp /etc/xrdp/xrdp.sh /etc/init.d/
-   /sbin/chkconfig --add xrdp.sh<br>
+   /sbin/chkconfig --add xrdp.sh
    reboot
