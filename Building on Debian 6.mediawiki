@@ -36,5 +36,3 @@ These are steps for building xrdp on debian 6 system
    cp /etc/xrdp/xrdp.sh /etc/init.d/
    update-rc.d xrdp.sh defaults
    reboot
-
- 
