@@ -11,7 +11,6 @@ These are steps for building xrdp on debian 6 system
    apt-get install flex bison libxml2-dev intltool xsltproc xutils-dev python-libxml2 g++ xutils
 
 * Clone xrdp repository from GitHub
-  cd
   mkdir git
   cd git
   mkdir neutrinolabs
