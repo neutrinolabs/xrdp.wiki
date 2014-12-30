@@ -1,4 +1,4 @@
-with the success of turbo jpeg codec mode, the next codec that makes sense is H.264.
+With the success of turbo jpeg codec mode, the next codec that makes sense is H.264.
 I'm starting an experiment to use either the Intel quick sync or Nvidia hardware.
 
 First pass will be just an extension of the surface command to add a new codec.
