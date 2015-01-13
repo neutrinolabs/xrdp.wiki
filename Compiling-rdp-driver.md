@@ -2,8 +2,13 @@ The rdp driver is a module to be used with the Xorg install from your distributi
 
 # Driver compilation 
 In the base directory from xrdp:
+The Xorg driver is a git submodule, you may need to execute
 ```shell
- cd xorg/server
+git submodule init
+git submodule update
+```
+```shell
+ cd xorgxrdp
  ./bootstrap
  ./configure
  make
