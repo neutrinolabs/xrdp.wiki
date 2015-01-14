@@ -1,6 +1,6 @@
 **xrdp broker project**
 
-As xrdp becomes used more in larger installs(more users than what fix on one server), the need for a broker come to mind.
+As xrdp becomes used more in larger installs(more users than what fit on one server), the need for a broker come to mind.
 I'm getting asked more and more for a broker.
 
 A broker is the middle componet between the desktops and the RDP servers.
