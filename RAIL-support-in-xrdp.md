@@ -1,0 +1,1 @@
+RAIL, Remote Application Integrated Locally, is used on RDP systems to server up application to Windows, Mac, and Linux client without the user necessarily knowing that their application in not local.
