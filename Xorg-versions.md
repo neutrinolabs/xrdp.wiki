@@ -1,9 +1,9 @@
 |distro|xserver|xorg|
 |------|-------|----|
-Debian 5      1.4.2     7.3
-Debian 6      1.7.7     7.5
-Debian 7      1.12.4    7.7
-Debian 8      1.16.4    7.7
+|Debian 5|1.4.2|7.3|
+|Debian 6|1.7.7|7.5|
+|Debian 7|1.12.4|7.7|
+|Debian 8|1.16.4|7.7|
 
 Ubuntu 10.04  1.7.6     7.5
 Ubuntu 11.04  1.10.1    7.6
