@@ -1,4 +1,5 @@
-**distro        xserver   xorg**
+|distro|xserver|xorg|
+|------|-------|----|
 Debian 5      1.4.2     7.3
 Debian 6      1.7.7     7.5
 Debian 7      1.12.4    7.7
