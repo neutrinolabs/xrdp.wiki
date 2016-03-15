@@ -1,8 +1,18 @@
-* Install Pre-requisites
+* Install Pre-requisites for Red Hat based distributions (7.X??)
    yum update
    yum install finger cmake patch gcc make autoconf libtool automake pkgconfig openssl-devel gettext file \
    yum install pam-devel libX11-devel libXfixes-devel libjpeg-devel \
    yum install flex bison gcc-c++ libxslt perl-libxml-perl xorg-x11-font-utils xmlto-tex
+
+* Install Pre-requisites for Red Hat based distributions (6.X)
+   For bootstrap:
+   sudo yum install autoconf automake libtool pkg-config
+   For configure:
+   sudo yum install openssl-devel pam-devel libjpeg-devel fuse-devel TurboJPEG libX11-devel libXfixes-devel libXrandr-devel
+   For make:
+   sudo yum install binutils
+   For /etc/init.d/xrdp status:
+   sudo yum install redhat-lsb-core
 
 
 * Install git (if 'yum install git' fails)
@@ -40,3 +50,6 @@
    cp /etc/xrdp/xrdp.sh /etc/init.d/
    /sbin/chkconfig --add xrdp.sh
    reboot
+
+* More compliant with standard Linux functions
+    If the Linux service /etc/init.d/xrdp complains about missing functions, like missing start-stop-daemon (program used in Debian distributions), see https://github.com/neutrinolabs/xrdp/issues/338#issuecomment-196601091).
