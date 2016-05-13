@@ -3,7 +3,7 @@ NeutrinoRDP is a fork of freerdp client v1.0.1 which being maintained by xrdp te
 
 xrdp server can act as RDP proxy using 'NeutrinoRDP proxy module'.
 
-you can find NeutrinoRDP client branch [http://www.gwe.cc here]
+you can find NeutrinoRDP client branch [https://github.com/neutrinolabs/NeutrinoRDP here]
 
 == How it works? ==
 *xrdp is a module-based rdp server, which can act as RDP proxy server.
@@ -13,7 +13,7 @@ you can find NeutrinoRDP client branch [http://www.gwe.cc here]
 
 == How to build NeutrinoRDP Proxy Module? ==
 1. Build NeutirnoRDP client
-* walk through NeutrinoRDP [link building guide].
+* walk through NeutrinoRDP [http://www.xrdp.org/index.php?option=com_content&view=article&id=28:building-neutrinordp-client-on-centos-debian&catid=2:documents&Itemid=7 building guide].
 
 2. Build xrdp with neutrinordp proxy module
 * Note that we don't need to build X11rdp in proxy scenario.
