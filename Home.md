@@ -10,7 +10,7 @@
 * [RAIL support in xrdp] (https://github.com/neutrinolabs/xrdp/wiki/RAIL-support-in-xrdp)
 * [xrdp broker project] (https://github.com/neutrinolabs/xrdp/wiki/xrdp-broker-project)
 * [xrdp hardware encoder project] (https://github.com/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project)
-
+* [NeutrinoRDP Proxy module] (https://github.com/neutrinolabs/xrdp/wiki/NeutrinoRDP-proxy-module-for-xrdp)
 ## Building Guides
 * [CentOS] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions))
 * [Debian] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-Debian-6)
