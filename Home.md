@@ -11,7 +11,7 @@
 * [xrdp hardware encoder project] (https://github.com/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project)
 
 ## Building Guides
-* [CentOS] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions)
+* [CentOS] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions))
 * [Debian] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-Debian-6)
 * [Fedora] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-Fedora-19---20)
 * [openSUSE] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-openSUSE-13.x)   
