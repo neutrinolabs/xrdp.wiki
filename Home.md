@@ -1,7 +1,24 @@
-Welcome to the xrdp wiki!!
+# Welcome to the xrdp wiki!!
 
-* [xrdp unchained](https://github.com/neutrinolabs/xrdp/wiki/xrdp-unchained) <br>
-* [Keyboard notes] (https://github.com/neutrinolabs/xrdp/wiki/Keyboard-notes) <br>
-* [Building on CentOS] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-CentOS) <br>
-* [Using the rdp xorg driver instead of X11rdp] (https://github.com/neutrinolabs/xrdp/wiki/Compiling-rdp-driver)
+## General Updates
 * [TLS support in xrdp] (https://github.com/neutrinolabs/xrdp/wiki/TLS-security-layer)
+* [Building xrdp Xorg driver] (https://github.com/neutrinolabs/xrdp/wiki/Compiling-rdp-driver)
+* [Keyboard notes] (https://github.com/neutrinolabs/xrdp/wiki/Keyboard-notes) 
+* [xrdp unchained](https://github.com/neutrinolabs/xrdp/wiki/xrdp-unchained)
+* [Using the rdp xorg driver instead of X11rdp] (https://github.com/neutrinolabs/xrdp/wiki/Compiling-rdp-driver)
+* [RAIL support in xrdp] (https://github.com/neutrinolabs/xrdp/wiki/RAIL-support-in-xrdp)
+* [xrdp broker project] (https://github.com/neutrinolabs/xrdp/wiki/xrdp-broker-project)
+* [xrdp hardware encoder project] (https://github.com/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project)
+
+## Building Guides
+* [CentOS] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-CentOS)
+* [Debian] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-Debian-6)
+* [Fedora] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-Fedora-19---20)
+* [openSUSE] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-openSUSE-13.x)   
+
+## Misc
+* [Architecture] (https://github.com/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
+* [Coding Style] (https://github.com/neutrinolabs/xrdp/wiki/Coding-Style)
+* [Setting Russian Keyboard Layout] (https://github.com/neutrinolabs/xrdp/wiki/Example-of-xrdp_keyboard.ini-for-russian-keyboard)
+* [Xorg versions] (https://github.com/neutrinolabs/xrdp/wiki/Xorg-versions)
+* [TODOs] (https://github.com/neutrinolabs/xrdp/wiki/XRDP-TODOs)
