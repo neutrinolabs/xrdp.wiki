@@ -1,0 +1,8 @@
+|distro|avcodec|
+|------|-------|
+|Debian 6|52 20|
+|Debian 7|53 35|
+|Debian 8|56  1|
+|Ubuntu 10.04|52 20|
+|Ubuntu 12.04|53 35|
+|Ubuntu 14.04|54 35|
