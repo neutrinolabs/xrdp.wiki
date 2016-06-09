@@ -1,5 +1,6 @@
 |distro|avcodec|
 |------|-------|
+|      | LIBAVCODEC_VERSION_MAJOR LIBAVCODEC_VERSION_MINOR|
 |Debian 6|52 20|
 |Debian 7|53 35|
 |Debian 8|56  1|
