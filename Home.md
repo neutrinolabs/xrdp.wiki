@@ -18,6 +18,9 @@
 * [Fedora] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-Fedora-19---20)
 * [openSUSE] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-openSUSE-13.x)   
 
+## Virtual Channel support
+* [Audio output support using PulseAudio sink] (https://github.com/neutrinolabs/xrdp/wiki/Audio-Output-Virtual-Channel-support-in-xrdp)
+
 ## Misc
 * [Architecture] (https://github.com/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
 * [Coding Style] (https://github.com/neutrinolabs/xrdp/wiki/Coding-Style)
