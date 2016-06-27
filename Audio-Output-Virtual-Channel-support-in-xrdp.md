@@ -62,3 +62,20 @@ Then copy the file to pulseaudio system modules directory on your system:
 for example: `/usr/lib/pulse-2.0/modules/`  
 or whatever your version is.
  
+
+Configure pulseaudio to use xrdp sink
+---
+
+* This part is handled automatically when you build xrdp from source now, but i'll explain how it works so people can better understand the whole picture.
+
+When pulseaudio runs it looks for a config file called `default.pa` (placed in `/etc/pulse/default.pa` by default).  
+`default.pa` instructs PulesAudio which sinks/sources to load for the sound session.
+
+when youre conncected to an xrdp session, you want xrdp sink to be loaded, otherwise you might want to use your system sinks (speakers, etc.)
+
+So in order to acheive that, `xrdp-sesman` sets an pulseaudio environment variable when xrdp session starts, which called `PULSE_SCRIPT`.
+
+`PULSE_SCRIPT` points to xrdp's default.pa file (placed in `/etc/xrdp/pulse/default.pa`).
+
+
+
