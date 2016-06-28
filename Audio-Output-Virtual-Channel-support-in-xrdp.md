@@ -9,12 +9,20 @@ Building xrdp sink module for PulseAudio
 First we need to build xrdp pulse sink for your distro.
 
 You need to build this using the pulseaudio source code.
-(We don't need to install pulse from source, we just need the source code for the structures and header)  
 
-To get the source code for your distro, first make sure you have pulse installed:   
-Check by runing `pulseaudio –version` at the command prompt.  
+note: We don't need to actually install pulseaudio from source, we just need the source code for the structures and header.  
 
-browse http://freedesktop.org/software/pulseaudio/releases/ and grab the closes version to what you have.  
+To get the source code for your distro, first make sure you have pulseaudio installed:   
+
+To find out what version of Pulseaudio your system's running execute the following comamnd:
+
+$ **pulseaudio –version**
+
+After you identify what version of Pulseaudio you have then browse to:
+
+*http://freedesktop.org/software/pulseaudio/releases/* 
+
+Download the .tar.gz file of the Pulseaudio version that you have.  
 
 #### Examples
     Debian 6
@@ -36,9 +44,9 @@ From this I know to download `pulseaudio-2.0.tar.gz`
 From this I know to download `pulseaudio-0.9.21.tar.gz`  
 
 
-extract and `cd` into pulseaudio source dir, then run  
+After downloading the correct Pulseaudio source file for your system then extract the .tar.gz file and `cd` into pulseaudio source dir, then run:  
 
-    ./configure
+    **./configure**
 
 **Note:** to get `./configure` on pulse source to run, you might need to install:
 ##### for Debian system
@@ -51,14 +59,16 @@ extract and `cd` into pulseaudio source dir, then run
     yum install libtool-ltdl-devel intltool libsndfile-devel speex-devel
 
 
-Once you get `./configure` to run, you are done with this part.  **You don't need to actually build the downloaded pulse audio.**
+Once you get `./configure` to run, you are done with this part.  
 
+**Note:  You don't need to actually build the downloaded pulse audio.**
 
-Now, `cd` into `xrdp/sesman/chansrv/pulse`  
+Next, `cd` into `xrdp/sesman/chansrv/pulse`  
 
-You need to edit the Makefile in order to build the pulse sink.  
+You need to edit the Makefile in that directory in order to build the pulse sink.  
 
-Edit `PULSE_DIR` at the top of the file to point to pulseaudio source directory you extracted to above.  
+Edit `PULSE_DIR` at the top of the file to point to pulseaudio source directory that you extracted the above source code into above.
+  
 Then run `make`.  
 
 After 'make' is completed successfully you'll find an library called module-xrdp-sink.so in the directory where you ran make. 
@@ -77,13 +87,19 @@ Configure pulseaudio to use xrdp sink
 When pulseaudio runs it looks for a config file called `default.pa` (placed in `/etc/pulse/default.pa` by default).  
 `default.pa` instructs PulesAudio which sinks/sources to load for the sound session.
 
-when you are connected to an xrdp session, you want the xrdp sink to be loaded.  If you aren't using xrdp then you would normally want to use your default system sinks (speakers, etc.)
+When you are connected to an xrdp session, you want the xrdp sink to be loaded.  
 
-So when using xrdp to achieve that, `xrdp-sesman` sets an pulseaudio environment variable when xrdp session starts, which called `PULSE_SCRIPT`.
+If you are not using xrdp then you would normally want to be using your default system sinks (speakers, etc.)
 
-The `PULSE_SCRIPT` environment variable will point to xrdp's own "default.pa" file which you can find in `/etc/xrdp/pulse/default.pa` 
+So when using xrdp, `xrdp-sesman` sets a pulseaudio environment variable when xrdp session starts.
 
-Note: that default.pa is separate/distinct from your linux system's /etc/pulse/default.pa configuration file.
+That environment variable is called `PULSE_SCRIPT`.
+
+The `PULSE_SCRIPT` environment variable will point to xrdp's own "default.pa" file.  
+
+You can find that default.pa file in `/etc/xrdp/pulse/default.pa`. 
+
+Note: the xrdp default.pa is separate/distinct from your linux system's /etc/pulse/default.pa configuration file.
 
 
 
