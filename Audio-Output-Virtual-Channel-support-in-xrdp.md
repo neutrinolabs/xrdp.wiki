@@ -55,14 +55,20 @@ Once you get `./configure` to run, you are done with this part.  **You don't nee
 
 
 Now, `cd` into `xrdp/sesman/chansrv/pulse`  
+
 You need to edit the Makefile in order to build the pulse sink.  
+
 Edit `PULSE_DIR` at the top of the file to point to pulseaudio source directory you extracted to above.  
 Then run `make`.  
-Then copy the file to pulseaudio system modules directory on your system:  
-for example: `/usr/lib/pulse-2.0/modules/`  
-or whatever your version is.
- 
 
+After 'make' is completed successfully you'll find an library called module-xrdp-sink.so in the directory where you ran make. 
+
+Copy that file to pulseaudio system modules directory on your system:  
+
+For example if you found your system is using Pulseaudio v8.0 then the directory you would copy the module-xrdp-sink.so to would be: `/usr/lib/pulse-8.0/modules/`  
+
+-or- whatever your system's Pulseaudio installed version is.
+ 
 Configure pulseaudio to use xrdp sink
 ---
 
@@ -71,11 +77,14 @@ Configure pulseaudio to use xrdp sink
 When pulseaudio runs it looks for a config file called `default.pa` (placed in `/etc/pulse/default.pa` by default).  
 `default.pa` instructs PulesAudio which sinks/sources to load for the sound session.
 
-when youre conncected to an xrdp session, you want xrdp sink to be loaded, otherwise you might want to use your system sinks (speakers, etc.)
+when you are connected to an xrdp session, you want the xrdp sink to be loaded.  If you aren't using xrdp then you would normally want to use your default system sinks (speakers, etc.)
 
-So in order to acheive that, `xrdp-sesman` sets an pulseaudio environment variable when xrdp session starts, which called `PULSE_SCRIPT`.
+So when using xrdp to achieve that, `xrdp-sesman` sets an pulseaudio environment variable when xrdp session starts, which called `PULSE_SCRIPT`.
 
-`PULSE_SCRIPT` points to xrdp's default.pa file (placed in `/etc/xrdp/pulse/default.pa`).
+The `PULSE_SCRIPT` environment variable will point to xrdp's own "default.pa" file which you can find in `/etc/xrdp/pulse/default.pa` 
+
+Note: that default.pa is separate/distinct from your linux system's /etc/pulse/default.pa configuration file.
+
 
 
 
