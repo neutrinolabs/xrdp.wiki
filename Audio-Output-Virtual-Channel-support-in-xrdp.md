@@ -10,7 +10,7 @@ First we need to build xrdp pulse sink for your distro.
 
 You need to build this using the pulseaudio source code.
 
-note: We don't need to actually install pulseaudio from source, we just need the source code for the structures and header.  
+Note:  We don't need to actually install pulseaudio from source, we just need the source code for the structures and header.  
 
 To get the source code for your distro, first make sure you have pulseaudio installed:   
 
@@ -80,12 +80,14 @@ For example if you found your system is using Pulseaudio v8.0 then the directory
 -or- whatever your system's Pulseaudio installed version is.
  
 Configure pulseaudio to use xrdp sink
+
 ---
 
 * This part is handled automatically when you build xrdp from source now, but i'll explain how it works so people can better understand the whole picture.
 
 When pulseaudio runs it looks for a config file called `default.pa` (placed in `/etc/pulse/default.pa` by default).  
-`default.pa` instructs PulesAudio which sinks/sources to load for the sound session.
+
+`default.pa` instructs PulseAudio which sinks/sources to load for the sound session.
 
 When you are connected to an xrdp session, you want the xrdp sink to be loaded.  
 
@@ -96,6 +98,8 @@ So when using xrdp, `xrdp-sesman` sets a pulseaudio environment variable when xr
 That environment variable is called `PULSE_SCRIPT`.
 
 The `PULSE_SCRIPT` environment variable will point to xrdp's own "default.pa" file.  
+
+    PULSE_SCRIPT=/etc/xrdp/pulse/default.pa
 
 You can find that default.pa file in `/etc/xrdp/pulse/default.pa`. 
 
