@@ -46,7 +46,7 @@ From this I know to download `pulseaudio-0.9.21.tar.gz`
 
 After downloading the correct Pulseaudio source file for your system then extract the .tar.gz file and `cd` into pulseaudio source dir, then run:  
 
-    **./configure**
+    ./configure
 
 **Note:** to get `./configure` on pulse source to run, you might need to install:
 ##### for Debian system
