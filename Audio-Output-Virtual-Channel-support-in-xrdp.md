@@ -1,6 +1,6 @@
 ## Audio Output Virtual Channel support in xrdp
 
-xrdp support audio output (= server to client) redirection using PulseAudio, which  is a sound system for Linux systems.
+xrdp supports audio output (server to client) redirection using PulseAudio, which  is a sound system for Linux systems.
 
 Here is how to build an xrdp sink module for your distro Pulse Audio, so you can have audio support through xrdp.
 
