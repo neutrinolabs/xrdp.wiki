@@ -24,6 +24,7 @@ You'll get new files into the xorg install:
   * /usr/lib/xorg/modules/libxorgxrdp.so
   * /etc/X11/xrdp/xorg.conf
 
+The `configure` script will look for the actual Xorg location, so `lib` could be `lib64` on 64-bit systems.
 
 # Usage
 Use the "Session manager" entry in xrdp chooser at connection. The main difference is the ''code=20'' which make usage of Xorg driver instead of X11rdp
