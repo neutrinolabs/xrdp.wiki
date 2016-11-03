@@ -2,11 +2,10 @@
 
 ## General Updates
 * [TLS support in xrdp] (https://github.com/neutrinolabs/xrdp/wiki/TLS-security-layer)
-* [Building xrdp Xorg driver] (https://github.com/neutrinolabs/xrdp/wiki/Compiling-rdp-driver)
+* [Compiling and using xorgxrdp] (https://github.com/neutrinolabs/xrdp/wiki/Compiling-rdp-driver)
 * [Keyboard notes] (https://github.com/neutrinolabs/xrdp/wiki/Keyboard-notes) 
 * [Setting Russian keyboard layout] (https://github.com/neutrinolabs/xrdp/wiki/Example-of-xrdp_keyboard.ini-for-russian-keyboard)
 * [xrdp unchained](https://github.com/neutrinolabs/xrdp/wiki/xrdp-unchained)
-* [Using the rdp xorg driver instead of X11rdp] (https://github.com/neutrinolabs/xrdp/wiki/Compiling-rdp-driver)
 * [RAIL support in xrdp] (https://github.com/neutrinolabs/xrdp/wiki/RAIL-support-in-xrdp)
 * [xrdp broker project] (https://github.com/neutrinolabs/xrdp/wiki/xrdp-broker-project)
 * [xrdp hardware encoder project] (https://github.com/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project)
