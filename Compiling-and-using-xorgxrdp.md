@@ -36,3 +36,12 @@ The `configure` script will look for the actual Xorg location, so `lib` could be
 # Usage
 
 Use the "Xorg" (previously "Session manager") entry in the xrdp chooser when connected. The difference between "X11rdp" and "Xorg" entries in `xrdp.ini` in the value of the `code` key, which is 10 to X11rdp and 20 for Xorg.
+
+Xorg may be installed setuid root. That is not needed for xorgxrdp. Moreover, Xorg may refuse to work if the user is deemed to be non-local. To fix it, create a wrapper, say, `/usr/bin/XorgXrdp` with the following contents (that's for x86_64 Linux):
+
+```
+#! /bin/sh
+exec /lib64/ld-linux-x86-64.so.2 /usr/bin/Xorg "$@"
+```
+
+Adjust `sesman.ini` to call `XorgXrdp` instead of `Xorg`.
