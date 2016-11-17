@@ -9,7 +9,7 @@ xrdp is an interoperable RDP server implementation, working with veriaty of RDP 
 
 Quick Start
 ---
-* Ubuntu
+* Ubuntu / Debian
 ```bash
 apt-get install xrdp
 ```
