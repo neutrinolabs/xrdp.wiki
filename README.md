@@ -23,16 +23,32 @@ None of the sesman or Xserver stuff works in windows of course.
 
 Directory Structure
 ---
-xrdp directory is the main server code
-vnc directory is a simple vnc client module for xrdp
-sesman directory is a session manager for xrdp that uses Xvnc for the Xserver
-libxrdp directory is a static library needed by xrdp
-rdp is an rdp client module for connecting to another rdp server
-xup is a module used to connect to an rdp specific X11 server
-Xserver is the files needed to build an rdp specific X11 server
-COPYING is the license file
-design.txt is an attempt to explain the project design
-coding_style.md describes the coding style for the project
+```
+xrdp
+├── common
+├── docs
+├── fontdump
+├── genkeymap
+├── instfiles
+├── keygen
+├── librfxcodec
+├── libxrdp ----- a static library needed by xrdp
+├── m4
+├── mc
+├── neutrinordp
+├── rdp ---------- an rdp client module for connecting to another rdp server
+├── sesman ------- a session manager for xrdp that uses Xvnc for the Xserver
+├── tcutils
+├── tests
+├── vnc  --------- a simple vnc client module for xrdp
+├── vrplayer
+├── xorg
+├── xorgxrdp
+├── xrdp --------- main server code
+├── xrdpapi
+├── xrdpvr
+└── xup ---------- a module used to connect to an rdp specific X11 server
+```
 
 
 Quick Start
