@@ -7,6 +7,22 @@ xrdp - an open-source RDP server
 xrdp is an interoperable RDP server implementation, working with veriaty of RDP clients: Microsoft Remote Desktop Clients (for Windows, macOS, iOS and Android), rdesktop, FreeRDP and NeutrinoRDP.
 ![demo](https://github.com/neutrinolabs/xrdp/raw/gh-pages/xrdp_demo.gif)
 
+Quick Start
+---
+* Ubuntu
+```bash
+apt-get install xrdp
+```
+* CentOS
+```bash
+yum install xrdp
+```
+* Fedora
+```bash
+dnf install xrdp
+```
+* [Building from sources](https://github.com/neutrinolabs/xrdp/wiki#building-from-sources)
+
 Credits
 ---
 This project is very much dependent on `NeutrinoRDP`, `FreeRDP`, `rdesktop` and
@@ -48,16 +64,6 @@ xrdp
 ├── xrdpapi
 ├── xrdpvr
 └── xup ---------- a module used to connect to an rdp specific X11 server
-```
-
-
-Quick Start
----
-```bash
-./bootstrap
-./configure
-make
-sudo make install
 ```
 
 Jay Sorg
