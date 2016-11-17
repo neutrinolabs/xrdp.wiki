@@ -2,8 +2,9 @@
 
 *Current Version:* 0.9.0
 
-xrdp - an open-source RDP server
----
+# xrdp - an open-source RDP server
+
+## Overview
 
 xrdp provides a graphical login to remote clients using RDP (Microsoft Remote Desktop Protocol). xrdp accepts connections from veriaty of RDP clients: FreeRDP, rdesktop, NeutrinoRDP and Microsoft Remote Desktop Client (for Windows, macOS, iOS and Android).
 
@@ -17,38 +18,39 @@ All traffic between server and client can be protected by TLS (depends on config
 
 ![demo](https://github.com/neutrinolabs/xrdp/raw/gh-pages/xrdp_demo.gif)
 
-Quick Start
----
-* Ubuntu / Debian
+## Quick Start
+### Ubuntu / Debian
 ```bash
 apt-get install xrdp
 ```
-* CentOS
+
+### CentOS
 ```bash
 yum install xrdp
 ```
-* Fedora
+
+### Fedora
 ```bash
 dnf install xrdp
 ```
 * [Building from sources](https://github.com/neutrinolabs/xrdp/wiki#building-from-sources)
 
-Credits
----
+## Credits
+
 This project is very much dependent on `NeutrinoRDP`, `FreeRDP`, `rdesktop` and
 the work of Matt Chapman and the `NeutrinoRDP` team members, of which I'm a
 member.
 
 Mark from up 19.9 was the first to work with RDP server code.
 
-Environment
----
+## Environment
+
 Tested with Linux on i386, x64, SPARC and PowerPC.
 I've got it compiling and working in windows with Borland free tools.
 None of the sesman or Xserver stuff works in windows of course.
 
-Directory Structure
----
+## Directory Structure
+
 ```
 xrdp
 ├── common
