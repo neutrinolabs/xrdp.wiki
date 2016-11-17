@@ -5,7 +5,7 @@
 xrdp - an open-source RDP server
 ---
 xrdp is an interoperable RDP server implementation, working with veriaty of RDP clients: Microsoft Remote Desktop Clients (for Windows, macOS, iOS and Android), rdesktop, FreeRDP and NeutrinoRDP.
-![demo](http://g.recordit.co/BJmBQj2rUL.gif)
+![demo](https://github.com/neutrinolabs/xrdp/raw/gh-pages/xrdp_demo.gif)
 
 Credits
 ---
