@@ -9,9 +9,11 @@ xrdp provides a graphical login to remote clients using RDP (Microsoft Remote De
 
 As Windows-to-Windows Remote Desktop can, xrdp supports not only graphics remoting but also
 
-* clipboard transfer (text, bitmap, file)
+* two-way clipboard transfer (text, bitmap, file)
 * audio redirection (client to server, setver to client)
 * drive redirection (mount client drives on server)
+
+All traffic between server and client can be protected by TLS (depends on configuration).
 
 ![demo](https://github.com/neutrinolabs/xrdp/raw/gh-pages/xrdp_demo.gif)
 
