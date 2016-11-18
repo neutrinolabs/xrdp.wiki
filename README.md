@@ -6,15 +6,15 @@
 
 ## Overview
 
-xrdp provides a graphical login to remote clients using RDP (Microsoft Remote Desktop Protocol). xrdp accepts connections from veriaty of RDP clients: FreeRDP, rdesktop, NeutrinoRDP and Microsoft Remote Desktop Client (for Windows, macOS, iOS and Android).
+xrdp provides a graphical login to remote machines using RDP (Microsoft Remote Desktop Protocol). xrdp accepts connections from veriaty of RDP clients: FreeRDP, rdesktop, NeutrinoRDP and Microsoft Remote Desktop Client (for Windows, macOS, iOS and Android).
 
 As Windows-to-Windows Remote Desktop can, xrdp supports not only graphics remoting but also
 
 * two-way clipboard transfer (text, bitmap, file)
-* audio redirection (client to server, setver to client)
-* drive redirection (mount client drives on server)
+* audio redirection
+* drive redirection (mount local client drives on remote machine)
 
-All traffic between server and client can be protected by TLS (depends on configuration).
+RDP transport is encrypted using TLS by default.
 
 ![demo](https://github.com/neutrinolabs/xrdp/raw/gh-pages/xrdp_demo.gif)
 
