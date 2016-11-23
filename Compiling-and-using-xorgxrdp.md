@@ -4,11 +4,10 @@
 
 # Driver compilation 
 
-The Xorg driver is a git submodule in the xrdp repository. The check it out, run following commands in the checked out xrdp repository.
+Make sure to compile and install xrdp first. xorgxrdp uses some include files from xrdp. To check out xorgxrdp, run following command.
 
 ```
-git submodule init
-git submodule update
+git clone https://github.com/neutrinolabs/xorgxrdp.git --branch devel
 ```
 
 The compilation is similar to that of xdrp itself.
@@ -21,7 +20,19 @@ The compilation is similar to that of xdrp itself.
  sudo make install
 ```
 
-The last command will typically install following files
+If xrdp was not installed to the system directory (`/usr`), you make need to specify the path to its pkg-config file at the configure stage:
+
+```
+./configire PKG_CONFIG_PATH=/usr/local/libpkgconfig
+```
+
+Alternatively, specify `XRDP_CFLAGS` and `XRDP_LIBS` so that XRDP_CFLAGS points the compiler to the `common` directory in the xrdp sources:
+
+```
+./configure XRDP_CFLAGS=-I/path/to/xrdp/common XRDP_LIBS=" "
+```
+
+`sudo make install` will typically install following files
 
 ```
 /etc/X11/xrdp/xorg.conf
