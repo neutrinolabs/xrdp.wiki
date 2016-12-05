@@ -58,19 +58,21 @@ xrdp
 ├── fontdump
 ├── genkeymap
 ├── instfiles
-├── keygen ------ xrdp RSA keys generator
+├── keygen ------ xrdp RSA key pair generator
+├── libpainter
+├── librfxcodec
 ├── libxrdp ----- a static library implements the core RDP protocol
 ├── m4
 ├── mc
-├── neutrinordp -- an rdp client module for proxying RDP connections using NeutrinoRDP.
-├── rdp ---------- an rdp client module for connecting to another rdp server
-├── sesman ------- a session manager for xrdp that uses Xvnc for the Xserver
+├── neutrinordp -- an rdp client module for proxying RDP connections using NeutrinoRDP
+├── pkgconfig
+├── rdp  ---------- an rdp client module for connecting to another rdp server
+├── sesman ------- a session manager for xrdp
 ├── tcutils
 ├── tests
-├── vnc  --------- a simple vnc client module for xrdp
+├── vnc ---------- a simple vnc client module for xrdp
 ├── vrplayer ----- a QT player redirects encoded video/audio to clients over xrdpvr channel
 ├── xorg --------- X11rdp, an Xorg backend for xrdp
-├── xorgxrdp ----- Xorg drivers for xrdp
 ├── xrdp --------- main server code
 ├── xrdpapi
 ├── xrdpvr
