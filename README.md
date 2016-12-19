@@ -1,12 +1,12 @@
 [![Build Status](https://travis-ci.org/neutrinolabs/xrdp.svg?branch=devel)](https://travis-ci.org/neutrinolabs/xrdp) [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/neutrinolabs/xrdp) ![Apache-License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
 
-*Current Version:* 0.9.0
+*Current Version:* 0.9.1
 
-# xrdp - an open-source RDP server
+# xrdp - an open source RDP server
 
 ## Overview
 
-xrdp provides a graphical login to remote machines using RDP (Microsoft Remote Desktop Protocol). xrdp accepts connections from veriaty of RDP clients: FreeRDP, rdesktop, NeutrinoRDP and Microsoft Remote Desktop Client (for Windows, macOS, iOS and Android).
+xrdp provides a graphical login to remote machines using RDP (Microsoft Remote Desktop Protocol). xrdp accepts connections from variety of RDP clients: FreeRDP, rdesktop, NeutrinoRDP and Microsoft Remote Desktop Client (for Windows, macOS, iOS and Android).
 
 As Windows-to-Windows Remote Desktop can, xrdp supports not only graphics remoting but also
 
@@ -18,7 +18,27 @@ RDP transport is encrypted using TLS by default.
 
 ![demo](https://github.com/neutrinolabs/xrdp/raw/gh-pages/xrdp_demo.gif)
 
+## Features
+
+graphics remoting
+- reconnect existing session
+- resize session
+- rdp/vnc proxy mode
+
+(we should mention xorgxrdp here. like "xorgxrdp" is needed to get full functionality.)
+
+(vnc backend cannot resize, cannot reconnect existing session from different geometry)
+
+other resources remoting
+ - clipboard
+ - drive
+ - audio
+
 ## Quick Start
+Some distributions have the latest release of xrdp in their repository. For example, Debian is the one.
+
+(in some distro, xorgxrdp will be installed automatically by dependency)
+
 ### Ubuntu / Debian
 ```bash
 apt-get install xrdp
@@ -28,6 +48,7 @@ apt-get install xrdp
 ```bash
 yum install xrdp
 ```
+(no xorgxrdp package yet)
 
 ### Fedora
 ```bash
@@ -35,19 +56,16 @@ dnf install xrdp
 ```
 * [Building from sources](https://github.com/neutrinolabs/xrdp/wiki#building-from-sources)
 
-## Credits
-
-This project is very much dependent on `NeutrinoRDP`, `FreeRDP`, `rdesktop` and
-the work of Matt Chapman and the `NeutrinoRDP` team members, of which I'm a
-member.
-
-Mark from up 19.9 was the first to work with RDP server code.
 
 ## Environment
 
 Tested with Linux on i386, x64, SPARC and PowerPC.
 I've got it compiling and working in windows with Borland free tools.
 None of the sesman or Xserver stuff works in windows of course.
+
+(mention supported operating systems here)
+
+## Compiling
 
 ## Directory Structure
 
@@ -78,5 +96,3 @@ xrdp
 ├── xrdpvr
 └── xup ---------- a module used to connect to an rdp specific X11 server
 ```
-
-Jay Sorg
