@@ -32,7 +32,7 @@ graphics remoting
 other resources remoting
  - clipboard
  - drive
- - audio
+ - audio (need to compile additional modules to use audio redirection)
 
 ## Quick Start
 Some distributions have the latest release of xrdp in their repository. For example, Debian is the one.
@@ -65,7 +65,10 @@ None of the sesman or Xserver stuff works in windows of course.
 
 (mention supported operating systems here)
 
+(drive redirection is not available on FreeBSD now)
+
 ## Compiling
+
 
 ## Directory Structure
 
