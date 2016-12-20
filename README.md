@@ -20,19 +20,20 @@ RDP transport is encrypted using TLS by default.
 
 ## Features
 
-graphics remoting
-- reconnect existing session
-- resize session
-- rdp/vnc proxy mode
+### Graphics Remoting
+ * reconnect existing session
+ * resize session
+ * RDP/VNC proxy (connect to another RDP/VNC server via xrdp)
 
 (we should mention xorgxrdp here. like "xorgxrdp" is needed to get full functionality.)
 
 (vnc backend cannot resize, cannot reconnect existing session from different geometry)
 
-other resources remoting
- - clipboard
- - drive
- - audio (need to compile additional modules to use audio redirection)
+### Other Resources Remoting
+
+ * two-way clipboard transfer (text, bitmap, file)
+ * audio redirection
+ * drive redirection (mount local client drives on remote machine)
 
 ## Quick Start
 Some distributions have the latest release of xrdp in their repository. For example, Debian is the one.
@@ -68,6 +69,31 @@ Other operating systems such as macOS  is not supported so far but we welcome yo
 
 ## Compiling
 
+### Pre-requisites
+
+To compile xrdp from the packaged sources, you need basic build tools - a
+compiler (**gcc** or **clang**) and the **make** program.  Additionally, you would
+need **openssl-devel**, **pam-devel**, **libX11-devel**, **libXfixes-devel**,
+**libXrandr-devel**. More additional software would be needed depending on your 
+configuration.
+
+To compile xrdp from a checked out git repository, you would additionally
+need **autoconf**, **automake**, **libtool** and **pkgconfig**.
+
+### Get the source & build it
+
+If compiling from the packaged source, unpack the tarball and change to the
+resulting directory.
+
+If compiling from a checked out repository, run `./bootstrap` first to create
+`configure` and other required files.
+
+Then run following commands to compile and install xrdp:
+```
+./configure
+make
+sudo make install
+```
 
 ## Directory Structure
 
