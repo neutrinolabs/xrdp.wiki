@@ -6,7 +6,7 @@
 
 ## Overview
 
-xrdp provides a graphical login to remote machines using RDP (Microsoft Remote Desktop Protocol). xrdp accepts connections from variety of RDP clients: FreeRDP, rdesktop, NeutrinoRDP and Microsoft Remote Desktop Client (for Windows, macOS, iOS and Android).
+**xrdp** provides a graphical login to remote machines using RDP (Microsoft Remote Desktop Protocol). xrdp accepts connections from variety of RDP clients: FreeRDP, rdesktop, NeutrinoRDP and Microsoft Remote Desktop Client (for Windows, macOS, iOS and Android).
 
 As Windows-to-Windows Remote Desktop can, xrdp supports not only graphics remoting but also
 
@@ -59,13 +59,12 @@ dnf install xrdp
 
 ## Environment
 
-Tested with Linux on i386, x64, SPARC and PowerPC.
-I've got it compiling and working in windows with Borland free tools.
-None of the sesman or Xserver stuff works in windows of course.
+**xrdp** primarily targets to GNU/Linux. Tested on x86, x86_64, SPARC and PowerPC.
+Some submodules such as rfxcodec are optimized for x86, x86_64.
 
-(mention supported operating systems here)
+FreeBSD is not a primary target of xrdp. It is almost working on FreeBSD except for drive redirection feature.
 
-(drive redirection is not available on FreeBSD now)
+Other operating systems such as macOS  is not supported so far but we welcome your contributions.
 
 ## Compiling
 
