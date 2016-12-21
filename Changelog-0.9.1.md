@@ -17,7 +17,7 @@
       * cliprdr: Clipboard
       * xrdpvr: xrdp video redirection channel (can be used along with NeutrinoRDP client)
   * Support for disabling channels globally or by session type
-  * Logs are stored in ${XDG_DATA_HOME}/xrdp
+  * xrdp-chansrv: chansrv logs are stored in `${XDG_DATA_HOME}/xrdp` now
   * Allow to specify the path for backends (Xorg, X11rdp, Xvnc)
   * Added files for systemd support
   * Multi monitor support
