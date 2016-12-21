@@ -1,4 +1,4 @@
-# Release notes for XRDP 0.9.1 (2016/12/XX)
+# Release notes for XRDP 0.9.1 (2016/12/21)
 ## New features
 
   * New xorgxrdp backend using existing Xorg with additional modules
