@@ -34,7 +34,7 @@ RDP transport is encrypted using TLS by default.
 
 ## Quick Start
 
-Most Linux distributions should the latest release of xrdp in their
+Most Linux distributions should distribute the latest release of xrdp in their
 repository. You would need xrdp and xorgxrdp packages for the best
 experience. It is recommended that xrdp depends on xorgxrdp, so it should
 be sufficient to install xrdp. If xorgxrdp is not provided, use Xvnc
@@ -55,7 +55,7 @@ yum install xrdp
 **xrdp** primarily targets to GNU/Linux. Tested on x86, x86_64, SPARC and
 PowerPC.
 
-xorgxrdp and RFX Codes have special optimization for x86 and x86_64 using
+xorgxrdp and RemoteFX Codec have special optimization for x86 and x86_64 using
 SIMD instructions.
 
 FreeBSD is not a primary target of xrdp. It is working on FreeBSD except
