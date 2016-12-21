@@ -1,6 +1,7 @@
 # Welcome to the xrdp wiki!!
 
 ## General Updates
+* [Changelog] (https://github.com/neutrinolabs/xrdp/wiki/NEWS)
 * [TLS support in xrdp] (https://github.com/neutrinolabs/xrdp/wiki/TLS-security-layer)
 * [Compiling and using xorgxrdp] (https://github.com/neutrinolabs/xrdp/wiki/Compiling-and-using-xorgxrdp)
 * [Keyboard notes] (https://github.com/neutrinolabs/xrdp/wiki/Keyboard-notes) 
