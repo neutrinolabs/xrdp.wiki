@@ -10,9 +10,9 @@
   * Support clients that don't support drawing orders, such as MS RDP client for Android, ChromeRDP (disabled by default)
   * More configurable login screen
   * Support for new virtual channels:
-      * rdpdr: Device Redirection
-      * rdpsnd: Audio Output
-      * cliprdr: Clipboard
+      * rdpdr: device redirection
+      * rdpsnd: audio output
+      * cliprdr: clipboard
       * xrdpvr: xrdp video redirection channel (can be used along with NeutrinoRDP client)
   * Support for disabling virtual channels globally or by session type
   * Allow to specify the path for backends (Xorg, X11rdp, Xvnc)
