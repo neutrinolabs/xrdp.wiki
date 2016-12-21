@@ -21,13 +21,11 @@ RDP transport is encrypted using TLS by default.
 ## Features
 
 ### Graphics Remoting
+ * connect to a linux desktop using RDP from anywhere (requires xorgxrdp as X module installed)
  * reconnect existing session
  * resize session
  * RDP/VNC proxy (connect to another RDP/VNC server via xrdp)
 
-(we should mention xorgxrdp here. like "xorgxrdp" is needed to get full functionality.)
-
-(vnc backend cannot resize, cannot reconnect existing session from different geometry)
 
 ### Other Resources Remoting
 
@@ -38,7 +36,7 @@ RDP transport is encrypted using TLS by default.
 ## Quick Start
 Some distributions have the latest release of xrdp in their repository. For example, Debian is the one.
 
-(in some distro, xorgxrdp will be installed automatically by dependency)
+(in some distro, xorgxrdp will be installed automatically as a dependency)
 
 ### Ubuntu / Debian
 ```bash
