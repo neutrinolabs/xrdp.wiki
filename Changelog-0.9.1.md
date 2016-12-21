@@ -9,7 +9,7 @@
   * Support for multiple security layers (RDP and TLS). xrdp will prefer TLS when possible by client.
   * Support for disabling SSLv3
   * Support for bi-directional fastpath
-  * Support for no-orders clients, such as MS RDP client for Android (disabled by default)
+  * Support clients that doesn't support drawing orders, such as MS RDP client for Android, ChromeRDP (disabled by default)
   * More configurable login screen
   * Support for several new channels:
       * rdpdr: Device Redirection
