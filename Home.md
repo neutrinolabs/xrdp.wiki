@@ -13,7 +13,7 @@
 
 ## Release 0.9.1 preparation
 * [NEWS for v0.9.1] (https://github.com/neutrinolabs/xrdp/wiki/NEWS)
-* [README for v0.9.1] (https://github.com/neutrinolabs/xrdp/wiki/NEWS)
+* [README for v0.9.1] (https://github.com/neutrinolabs/xrdp/wiki/README)
 
 ## Building from sources
 * [CentOS] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions))
