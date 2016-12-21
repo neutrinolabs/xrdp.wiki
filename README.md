@@ -21,7 +21,7 @@ RDP transport is encrypted using TLS by default.
 ## Features
 
 ### Graphics Remoting
- * connect to a linux desktop using RDP from anywhere (requires xorgxrdp as X module installed)
+ * connect to a linux desktop using RDP from anywhere (requires [xorgxrdp](https://github.com/neutrinolabs/xorgxrdp) X.org module installed)
  * reconnect existing session
  * resize session
  * RDP/VNC proxy (connect to another RDP/VNC server via xrdp)
