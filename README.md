@@ -1,4 +1,6 @@
-[![Build Status](https://travis-ci.org/neutrinolabs/xrdp.svg?branch=devel)](https://travis-ci.org/neutrinolabs/xrdp) [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/neutrinolabs/xrdp) ![Apache-License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
+[![Build Status](https://travis-ci.org/neutrinolabs/xrdp.svg?branch=devel)](https://travis-ci.org/neutrinolabs/xrdp)
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/neutrinolabs/xrdp)
+![Apache-License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
 
 *Current Version:* 0.9.1
 
@@ -6,7 +8,7 @@
 
 ## Overview
 
-**xrdp** provides a graphical login to remote machines using RDP (Microsoft Remote Desktop Protocol). xrdp accepts connections from variety of RDP clients: FreeRDP, rdesktop, NeutrinoRDP and Microsoft Remote Desktop Client (for Windows, macOS, iOS and Android).
+**xrdp** provides a graphical login to remote machines using Microsoft Remote Desktop Protocol (RDP). xrdp accepts connections from a variety of RDP clients: FreeRDP, rdesktop, NeutrinoRDP and Microsoft Remote Desktop Client (for Windows, Mac OS, iOS and Android).
 
 RDP transport is encrypted using TLS by default.
 
@@ -14,54 +16,47 @@ RDP transport is encrypted using TLS by default.
 
 ## Features
 
-### Graphics Remoting
- * Connect to a linux desktop using RDP from anywhere (requires [xorgxrdp](https://github.com/neutrinolabs/xorgxrdp) X.org module 
- * reconnect existing session
- * resize session
+### Remote Desktop Access
+ * Connect to a Linux desktop using RDP from anywhere (requires [xorgxrdp](https://github.com/neutrinolabs/xorgxrdp) Xorg module)
+ * Reconnect to an existing session
+ * Session resizing
  * RDP/VNC proxy (connect to another RDP/VNC server via xrdp)
 
-
-### Other Resources Remoting
-As Windows-to-Windows Remote Desktop can, xrdp supports not only graphics remoting but also
+### Access to Remote Resources
  * two-way clipboard transfer (text, bitmap, file)
  * audio redirection
  * drive redirection (mount local client drives on remote machine)
 
 ## Quick Start
-Some distributions have the latest release of xrdp in their repository. For example, Debian is the one.
 
-(in some distro, xorgxrdp will be installed automatically as a dependency)
+Most Linux distributions should the latest release of xrdp in their repository. You would need xrdp and xorgxrdp packages for the best experience. It is recommended that xrdp depends on xorgxrdp, so it should be sufficient to install xrdp. If xorgxrdp is not provided, use Xvnc server.
 
 ### Ubuntu / Debian
 ```bash
 apt-get install xrdp
 ```
 
-### CentOS
+### RedHat / CentOS / Fedora
 ```bash
 yum install xrdp
 ```
-(no xorgxrdp package yet)
 
-### Fedora
-```bash
-dnf install xrdp
-```
-* [Building from sources](https://github.com/neutrinolabs/xrdp/wiki#building-from-sources)
+ * [Building from sources](https://github.com/neutrinolabs/xrdp/wiki#building-from-sources)
 
 
 ## Environment
 
 **xrdp** primarily targets to GNU/Linux. Tested on x86, x86_64, SPARC and PowerPC.
-Some submodules such as rfxcodec are optimized for x86, x86_64.
 
-FreeBSD is not a primary target of xrdp. It is almost working on FreeBSD except for drive redirection feature.
+xorgxrdp and RFX Codes have special optimization for x86 and x86_64 using SIMD instructions.
 
-Other operating systems such as macOS  is not supported so far but we welcome your contributions.
+FreeBSD is not a primary target of xrdp. It is working on FreeBSD except for the drive redirection feature.
+
+Other operating systems such as Mac OS are not supported so far, but we welcome your contributions.
 
 ## Compiling
 
-### Pre-requisites
+### Prerequisites
 
 To compile xrdp from the packaged sources, you need basic build tools - a
 compiler (**gcc** or **clang**) and the **make** program.  Additionally, you would
@@ -91,28 +86,28 @@ sudo make install
 
 ```
 xrdp
-├── common
-├── docs
-├── fontdump
-├── genkeymap
-├── instfiles
+├── common ------ common code
+├── docs -------- documentation
+├── fontdump ---- font dump for Windows
+├── genkeymap --- keymap generator
+├── instfiles --- installable data file
 ├── keygen ------ xrdp RSA key pair generator
-├── libpainter
-├── librfxcodec
-├── libxrdp ----- a static library implements the core RDP protocol
-├── m4
-├── mc
-├── neutrinordp -- an rdp client module for proxying RDP connections using NeutrinoRDP
-├── pkgconfig
-├── rdp  ---------- an rdp client module for connecting to another rdp server
-├── sesman ------- a session manager for xrdp
-├── tcutils
-├── tests
-├── vnc ---------- a simple vnc client module for xrdp
-├── vrplayer ----- a QT player redirects encoded video/audio to clients over xrdpvr channel
-├── xorg --------- X11rdp, an Xorg backend for xrdp
-├── xrdp --------- main server code
-├── xrdpapi
-├── xrdpvr
-└── xup ---------- a module used to connect to an rdp specific X11 server
+├── libpainter -- painter library
+├── librfxcodec - RFX codec library
+├── libxrdp ----- core RDP protocol implementation
+├── m4 ---------- Autoconf macros
+├── mc ---------- media center module
+├── neutrinordp - RDP client module for proxying RDP connections using NeutrinoRDP
+├── pkgconfig --- pkg-config configuration
+├── rdp --------- RDP client module for connecting to another RDP server
+├── sesman ------ session manager for xrdp
+├── tcutils ----- QT based utility program for thin clients
+├── tests ------- tests for the code
+├── vnc --------- VNC client module for xrdp
+├── vrplayer ---- QT player redirecting video/audio to clients over xrdpvr channel
+├── xorg -------- X11rdp, an Xorg backend for xrdp
+├── xrdp -------- main server code
+├── xrdpapi ----- virtual channel API
+├── xrdpvr ------ API for playing media over RDP
+└── xup --------- X11rdp and xorgxrdp client module
 ```
