@@ -21,6 +21,7 @@
 
 ## Changed
 * Transport: xrdp will prefer TLS transport when possible by client.
+* RDP: xrdp will do fastpath commands by default now.
 * xrdp-chansrv: chansrv logs are stored in `${XDG_DATA_HOME}/xrdp` now
 
 ## Security fixes
