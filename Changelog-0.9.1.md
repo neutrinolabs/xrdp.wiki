@@ -6,7 +6,7 @@
   * Support for more keyboard layouts
   * Support for IPv6 (disabled by default)
   * Initial support for RemoteFX Codec (disabled by default)
-  * Support for multiple security layers (RDP and TLS)
+  * Support for multiple security layers (RDP and TLS). xrdp will prefer TLS when possible by client.
   * Support for disabling SSLv3
   * Support for bi-directional fastpath
   * Support for no-orders clients, such as MS RDP client for Android (disabled by default)
@@ -14,11 +14,8 @@
   * Support for several new channels:
       * rdpdr: Device Redirection
       * rdpsnd: Audio Output
-      * drdynvc: Dynamic Virtual Channel
       * cliprdr: Clipboard
-      * rail: RemoteApp
-      * xrdpvr: Video redirection (only implemented by neutrinoRDP client)
-      * tcutils: ??
+      * xrdpvr: xrdp video redirection channel (can be used along with NeutrinoRDP client)
   * Support for disabling channels globally or by session type
   * Logs are stored in ${XDG_DATA_HOME}/xrdp
   * Allow to specify the path for backends (Xorg, X11rdp, Xvnc)
