@@ -8,8 +8,15 @@
 # Medium term
 
 * Use glib or APR as portability/convenience layer
+* Write to console only for fatal errors, log everything that goes to console now
+* Port Kerberos authentication to GSSAPI
+* Deprecate X11rdp, bring all X11rdp features to xorgxrdp
+* Use extensible message passing to communicate to xorgxrdp
+* Only show backends actually runnable by xrdp-sesman
 
 # Long term
+
+* Redesign login screen to allow session selection and multi-factor authentication
 
 ## RAIL
 
