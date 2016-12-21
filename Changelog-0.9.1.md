@@ -7,7 +7,7 @@
   * Support for IPv6 (disabled by default)
   * Initial support for RemoteFX Codec (disabled by default)
   * Support for multiple security layers (RDP and TLS). xrdp will prefer TLS when possible by client.
-  * Support for disabling SSLv3
+  * Support for disabling deprecated ssl versions (like SSLv3), and also select custom cipher suites.
   * Support for bi-directional fastpath
   * Support clients that doesn't support drawing orders, such as MS RDP client for Android, ChromeRDP (disabled by default)
   * More configurable login screen
