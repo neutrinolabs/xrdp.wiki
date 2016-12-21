@@ -1,7 +1,6 @@
 # Welcome to the xrdp wiki!!
 
 ## General Updates
-* [Changelog for v0.9.1] (https://github.com/neutrinolabs/xrdp/wiki/NEWS)
 * [TLS support in xrdp] (https://github.com/neutrinolabs/xrdp/wiki/TLS-security-layer)
 * [Compiling and using xorgxrdp] (https://github.com/neutrinolabs/xrdp/wiki/Compiling-and-using-xorgxrdp)
 * [Keyboard notes] (https://github.com/neutrinolabs/xrdp/wiki/Keyboard-notes) 
@@ -11,6 +10,10 @@
 * [xrdp broker project] (https://github.com/neutrinolabs/xrdp/wiki/xrdp-broker-project)
 * [xrdp hardware encoder project] (https://github.com/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project)
 * [NeutrinoRDP Proxy module] (https://github.com/neutrinolabs/xrdp/wiki/NeutrinoRDP-proxy-module-for-xrdp)
+
+## Release 0.9.1 preparation
+* [NEWS for v0.9.1] (https://github.com/neutrinolabs/xrdp/wiki/NEWS)
+* [README for v0.9.1] (https://github.com/neutrinolabs/xrdp/wiki/NEWS)
 
 ## Building from sources
 * [CentOS] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions))
