@@ -88,7 +88,8 @@ If compiling from a checked out repository, please make sure you've got the subm
 cloned too (use `git clone --recursive https://github.com/neutrinolabs/xrdp`)
 
 Then run following commands to compile and install xrdp:
-```
+```bash
+./bootstrap
 ./configure
 make
 sudo make install
