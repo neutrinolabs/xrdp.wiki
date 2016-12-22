@@ -1,5 +1,8 @@
 These are steps for building xrdp on debian 8 (jessie) system
 
+This configuration only activate the `Xorg` session, so when connecting with a RDP client, be sure to use this session type.
+
+
 * Install xrdp's dependencies
 ```
 sudo apt-get install git autoconf libtool pkg-config gcc g++ make
@@ -38,10 +41,10 @@ sudo make install
 
 * Configure xrdp
  - Generate certificate /etc/xrdp/{cert,key}.pem if you don't want to use the self-signed certificat
- - /etc/xrdp/xrdp.init
- - /etc/xrdp/sesman.ini
+ - Edit /etc/xrdp/xrdp.ini and /etc/xrdp/sesman.ini to match your needs
 
-* start xrdp
+* Start xrdp
 ```
 service xrdp start
 ```
+
