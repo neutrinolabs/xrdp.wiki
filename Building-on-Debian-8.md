@@ -11,7 +11,7 @@ sudo apt-get install libfuse-dev libmp3lame-dev nasm libpixman-1-dev xserver-xor
 * Clone xrdp and xorgxrdp repository from GitHub
 ```
 BD=´pwd´
-mkdir -p "${DB}"/git/neutrinolabs
+mkdir -p "${BD}"/git/neutrinolabs
 cd git/neutrinolabs
 git clone git://github.com/neutrinolabs/xrdp.git
 git clone git://github.com/neutrinolabs/xorgxrdp.git
@@ -29,9 +29,19 @@ sudo make install
 
 * Build and install xorgxrdp
 ```
-cd "${DB}"/xorgxrdp
+cd "${BD}"/xorgxrdp
 ./bootstrap
 ./configure
 make
 sudo make install
+```
+
+* Configure xrdp
+ - Generate certificate /etc/xrdp/{cert,key}.pem if you don't want to use the self-signed certificat
+ - /etc/xrdp/xrdp.init
+ - /etc/xrdp/sesman.ini
+
+* start xrdp
+```
+service xrdp start
 ```
