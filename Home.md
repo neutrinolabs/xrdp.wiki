@@ -26,7 +26,7 @@
 
 ## Codec support
 * RemoteFX codec 
-* TurboJPEG support (using NeutrinoRDP client only)
+* TurboJPEG codec (using NeutrinoRDP client only)
 
 ## Misc
 * [Architecture] (https://github.com/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
