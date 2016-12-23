@@ -1,4 +1,4 @@
-These are steps for building xrdp on debian 8 (jessie) system
+These are steps for building xrdp from git, on debian 8 (jessie) system
 
 This configuration only activate the `Xorg` session, so when connecting with a RDP client, be sure to use this session type.
 
