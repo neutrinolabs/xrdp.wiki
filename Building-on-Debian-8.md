@@ -37,6 +37,8 @@ cd "${BD}"/xorgxrdp
 ./configure
 make
 sudo make install
+ln -s /usr/local/sbin/xrdp /usr/sbin
+ln -s /usr/local/sbin/xrdp-sesman /usr/sbin
 ```
 
 * Configure xrdp
@@ -45,6 +47,7 @@ sudo make install
 
 * Start xrdp
 ```
-service xrdp start
+sudo systemctl enable xrdp
+sudo service xrdp start
 ```
 
