@@ -1,6 +1,6 @@
 # Release notes for xrdp v0.9.1 (2016/12/21)
 ## New features
-  * New xorgxrdp backend using existing Xorg with additional modules
+  * New [xorgxrdp](https://github.com/neutrinolabs/xorgxrdp) backend using existing Xorg with additional modules
   * Improvements to X11rdp backend
   * Support for IPv6 (disabled by default)
   * Initial support for RemoteFX Codec (disabled by default)
