@@ -24,6 +24,10 @@
 ## Virtual Channel support
 * [Audio output support using PulseAudio sink] (https://github.com/neutrinolabs/xrdp/wiki/Audio-Output-Virtual-Channel-support-in-xrdp)
 
+## Codec support
+* RemoteFX codec 
+* TurboJPEG support (using NeutrinoRDP client only)
+
 ## Misc
 * [Architecture] (https://github.com/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
 * [Coding Style] (https://github.com/neutrinolabs/xrdp/wiki/Coding-Style)
