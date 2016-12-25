@@ -29,7 +29,7 @@
   cd git
   mkdir neutrinolabs
   cd neutrinolabs
-  git clone git://github.com/neutrinolabs/xrdp.git
+  git clone --recursive https://github.com/neutrinolabs/xrdp.git
 
 * Build xrdp server
    cd xrdp
