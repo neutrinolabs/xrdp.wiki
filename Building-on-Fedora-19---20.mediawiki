@@ -18,11 +18,11 @@ These are steps for building xrdp on Fedora 19 or 20, 32 or 64 bit x86.
    cd git
    mkdir neutrinolabs
    cd neutrinolabs
-   git clone git://github.com/neutrinolabs/xrdp
+   git clone --recursive git://github.com/neutrinolabs/xrdp
    cd xrdp
 
-* this step is only needed it you don't want master branch, ie, devel, v0.8, v1.0
-   git checkout v0.8
+* Checkout a branch you like to build.
+   git checkout v0.9.1
 
    ./bootstrap
    ./configure --enable-fuse
@@ -30,9 +30,6 @@ These are steps for building xrdp on Fedora 19 or 20, 32 or 64 bit x86.
 
    # as root
    make install
-
-* Generate RSA keys for xrdp
-   xrdp-keygen xrdp auto
 
 * copy PAM configuration   
    cp instfiles/pam.d/xrdp-sesman.other /etc/pam.d/xrdp-sesman
