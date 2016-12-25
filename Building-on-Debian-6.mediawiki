@@ -15,7 +15,7 @@ These are steps for building xrdp on debian 6 system
   cd git
   mkdir neutrinolabs
   cd neutrinolabs
-  git clone git://github.com/neutrinolabs/xrdp.git
+  git clone --recursive https://github.com/neutrinolabs/xrdp.git
 
 * Build xrdp server
    cd xrdp
@@ -24,14 +24,8 @@ These are steps for building xrdp on debian 6 system
    make
    make install
 
-* Build X11rdp - X11 display server for xrdp
-   cd xorg
-   cd X11R7.6
-   ./buildx.sh /opt/X11rdp
-
-   Note: create the symbolic link for sesman
-   ln -s /opt/X11rdp/bin/X11rdp /usr/local/bin/X11rdp
-
+* Build [xorgxrdp backend](https://github.com/neutrinolabs/xrdp/wiki/Compiling-and-using-xorgxrdp)
+  
 * start xrdp server on boot
    cp /etc/xrdp/xrdp.sh /etc/init.d/
    update-rc.d xrdp.sh defaults
