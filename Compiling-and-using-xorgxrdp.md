@@ -7,7 +7,7 @@
 Make sure to compile and install xrdp first. xorgxrdp uses some include files from xrdp. To check out xorgxrdp, run following command.
 
 ```
-git clone https://github.com/neutrinolabs/xorgxrdp.git --branch devel
+git clone https://github.com/neutrinolabs/xorgxrdp.git
 ```
 
 The compilation is similar to that of xdrp itself.
