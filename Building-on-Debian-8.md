@@ -16,8 +16,8 @@ sudo apt-get install libfuse-dev libmp3lame-dev nasm libpixman-1-dev xserver-xor
 BD=´pwd´
 mkdir -p "${BD}"/git/neutrinolabs
 cd git/neutrinolabs
-git clone --recursive git://github.com/neutrinolabs/xrdp.git
-git clone git://github.com/neutrinolabs/xorgxrdp.git
+git clone --recursive https://github.com/neutrinolabs/xrdp.git
+git clone https://github.com/neutrinolabs/xorgxrdp.git
 ```
 
 * Build and install xrdp server (Adapt the configure line to activate your needed features)
