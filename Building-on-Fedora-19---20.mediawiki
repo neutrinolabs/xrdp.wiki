@@ -18,7 +18,7 @@ These are steps for building xrdp on Fedora 19 or 20, 32 or 64 bit x86.
    cd git
    mkdir neutrinolabs
    cd neutrinolabs
-   git clone --recursive git://github.com/neutrinolabs/xrdp
+   git clone --recursive https://github.com/neutrinolabs/xrdp
    cd xrdp
 
 * Checkout a branch you like to build.
