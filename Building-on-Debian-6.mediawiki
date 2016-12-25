@@ -24,8 +24,8 @@ These are steps for building xrdp on debian 6 system
    make
    make install
 
-* Build [xorgxrdp backend](https://github.com/neutrinolabs/xrdp/wiki/Compiling-and-using-xorgxrdp)
-  
+* Build and install [https://github.com/neutrinolabs/xrdp/wiki/Compiling-and-using-xorgxrdp xorgxrdp] backend.
+
 * start xrdp server on boot
    cp /etc/xrdp/xrdp.sh /etc/init.d/
    update-rc.d xrdp.sh defaults
