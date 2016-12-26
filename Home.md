@@ -14,7 +14,7 @@
 * [xrdp broker project] (https://github.com/neutrinolabs/xrdp/wiki/xrdp-broker-project)
 * [xrdp hardware encoder project] (https://github.com/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project)
 * [NeutrinoRDP Proxy module] (https://github.com/neutrinolabs/xrdp/wiki/NeutrinoRDP-proxy-module-for-xrdp)
-* [Known issues with RDP clients] (../RDP-clients-support-issues)
+* [Known issues with RDP clients] (https://github.com/neutrinolabs/xrdp/wiki/RDP-clients-support-issues)
 
 ## Building from sources
 * [CentOS] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions))
