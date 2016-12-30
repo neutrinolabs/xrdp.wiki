@@ -25,6 +25,7 @@ cd "${DB}"/xrdp-0.9.1
 ./configure --enable-fuse --disable-rfxcodec --enable-mp3lame --enable-pixman --disable-painter --disable-ipv6
 make
 sudo make install
+sudo ln -s /usr/local/sbin/xrdp{,-sesman} /usr/sbin
 ```
 
 * Build and install xorgxrdp
@@ -35,8 +36,6 @@ cd "${BD}"/xorgxrdp-0.2.0
 ./configure
 make
 sudo make install
-ln -s /usr/local/sbin/xrdp /usr/sbin
-ln -s /usr/local/sbin/xrdp-sesman /usr/sbin
 ```
 
 * Configure xrdp
