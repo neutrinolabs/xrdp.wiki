@@ -1,14 +1,11 @@
-These are steps for building xrdp from git, on debian 8 (jessie) system
+These are steps for building xrdp 0.9.1, on debian 8 (jessie) system
 
 This configuration only activate the `Xorg` session, so when connecting with a RDP client, be sure to use this session type.
 
 
 * Install xrdp's dependencies
 ```
-sudo apt-get install git autoconf libtool pkg-config gcc g++ make
-sudo apt-get install libssl-dev libpam0g-dev libjpeg-dev libx11-dev libxfixes-dev libxrandr-dev
-sudo apt-get install flex bison libxml2-dev intltool xsltproc xutils-dev python-libxml2 g++ xutils
-sudo apt-get install libfuse-dev libmp3lame-dev nasm libpixman-1-dev xserver-xorg-dev
+sudo apt-get install git autoconf libtool pkg-config gcc g++ make  libssl-dev libpam0g-dev libjpeg-dev libx11-dev libxfixes-dev libxrandr-dev  flex bison libxml2-dev intltool xsltproc xutils-dev python-libxml2 g++ xutils libfuse-dev libmp3lame-dev nasm libpixman-1-dev xserver-xorg-dev
 ```
 
 * Clone xrdp and xorgxrdp repository from GitHub
@@ -16,13 +13,14 @@ sudo apt-get install libfuse-dev libmp3lame-dev nasm libpixman-1-dev xserver-xor
 BD=´pwd´
 mkdir -p "${BD}"/git/neutrinolabs
 cd git/neutrinolabs
-git clone --recursive https://github.com/neutrinolabs/xrdp.git
-git clone https://github.com/neutrinolabs/xorgxrdp.git
+wget https://github.com/neutrinolabs/xrdp/releases/download/v0.9.1/xrdp-0.9.1.tar.gz
+wget https://github.com/neutrinolabs/xorgxrdp/releases/download/v0.2.0/xorgxrdp-0.2.0.tar.gz
 ```
 
 * Build and install xrdp server (Adapt the configure line to activate your needed features)
 ```
-cd "${DB}"/xrdp
+tar xvfz xrdp-0.9.1.tar.gz
+cd "${DB}"/xrdp-0.9.1
 ./bootstrap
 ./configure --enable-fuse --disable-rfxcodec --enable-mp3lame --enable-pixman --disable-painter --disable-ipv6
 make
@@ -31,7 +29,8 @@ sudo make install
 
 * Build and install xorgxrdp
 ```
-cd "${BD}"/xorgxrdp
+tar xvfz xorgxrdp-0.2.0.tar.gz
+cd "${BD}"/xorgxrdp-0.2.0
 ./bootstrap
 ./configure
 make
@@ -49,4 +48,3 @@ ln -s /usr/local/sbin/xrdp-sesman /usr/sbin
 sudo systemctl enable xrdp
 sudo service xrdp start
 ```
-
