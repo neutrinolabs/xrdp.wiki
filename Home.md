@@ -18,7 +18,7 @@
 
 ## Building from sources
 * [CentOS] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions))
-* [Debian] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-Debian-6)
+* [Debian/Ubuntu] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-Debian-8)
 * [Fedora] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-Fedora-19---20)
 * [openSUSE] (https://github.com/neutrinolabs/xrdp/wiki/Building-on-openSUSE-13.x)   
 
