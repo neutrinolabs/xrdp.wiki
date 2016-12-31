@@ -1,22 +1,26 @@
 # Introduction
 These are steps for building xrdp 0.9.1, on debian 8 (jessie) system. 
 Buildprocess, as described here, confirmed working on 31.12.2016 on Ubuntu-Gnome 16.4.1.
+There are still caveats with ubuntu due to systemd integration
 
-xrdp can you several backends: 
-* `Xorg`: use the existing `Xorg` installation and add a module `xorgxrdp` for providing modules for RDP suppport
+xrdp can one of these backends: 
+* `xorgxrdp`: use the existing `Xorg` installation and add a module `xorgxrdp` for providing modules for RDP suppport
 * `X11rdp`: a dedicated X server compiled from sources for `xrdp`
 * `Xvnc`: a VNC server with X11 support
 
 The preferred backend is `xorgxrdp`
 This configuration only activate the `Xorg` backend, so when connecting with a RDP client, be sure to use this session type.
 
+## Dependencies
 
 * Install xrdp's dependencies
 ```
 sudo apt-get install git autoconf libtool pkg-config gcc g++ make  libssl-dev libpam0g-dev libjpeg-dev libx11-dev libxfixes-dev libxrandr-dev  flex bison libxml2-dev intltool xsltproc xutils-dev python-libxml2 g++ xutils libfuse-dev libmp3lame-dev nasm libpixman-1-dev xserver-xorg-dev
 ```
 
-* Clone xrdp and xorgxrdp repository from GitHub
+## Sources for xrdp and xorgxrdp
+
+Get sources from the release page, or clone xrdp and xorgxrdp repository from GitHub if you need the devel branch:
 ```
 BD=`pwd`
 mkdir -p "${BD}"/git/neutrinolabs
@@ -59,9 +63,10 @@ sudo service xrdp start
 ```
 
 
-### Compile X11rdp
+## Compilation of X11rdp
 If you don't want to use the xorgxrdp module, you can still build a local Xserver dedicated to xrdp: X11rdp
 ```
    cd xorg/X11R7.6
    ./buildx.sh /opt/X11rdp
+   sudo ln -s /opt/X11rdp/bin/X11rdp /usr/bin
 ```
