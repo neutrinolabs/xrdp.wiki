@@ -20,7 +20,7 @@ wget https://github.com/neutrinolabs/xorgxrdp/releases/download/v0.2.0/xorgxrdp-
 * Build and install xrdp server (Adapt the configure line to activate your needed features)
 ```
 tar xvfz xrdp-0.9.1.tar.gz
-cd "${DB}"/xrdp-0.9.1
+cd "${BD}"/xrdp-0.9.1
 ./bootstrap
 ./configure --enable-fuse --disable-rfxcodec --enable-mp3lame --enable-pixman --disable-painter --disable-ipv6
 make
