@@ -1,4 +1,5 @@
-These are steps for building xrdp 0.9.1, on debian 8 (jessie) system
+These are steps for building xrdp 0.9.1, on debian 8 (jessie) system. 
+Buildprocess, as described here, confirmed working on 31.12.2016 on Ubuntu-Gnome 16.4.1.
 
 This configuration only activate the `Xorg` session, so when connecting with a RDP client, be sure to use this session type.
 
