@@ -1,7 +1,14 @@
+# Introduction
 These are steps for building xrdp 0.9.1, on debian 8 (jessie) system. 
 Buildprocess, as described here, confirmed working on 31.12.2016 on Ubuntu-Gnome 16.4.1.
 
-This configuration only activate the `Xorg` session, so when connecting with a RDP client, be sure to use this session type.
+xrdp can you several backends: 
+* `Xorg`: use the existing `Xorg` installation and add a module `xorgxrdp` for providing modules for RDP suppport
+* `X11rdp`: a dedicated X server compiled from sources for `xrdp`
+* `Xvnc`: a VNC server with X11 support
+
+The preferred backend is `xorgxrdp`
+This configuration only activate the `Xorg` backend, so when connecting with a RDP client, be sure to use this session type.
 
 
 * Install xrdp's dependencies
@@ -49,4 +56,13 @@ sudo make install
 ```
 sudo systemctl enable xrdp
 sudo service xrdp start
+```
+
+
+### Compile X11rdp
+If you don't want to use the xorgxrdp module, you can still build a local Xserver dedicated to xrdp: X11rdp
+```
+   cd xorg
+   cd X11R7.6
+   ./buildx.sh /opt/X11rdp
 ```
