@@ -10,17 +10,18 @@ sudo apt-get install git autoconf libtool pkg-config gcc g++ make  libssl-dev li
 
 * Clone xrdp and xorgxrdp repository from GitHub
 ```
-BD=´pwd´
-mkdir -p "${BD}"/git/neutrinolabs
-cd git/neutrinolabs
+BD=$(pwd)
+mkdir -p ${BD}/git/neutrinolabs
+cd ${BD}/git/neutrinolabs
 wget https://github.com/neutrinolabs/xrdp/releases/download/v0.9.1/xrdp-0.9.1.tar.gz
 wget https://github.com/neutrinolabs/xorgxrdp/releases/download/v0.2.0/xorgxrdp-0.2.0.tar.gz
 ```
 
 * Build and install xrdp server (Adapt the configure line to activate your needed features)
 ```
+cd ${BD}/git/neutrinolabs
 tar xvfz xrdp-0.9.1.tar.gz
-cd xrdp-0.9.1
+cd ${BD}/git/neutrinolabs/xrdp-0.9.1
 ./bootstrap
 ./configure --enable-fuse --disable-rfxcodec --enable-mp3lame --enable-pixman --disable-painter --disable-ipv6
 make
@@ -30,8 +31,9 @@ sudo ln -s /usr/local/sbin/xrdp{,-sesman} /usr/sbin
 
 * Build and install xorgxrdp
 ```
+cd ${BD}/git/neutrinolabs
 tar xvfz xorgxrdp-0.2.0.tar.gz
-cd "${BD}"/xorgxrdp-0.2.0
+cd ${BD}/git/neutrinolabs/xorgxrdp-0.2.0
 ./bootstrap
 ./configure
 make
