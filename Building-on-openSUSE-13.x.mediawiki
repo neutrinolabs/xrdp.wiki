@@ -15,7 +15,7 @@
  cd xrdp
 
 * this step is only needed it you don't want master branch. (ie: devel, v0.8, v1.0)
- git checkout v0.8
+ git checkout v0.9.1
 
  ./bootstrap
  ./configure --enable-fuse
