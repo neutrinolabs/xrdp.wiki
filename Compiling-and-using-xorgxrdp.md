@@ -48,7 +48,9 @@ The `configure` script will look for the actual Xorg location, so `lib` could be
 
 Use the "Xorg" (previously "Session manager") entry in the xrdp chooser when connected. The difference between "X11rdp" and "Xorg" entries in `xrdp.ini` in the value of the `code` key, which is 10 to X11rdp and 20 for Xorg.
 
-Xorg may be installed setuid root. That is not needed for xorgxrdp. Moreover, Xorg may refuse to work if the user is deemed to be non-local. To fix it, create a wrapper, say, `/usr/bin/XorgXrdp` with the following contents (that's for x86_64 Linux):
+Xorg may be installed setuid root. That is not needed for xorgxrdp. Moreover, Xorg may refuse to work if the user is deemed to be non-local. Starting with version 0.9.1, xrdp includes a fix that effectively suppresses setuid root. However, that fix requires Linux kernel 3.5 or newer.
+
+For older kernels and non-Linux systems, one possible fix is to create a wrapper around Xorg. Create a wrapper, say, `/usr/bin/XorgXrdp` with the following contents (that's for x86_64 Linux):
 
 ```
 #! /bin/sh
