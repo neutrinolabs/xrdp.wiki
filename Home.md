@@ -15,6 +15,7 @@
 * [xrdp hardware encoder project] (/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project)
 * [NeutrinoRDP Proxy module] (/neutrinolabs/xrdp/wiki/NeutrinoRDP-proxy-module-for-xrdp)
 * [Known issues with RDP clients] (/neutrinolabs/xrdp/wiki/RDP-clients-support-issues)
+* [Known issues with xrdp 0.9.1] (https://github.com/neutrinolabs/xrdp/wiki/Known-issues-with-xrdp-0.9.1)
 
 ## Building from sources
 * [CentOS] (/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions))
