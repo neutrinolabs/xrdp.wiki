@@ -5,32 +5,32 @@
 *Current Version:* 0.9.1
 
 ## General Updates
-* [TLS support in xrdp] (../TLS-security-layer)
-* [Compiling and using xorgxrdp] (../Compiling-and-using-xorgxrdp)
-* [Keyboard notes] (../Keyboard-notes) 
-* [Setting Russian keyboard layout] (../Example-of-xrdp_keyboard.ini-for-russian-keyboard)
-* [xrdp unchained](../xrdp-unchained)
-* [RAIL support in xrdp] (../RAIL-support-in-xrdp)
-* [xrdp broker project] (../xrdp-broker-project)
-* [xrdp hardware encoder project] (../xrdp-hardware-encoder-project)
-* [NeutrinoRDP Proxy module] (../NeutrinoRDP-proxy-module-for-xrdp)
-* [Known issues with RDP clients] (../RDP-clients-support-issues)
+* [TLS support in xrdp] (/neutrinolabs/xrdp/wiki/TLS-security-layer)
+* [Compiling and using xorgxrdp] (/neutrinolabs/xrdp/wiki/Compiling-and-using-xorgxrdp)
+* [Keyboard notes] (/neutrinolabs/xrdp/wiki/Keyboard-notes) 
+* [Setting Russian keyboard layout] (/neutrinolabs/xrdp/wiki/Example-of-xrdp_keyboard.ini-for-russian-keyboard)
+* [xrdp unchained](/neutrinolabs/xrdp/wiki/xrdp-unchained)
+* [RAIL support in xrdp] (/neutrinolabs/xrdp/wiki/RAIL-support-in-xrdp)
+* [xrdp broker project] (/neutrinolabs/xrdp/wiki/xrdp-broker-project)
+* [xrdp hardware encoder project] (/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project)
+* [NeutrinoRDP Proxy module] (/neutrinolabs/xrdp/wiki/NeutrinoRDP-proxy-module-for-xrdp)
+* [Known issues with RDP clients] (/neutrinolabs/xrdp/wiki/RDP-clients-support-issues)
 
 ## Building from sources
-* [CentOS] (../Building-on-CentOS-(or-Red-Hat-based-distributions))
-* [Debian/Ubuntu] (../Building-on-Debian-8)
-* [Fedora] (../Building-on-Fedora-19---20)
-* [openSUSE] (../Building-on-openSUSE-13.x)   
+* [CentOS] (/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions))
+* [Debian/Ubuntu] (/neutrinolabs/xrdp/wiki/Building-on-Debian-8)
+* [Fedora] (/neutrinolabs/xrdp/wiki/Building-on-Fedora-19---20)
+* [openSUSE] (/neutrinolabs/xrdp/wiki/Building-on-openSUSE-13.x)   
 
 ## Virtual Channel support
-* [Audio output support using PulseAudio sink] (../Audio-Output-Virtual-Channel-support-in-xrdp)
+* [Audio output support using PulseAudio sink] (/neutrinolabs/xrdp/wiki/Audio-Output-Virtual-Channel-support-in-xrdp)
 
 ## Codec support
 * RemoteFX codec 
 * TurboJPEG codec (using NeutrinoRDP client only)
 
 ## Misc
-* [Architecture] (../XRDP-Architecture-Overview)
-* [Coding Style] (../Coding-Style)
-* [Xorg versions] (../Xorg-versions)
-* [TODOs] (../XRDP-TODOs)
+* [Architecture] (/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
+* [Coding Style] (/neutrinolabs/xrdp/wiki/Coding-Style)
+* [Xorg versions] (/neutrinolabs/xrdp/wiki/Xorg-versions)
+* [TODOs] (/neutrinolabs/xrdp/wiki/XRDP-TODOs))
