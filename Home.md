@@ -20,7 +20,8 @@
 * [CentOS] (/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions))
 * [Debian/Ubuntu] (/neutrinolabs/xrdp/wiki/Building-on-Debian-8)
 * [Fedora] (/neutrinolabs/xrdp/wiki/Building-on-Fedora-19---20)
-* [openSUSE] (/neutrinolabs/xrdp/wiki/Building-on-openSUSE-13.x)   
+* [OpenSUSE] (/neutrinolabs/xrdp/wiki/Building-on-openSUSE-13.x)   
+* [Mac OS] (/neutrinolabs/xrdp/wiki/Building-on-OSX)
 
 ## Virtual Channel support
 * [Audio output support using PulseAudio sink] (/neutrinolabs/xrdp/wiki/Audio-Output-Virtual-Channel-support-in-xrdp)
