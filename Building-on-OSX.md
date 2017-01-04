@@ -1,26 +1,28 @@
 # Building xrdp on OSX
 
-Work in progress. You'll need at least openssl from macports or brew: since OSX 10.10, there is no more headers for openssl, but the libs (0.9.8) are still available. By default, linking xrdp against these old libraries will fail.
+Work in progress.
 
-## Prerequisite
-### Install openssl with brew if not installed
-`brew install openssl`
+Since Mac OS 10.10, the OpenSSL headers are not included with the Xcode command line tools. The libraries are available, but they are obsolete (0.9.8). Linking xrdp against those old libraries will fail. You'll need OpenSSL from MacPorts or Homebrew.
 
-### Build xrdp
-Get the tarball xrdp-0.9.1.tar.gz, and untar it.
-`./configure --prefix=/usr/local PKG_CONFIG_PATH=/usr/local/opt/openssl/lib/pkgconfig`
+## Prerequisites
 
-`sudo make install`
+* Install Xcode command line tools: ```xcode-select --install```
+* Install Homebrew: http://brew.sh/
+* Install OpenSSL from Homebrew: `brew install openssl`
+* Install XQuartz: https://www.xquartz.org/
 
-# Build xorgxrdp
-## Prerequisite
-### Install Xquartz
-The headers and binaries will go in `/opt/X11`
+## Build xrdp
+Get the release tarball xrdp-0.9.1.tar.gz and unpack it.
+```
+./configure PKG_CONFIG_PATH=/usr/local/opt/openssl/lib/pkgconfig
+make
+sudo make install
+```
 
-### Build xorgxrdp
-Get the tarball xorgrdp-0.2.0.tar.gz, and untar it.
-
-`./configure PKG_CONFIG_PATH=/opt/X11/lib/pkgconfig`
-
-
-`sudo make install`
+## Build xorgxrdp
+Get the release tarball xorgrdp-0.2.0.tar.gz and unpack it.
+```
+./configure PKG_CONFIG_PATH=/opt/X11/lib/pkgconfig
+make
+sudo make install
+```
