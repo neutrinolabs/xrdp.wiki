@@ -33,4 +33,4 @@
 * [Architecture] (/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
 * [Coding Style] (/neutrinolabs/xrdp/wiki/Coding-Style)
 * [Xorg versions] (/neutrinolabs/xrdp/wiki/Xorg-versions)
-* [TODOs] (/neutrinolabs/xrdp/wiki/XRDP-TODOs))
+* [TODOs] (/neutrinolabs/xrdp/wiki/XRDP-TODOs)
