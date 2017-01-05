@@ -10,3 +10,4 @@ Based on testing with xrdp v0.9.1
 |aFreeRDP|FreeRDP|1.2.0-beta1+android9|Android|White screen if RemoteFX is enabled|
 |Parallels Client|Parallels|15.5 (build 15675)|Mac OS|Either bitmap compression should be disabled on the client, or fastpath should be "none" or "input" on the server|
 |Remote Desktop Beta|Microsoft|8.2.29|Mac OS|Fonts are not shown on the login screen|
+|Jump Desktop|PhaseFive Systems|?|Mac OS|Can't connect to xrdp. (TLS issue, protocol PDU error)|
