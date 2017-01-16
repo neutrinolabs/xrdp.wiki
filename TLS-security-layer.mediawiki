@@ -16,9 +16,8 @@ Self-signed certificate can be generated using openssl tool:<br>
 in xrdp.ini file, set:
    security_layer=tls
 
-Notes:<br>
-1. Security layer negotiation is not fully implemented yet.<br>
-2. TLS direct connections are not supported by xrdp for now (http://msdn.microsoft.com/en-us/library/cc240799.aspx)
+Note:<br>
+TLS direct connections are not supported by xrdp for now (http://msdn.microsoft.com/en-us/library/cc240799.aspx)
 
 Enjoy,<br>
 Idan.
