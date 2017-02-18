@@ -11,7 +11,7 @@ xrdp can one of these backends:
 The preferred backend is `xorgxrdp`
 This configuration only activate the `Xorg` backend, so when connecting with a RDP client, be sure to use this session type.
 
-You must install at least one of these backend!
+You must install at least one of these backends!
 
 ## Dependencies
 
