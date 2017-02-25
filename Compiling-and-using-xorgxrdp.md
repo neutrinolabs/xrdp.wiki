@@ -23,7 +23,7 @@ The compilation is similar to that of xdrp itself.
 If xrdp was not installed to the system directory (`/usr`), you make need to specify the path to its pkg-config file at the configure stage:
 
 ```
-./configire PKG_CONFIG_PATH=/usr/local/libpkgconfig
+./configure PKG_CONFIG_PATH=/usr/local/libpkgconfig
 ```
 
 Alternatively, specify `XRDP_CFLAGS` and `XRDP_LIBS` so that XRDP_CFLAGS points the compiler to the `common` directory in the xrdp sources:
