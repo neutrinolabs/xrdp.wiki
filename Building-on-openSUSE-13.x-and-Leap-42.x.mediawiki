@@ -35,7 +35,7 @@
 
  sudo mkdir /opt/X11rdp
  sudo chmod 777 /opt/X11rdp
- sh buildx.sh /opt/X11rdp
+ sudo sh buildx.sh /opt/X11rdp
 
 * create the symbolic link for sesman
 
