@@ -26,7 +26,6 @@
 * copy suse's pam config file
  cp instfiles/pam.d/xrdp-sesman.other /etc/pam.d/xrdp-sesman
 
- 
 * this is X11rdp build step
 
 *; as normal user
