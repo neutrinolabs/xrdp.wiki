@@ -22,6 +22,8 @@
  make
 *; as root
  make install
+ sudo ln -s /usr/local/sbin/xrdp{,-sesman} /usr/sbin
+
 
 * copy suse's pam config file
  cp instfiles/pam.d/xrdp-sesman.other /etc/pam.d/xrdp-sesman
