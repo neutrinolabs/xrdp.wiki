@@ -11,7 +11,8 @@
   * MS RDP client for iOS can now connect using TLS security layer.
   * MS RDP client for Android can now connect to xrdp.
   * Large resolutions (4K) can be used with RemoteFX graphics.
-  * Multiple RemoteApps can be opened throguh NeutrinoRDP proxy module.
+  * Multiple RemoteApps can be opened throguh NeutrinoRDP proxy.
+  * TLS_ciphers is xrdp.ini is not limited to 63 chars no, its variabl-length.
   * Miscellaneous code cleanup and memory issues fixes
 
 -----------------------
