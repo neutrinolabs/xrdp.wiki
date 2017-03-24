@@ -12,7 +12,7 @@
   * MS RDP client for Android can now connect to xrdp.
   * Large resolutions (4K) can be used with RemoteFX graphics.
   * Multiple RemoteApps can be opened throguh NeutrinoRDP proxy.
-  * tls_ciphers is xrdp.ini is not limited to 63 chars now, its variable-length.
+  * tls_ciphers is xrdp.ini is not limited to 63 chars now, its variable-length. fixed an issue where tls_ciphers were ignored and rdp security layer could be used instead.
   * Miscellaneous code cleanup and memory issues fixes
 
 -----------------------
