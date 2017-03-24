@@ -1,3 +1,21 @@
+# Release notes for xrdp v0.9.1 (2016/03/xx)
+## New features
+  * RemoteFX codec support is now enabled by default.
+  * Bitmap updates support is now enabled by default.
+  * TLS ciphers suites and version is now logged.
+  * Connected computer name is now logged.
+  * Switched to Xorg (xorgxrdp) as the default backend now.
+
+## Bugfixes
+  * Parallels client for MacOS / iOS can now connect (audio redirection must be disabled on client or xrdp server though). 
+  * MS RDP client for iOS can now connect using TLS security layer.
+  * MS RDP client for Android can now connect to xrdp.
+  * Large resolutions (4K) can be used with RemoteFX graphics.
+  * Multiple RemoteApps can be opened throguh NeutrinoRDP proxy module.
+  * Miscellaneous code cleanup and memory issues fixes
+
+-----------------------
+
 # Release notes for xrdp v0.9.1 (2016/12/21)
 ## New features
   * New [xorgxrdp](https://github.com/neutrinolabs/xorgxrdp) backend using existing Xorg with additional modules
