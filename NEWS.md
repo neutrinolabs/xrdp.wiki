@@ -1,4 +1,4 @@
-# Release notes for xrdp v0.9.1 (2016/03/xx)
+# Release notes for xrdp v0.9.2 (2016/03/xx)
 ## New features
   * RemoteFX codec support is now enabled by default.
   * Bitmap updates support is now enabled by default.
