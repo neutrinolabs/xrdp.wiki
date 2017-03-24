@@ -1,6 +1,6 @@
 This page should help us when doing a new release.
 
-1. Bump version number in configure.ac
+1. Bump version number in configure.ac in devel branch
 2. Checkout a new version branch (for example, v0.9.2) based on devel branch.
 3. Merge version branch into master.
 4. Create an annotated tag (git tag -a) pointing to the version branch head
