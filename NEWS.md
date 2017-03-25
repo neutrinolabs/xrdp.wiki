@@ -5,6 +5,7 @@
   * TLS ciphers suites and version is now logged.
   * Connected computer name is now logged.
   * Switched to Xorg (xorgxrdp) as the default backend now.
+  * Miscellaneous RemoteFX codec mode improvements
 
 ## Bugfixes
   * Parallels client for MacOS / iOS can now connect (audio redirection must be disabled on client or xrdp server though). 
@@ -14,6 +15,7 @@
   * Multiple RemoteApps can be opened throguh NeutrinoRDP proxy.
   * tls_ciphers in xrdp.ini is not limited to 63 chars anymore, its variable-length. fixed an issue where tls_ciphers were ignored and rdp security layer could be used instead.
   * Miscellaneous code cleanup and memory issues fixes
+  * kill disconnected sessions feature is working with Xorg (xorgxrdp) backend
 
 -----------------------
 
