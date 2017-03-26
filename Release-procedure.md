@@ -1,5 +1,6 @@
 This page should help us when doing a new release.
 
+1. Make releases of all submodules.
 1. Bump version number in `configure.ac`, `NEWS.md`, `README.md`, `readme.txt`, and `xorg/X11R7.6/rdp/rdp.h` in devel branch. Make sure the old version is not left in any other file.
 1. Update `NEWS.md` with the latest changes.
 1. Review and update `README.md` as needed.
