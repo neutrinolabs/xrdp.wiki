@@ -5,7 +5,8 @@
   * TLS ciphers suites and version is now logged.
   * Connected computer name is now logged.
   * Switched to Xorg (xorgxrdp) as the default backend now.
-  * Miscellaneous RemoteFX codec mode improvements
+  * Miscellaneous RemoteFX codec mode improvements.
+  * Socket directory is configurable at the compile time.
 
 ## Bugfixes
   * Parallels client for MacOS / iOS can now connect (audio redirection must be disabled on client or xrdp server though). 
