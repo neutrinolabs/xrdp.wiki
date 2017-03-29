@@ -9,6 +9,6 @@ This page should help us when doing a new release.
 1. Merge version branch into master.
 1. Create an annotated gpg-signed tag (`git tag -a --sign`) pointing to the version branch head
 1. Make a clean checkout. Create the tarball (`./bootstrap && ./configure && make distcheck`).
-1. gpg-sign the tarball (`gpg -u <IDENTITY> --armor --sign xrdp-*.tar.gz`)
+1. gpg-sign the tarball (`gpg -u <IDENTITY> --armor --detach-sig --sign xrdp-*.tar.gz`)
 1. Create a GitHub release draft choosing the annotated tag already created, upload tarballs and their signature there (`xrdp-*.tar.gz`, `xrdp-*.tar.gz.asc`).
 1. Make the release draft final
