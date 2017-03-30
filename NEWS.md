@@ -1,4 +1,4 @@
-# Release notes for xrdp v0.9.2 (2016/03/xx)
+# Release notes for xrdp v0.9.2 (2017/03/30)
 ## New features
   * RemoteFX codec support is now enabled by default.
   * Bitmap updates support is now enabled by default.
@@ -16,8 +16,8 @@
   * Multiple RemoteApps can be opened throguh NeutrinoRDP proxy.
   * tls_ciphers in xrdp.ini is not limited to 63 chars anymore, it's variable-length.
   * Fixed an issue where tls_ciphers were ignored and rdp security layer could be used instead.
-  * Miscellaneous code cleanup and memory issues fixes.
   * Kill disconnected sessions feature is working with Xorg (xorgxrdp) backend.
+  * Miscellaneous code cleanup and memory issues fixes.
 
 -----------------------
 
