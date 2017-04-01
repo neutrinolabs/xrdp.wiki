@@ -1,9 +1,3 @@
-In order to work keyboard layout switching you must apply pull requests:
-
-for devel: https://github.com/neutrinolabs/xrdp/pull/364
-
-for master: https://github.com/neutrinolabs/xrdp/pull/363
-
 xrdp_keyboard.ini
 
     [default_rdp_layouts]
