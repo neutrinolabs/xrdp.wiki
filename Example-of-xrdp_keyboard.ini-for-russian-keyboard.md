@@ -17,7 +17,7 @@ xrdp_keyboard.ini
     
     [rdp_keyboard_ru]
     keyboard_type=4
-keyboard_type=7
+    keyboard_type=7
     keyboard_subtype=1
     model=pc105
     options=grp:alt_shift_toggle
