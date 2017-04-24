@@ -58,7 +58,7 @@
   You'll need to edit the systemd service files to point to the installed location.
   * `/usr/lib/systemd/system/xrdp.service`
   * `/usr/lib/systemd/system/xrdp-sesman.service`
-  Edit the lines that start with the following:
+  * Edit the lines that start with the following:
     * `ExecStart=`
     * `ExecStop=`
     * Change the path so it points to `/usr/local/sbin/<executible> <params>`
