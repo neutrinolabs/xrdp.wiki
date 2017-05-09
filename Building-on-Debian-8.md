@@ -37,7 +37,7 @@ cd "${BD}"/git/neutrinolabs
 tar xvfz xrdp-0.9.1.tar.gz
 cd "${BD}"/git/neutrinolabs/xrdp-0.9.1
 ./bootstrap
-./configure --enable-fuse --disable-rfxcodec --enable-mp3lame --enable-pixman --disable-painter --disable-ipv6
+./configure --enable-fuse --enable-mp3lame --enable-pixman
 make
 sudo make install
 sudo ln -s /usr/local/sbin/xrdp{,-sesman} /usr/sbin
