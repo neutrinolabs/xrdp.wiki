@@ -20,7 +20,7 @@ The compilation is similar to that of xdrp itself.
  sudo make install
 ```
 
-If xrdp was not installed to the system directory (`/usr`), you make need to specify the path to its pkg-config file at the configure stage:
+If xrdp was not installed to the system directory (`/usr`), you may need to specify the path to its pkg-config file at the configure stage:
 
 ```
 ./configure PKG_CONFIG_PATH=/usr/local/libpkgconfig
