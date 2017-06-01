@@ -8,7 +8,7 @@
    For bootstrap:
    sudo yum install autoconf automake libtool pkg-config
    For configure:
-   sudo yum install openssl-devel pam-devel libjpeg-devel fuse-devel TurboJPEG libX11-devel libXfixes-devel libXrandr-devel
+   sudo yum install openssl-devel pam-devel libjpeg-devel fuse-devel TurboJPEG libX11-devel libXfixes-devel libXrandr-devel nasm
    For make:
    sudo yum install binutils
    For /etc/init.d/xrdp status:
