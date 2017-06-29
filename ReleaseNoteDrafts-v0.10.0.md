@@ -6,12 +6,14 @@
 - Eliminate some hard-coded paths
 - Fix some keyboard layout integration (UK, Spanish)
 - Fix handle OS when IPv6 disabled #714
+- Fix TLS spins 100% CPU #728
+- Pick up the first section if given section(domain) doesn't match anything #750
 
 
 # Other changes
 - Log user-friendly messages when certificate/privkey is inaccessible 
 - Optimize startwm.sh for SUSE
-
+- Several cleanups and optimizations
 
 
 # Known Issues
