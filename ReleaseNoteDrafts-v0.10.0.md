@@ -5,12 +5,16 @@
 - Exit with failure status if port already in use #644
 - Eliminate some hard-coded paths
 - Fix some keyboard layout integration (UK, Spanish)
-- Fix IPv6 #714
+- Fix handle OS when IPv6 disabled #714
+
 
 # Other changes
+- Log user-friendly messages when certificate/privkey is inaccessible 
+- Optimize startwm.sh for SUSE
+
 
 
 # Known Issues
 - Windows 10 Creators Update mstsc.exe shows black screen in RFX mode
-- VNC backend cause disconnection
-- 32bit color + xorgxrdp + no RFX with mstsc.exe may cause protocol error
+- VNC backend may cause disconnection when clipboard enabled #755
+- 32 bit color + no RFX mode may cause disconnection because of protocol error #737
