@@ -10,3 +10,7 @@
 # New logging functions
 
 Almost all logs should be logged via `log_message()`. 
+
+## Usage of `g_write()`, `g_writeln()`
+
+Limited to using really need to write stdout. Ex. output of `xrdp -h`.
