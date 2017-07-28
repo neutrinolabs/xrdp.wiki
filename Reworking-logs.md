@@ -5,14 +5,28 @@ Don't have user to run xrdp/xrdp-sesman in foreground to investigate issues.
 
 # Current logging functions/macros (terribly confusing)
 
-* `g_writeln()`
-* `log_message()`
-* `LLOGLN()` macro uses `g_writeln()`
-* `LLOG()` macro uses `g_write()`
-* `DEBUG()` macro uses `g_writeln()` (debug build only)
-* `LOG_DBG()` macro uses `log_message(LOG_LEVEL_DEBUG, )` (debug build only)
+| name            | defined at                | type     | normal build                                                     | DEBUG                               |
+|-----------------|---------------------------|----------|------------------------------------------------------------------|-------------------------------------|
+| `g_writeln()`   | `comon/os_calls.h`        | function |                                                                  |                                     |
+| `log_message()` | `common/log.h`            | function |                                                                  |                                     |
+| `LLOGLN()`      | many files                | macro    | `do { if (_level < LOG_LEVEL) { g_write _args ; } } while (0)`   | ←                                   |
+| `LLOG()`        | many files                | macro    | `do { if (_level < LOG_LEVEL) { g_writeln _args ; } } while (0)` | ←                                   |
+| `DEBUG()`       | `common/defines.h`        | macro    | N/A                                                              | `g_writeln args;`                   |
+| `LOG_DBG()`     | `common/log.h`            | macro    | N/A                                                              | `log_message(LOG_LEVEL_DEBUG, )`    |
+| `LIB_DEBUG()`   | `common/defines.h`        | macro    | N/A                                                              | `_mod->server_msg(_mod, _text, 1);` |
+| `DLOG()`        | `libxrdp/xrdp_mppc_enc.c` | macro    | `do {} while (0)`                                                | `g_printf _args`                    |
 
 and more.
+
+## chansrv
+* `LOG()` macro uses `g_writeln()`
+* `LOGM()` macro uses `lg_message()`
+* `log_error()` uses `g_writeln()`
+* `log_always()` uses `g_writeln()`
+* `log_info()` uses `g_writeln()`
+* `log_debug()` uses `g_writeln()`
+
+
 
 # New logging functions
 
@@ -50,5 +64,10 @@ Limited to using really need to write stdout. Ex. output of `xrdp -h`.
 
 # Converting
 
-* `g_writeln()` -> `log_trace()`
-* `LOG_DBG()` -> `log_trace_verbose()`
+| before         | after                 |
+|----------------|-----------------------|
+| `g_writeln()`  | `log_trace()`         |
+| `DEBUG()`      | `log_trace_verbose()` |
+| `LLOGLN(0, )`  | `log_trace()`         |
+| `LLOGLN(10, )` | `log_trace_verbose()` |
+| `LOG_DBG()`    | `log_trace_verbose()` |
