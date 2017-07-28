@@ -19,6 +19,12 @@ Don't have user to run xrdp/xrdp-sesman in foreground to investigate issues.
 and more.
 
 ## chansrv
+
+| name     | defined at | type  | normal build                           | DEBUG |
+|----------|------------|-------|----------------------------------------|-------|
+| `LOG()`  | chansrv.h  | macro | `g_write ; g_writeln _params;`         | ←     |
+| `LOGM()` | chansrv.h  | macro | `do { log_message _args ; } while (0)` | ←     |
+
 * `LOG()` macro uses `g_writeln()`
 * `LOGM()` macro uses `lg_message()`
 * `log_error()` uses `g_writeln()`
