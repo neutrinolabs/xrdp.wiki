@@ -71,7 +71,7 @@ Limited to using really need to write stdout. Ex. output of `xrdp -h`.
 | `LLOGLN(0, )`   | `log_trace()`               |
 | `LLOGLN(10, )`  | `log_trace_verbose()`       |
 | `LOG_DBG()`     | `log_trace_verbose()`       |
-| `DLOG()`        | log_trace()`                |
+| `DLOG()`        | `log_trace_verbose()`       |
 | `log_message()` | `log_*()` matching log level |
 | `LIB_DEBUG()`   | ?                           |
 
