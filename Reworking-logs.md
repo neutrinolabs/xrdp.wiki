@@ -19,20 +19,14 @@ Don't have user to run xrdp/xrdp-sesman in foreground to investigate issues.
 and more.
 
 ## chansrv
-
-| name     | defined at | type  | normal build                           | DEBUG |
-|----------|------------|-------|----------------------------------------|-------|
-| `LOG()`  | chansrv.h  | macro | `g_write ; g_writeln _params;`         | ←     |
-| `LOGM()` | chansrv.h  | macro | `do { log_message _args ; } while (0)` | ←     |
-
-* `LOG()` macro uses `g_writeln()`
-* `LOGM()` macro uses `lg_message()`
-* `log_error()` uses `g_writeln()`
-* `log_always()` uses `g_writeln()`
-* `log_info()` uses `g_writeln()`
-* `log_debug()` uses `g_writeln()`
-
-
+| name           | defined at | type  | normal build                           | DEBUG |
+|----------------|------------|-------|----------------------------------------|-------|
+| `LOG()`        | chansrv.h  | macro | `g_write ; g_writeln _params;`         | ←     |
+| `LOGM()`       | chansrv.h  | macro | `do { log_message _args ; } while (0)` | ←     |
+| `log_error()`  | many files | macro | `g_write ; g_writeln _params;`         | ←     |
+| `log_always()` | many files | macro | `g_write ; g_writeln _params;`         | ←     |
+| `log_info()`   | many files | macro | `g_write ; g_writeln _params;`         | ←     |
+| `log_debug()`  | many files | macro | `g_write ; g_writeln _params;`         | ←     |
 
 # New logging functions
 
@@ -70,10 +64,15 @@ Limited to using really need to write stdout. Ex. output of `xrdp -h`.
 
 # Converting
 
-| before         | after                 |
-|----------------|-----------------------|
-| `g_writeln()`  | `log_trace()`         |
-| `DEBUG()`      | `log_trace_verbose()` |
-| `LLOGLN(0, )`  | `log_trace()`         |
-| `LLOGLN(10, )` | `log_trace_verbose()` |
-| `LOG_DBG()`    | `log_trace_verbose()` |
+| before          | after                       |
+|-----------------|-----------------------------|
+| `g_writeln()`   | `log_trace()`               |
+| `DEBUG()`       | `log_trace_verbose()`       |
+| `LLOGLN(0, )`   | `log_trace()`               |
+| `LLOGLN(10, )`  | `log_trace_verbose()`       |
+| `LOG_DBG()`     | `log_trace_verbose()`       |
+| `DLOG()`        | log_trace()`                |
+| `log_message()` | `log_*()` matching log level |
+| `LIB_DEBUG()`   | ?                           |
+
+## chansrv
