@@ -1,3 +1,5 @@
+***still work in progress***
+
 # Goal
 
 Eliminate all logs written to stdout/stdout. All logs should be written to log files.
