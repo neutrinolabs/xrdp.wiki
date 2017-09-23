@@ -12,6 +12,7 @@ Since Mac OS 10.10, the OpenSSL headers are not included with the Xcode command 
 * Install Automake + Autoconf: `brew install automake`
 * Instal Libtool: `brew install libtool`
 * Install pkgconfig: `brew install pkgconfig`
+* Install nasm: `brew install nasm` (needed by librfxcodec)
 * Install XQuartz: https://www.xquartz.org/
 
 ## Build xrdp
