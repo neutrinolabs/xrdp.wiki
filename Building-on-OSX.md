@@ -9,6 +9,8 @@ Since Mac OS 10.10, the OpenSSL headers are not included with the Xcode command 
 * Install Xcode command line tools: ```xcode-select --install```
 * Install Homebrew: http://brew.sh/
 * Install OpenSSL from Homebrew: `brew install openssl`
+* Install Automake + Autoconf: `brew install automake`
+* Install pkgconfig: `brew install pkgconfig`
 * Install XQuartz: https://www.xquartz.org/
 
 ## Build xrdp
