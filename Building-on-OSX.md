@@ -17,7 +17,8 @@ Since Mac OS 10.10, the OpenSSL headers are not included with the Xcode command 
 
 ## Build xrdp
 Get the release tarball xrdp-0.9.1.tar.gz and unpack it.
-```
+```bash
+./bootstrap
 ./configure PKG_CONFIG_PATH=/usr/local/opt/openssl/lib/pkgconfig
 make
 sudo make install
@@ -25,7 +26,8 @@ sudo make install
 
 ## Build xorgxrdp
 Get the release tarball xorgrdp-0.2.0.tar.gz and unpack it.
-```
+```bash
+./bootstrap
 ./configure PKG_CONFIG_PATH=/opt/X11/lib/pkgconfig
 make
 sudo make install
