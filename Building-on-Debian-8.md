@@ -1,6 +1,6 @@
 # Introduction
-These are steps for building xrdp 0.9.1, on debian 8 (jessie) system. 
-Buildprocess, as described here, confirmed working on 31.12.2016 on Ubuntu-Gnome 16.4.1.
+These are steps for building xrdp 0.9.4, on debian 8 (jessie) system. 
+Buildprocess, as described here, confirmed working on 09.10.2017 on Ubuntu-Gnome 16.4.1.
 There are still caveats with ubuntu due to systemd integration
 
 xrdp can one of these backends: 
@@ -27,15 +27,15 @@ Get sources from the release page, or clone xrdp and xorgxrdp repository from Gi
 BD=`pwd`
 mkdir -p "${BD}"/git/neutrinolabs
 cd "${BD}"/git/neutrinolabs
-wget https://github.com/neutrinolabs/xrdp/releases/download/v0.9.1/xrdp-0.9.1.tar.gz
-wget https://github.com/neutrinolabs/xorgxrdp/releases/download/v0.2.0/xorgxrdp-0.2.0.tar.gz
+wget https://github.com/neutrinolabs/xrdp/releases/download/v0.9.4/xrdp-0.9.4.tar.gz
+wget https://github.com/neutrinolabs/xorgxrdp/releases/download/v0.2.4/xorgxrdp-0.2.4.tar.gz
 ```
 
 * Build and install xrdp server (Adapt the configure line to activate your needed features)
 ```
 cd "${BD}"/git/neutrinolabs
-tar xvfz xrdp-0.9.1.tar.gz
-cd "${BD}"/git/neutrinolabs/xrdp-0.9.1
+tar xvfz xrdp-0.9.4.tar.gz
+cd "${BD}"/git/neutrinolabs/xrdp-0.9.4
 ./bootstrap
 ./configure --enable-fuse --enable-mp3lame --enable-pixman
 make
@@ -46,8 +46,8 @@ sudo ln -s /usr/local/sbin/xrdp{,-sesman} /usr/sbin
 * Build and install xorgxrdp
 ```
 cd "${BD}"/git/neutrinolabs
-tar xvfz xorgxrdp-0.2.0.tar.gz
-cd "${BD}"/git/neutrinolabs/xorgxrdp-0.2.0
+tar xvfz xorgxrdp-0.2.4.tar.gz
+cd "${BD}"/git/neutrinolabs/xorgxrdp-0.2.4
 ./bootstrap
 ./configure
 make
@@ -68,7 +68,7 @@ sudo service xrdp start
 ## Compilation of X11rdp
 If you don't want to use the xorgxrdp module, you can still build a local Xserver dedicated to xrdp: X11rdp
 ```
-   cd xorg/X11R7.6
+   cd "${BD}"/git/neutrinolabs/xorg/X11R7.6
    ./buildx.sh /opt/X11rdp
    sudo ln -s /opt/X11rdp/bin/X11rdp /usr/bin
 ```
