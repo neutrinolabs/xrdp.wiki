@@ -58,3 +58,11 @@ exec /lib64/ld-linux-x86-64.so.2 /usr/bin/Xorg "$@"
 ```
 
 Adjust `sesman.ini` to call `XorgXrdp` instead of `Xorg`.
+
+
+
+Most distributions now provide a config file for this problem: Edit `/etc/X11/Xwrapper.config` (ubuntu, Debian): 
+```
+allowed_users=anybody
+needs_root_rights=no
+```
