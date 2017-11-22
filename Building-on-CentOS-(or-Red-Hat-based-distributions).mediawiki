@@ -1,8 +1,8 @@
 * Install Pre-requisites for Red Hat based distributions (7.X??)
    yum update
    yum install finger cmake patch gcc make autoconf libtool automake pkgconfig openssl-devel gettext file \
-   yum install pam-devel libX11-devel libXfixes-devel libjpeg-devel \
-   yum install flex bison gcc-c++ libxslt perl-libxml-perl xorg-x11-font-utils xmlto-tex
+    pam-devel libX11-devel libXfixes-devel libjpeg-devel libXrandr-devel nasm\
+    flex bison gcc-c++ libxslt perl-libxml-perl xorg-x11-font-utils xmlto-tex
 
 * Install Pre-requisites for Red Hat based distributions (6.X)
    For bootstrap:
