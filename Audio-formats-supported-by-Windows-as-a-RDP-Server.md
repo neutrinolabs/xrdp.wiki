@@ -1,7 +1,6 @@
-# Audio formats supported by Windows as a RDP Server
 Summary of [Server Audio Formats and Version PDU](https://msdn.microsoft.com/en-us/library/cc240956.aspx) sent from Windows.
 
-## Windows 7 Enterprise SP1
+# Windows 7 Enterprise SP1
 | wFormatTag | nChannels | nSamplesPerSec | nAvgBytesPerSec | nBlockAlign | wBitsPerSample | cbSize |
 |------------|-----------|----------------|-----------------|-------------|----------------|--------|
 | 0x000001   | 2         | 44100          | 176400          | 4           | 16             | 0      |
@@ -27,7 +26,7 @@ Summary of [Server Audio Formats and Version PDU](https://msdn.microsoft.com/en-
 | 0x000031   | 1         | 22050          | 4478            | 65          | 0              | 2      |
 | 0x000031   | 1         | 44100          | 8957            | 65          | 0              | 2      |
 
-## Windows 10 Pro 1709 build 16299.64
+# Windows 10 Pro 1709 build 16299.64
 
 | wFormatTag | nChannels | nSamplesPerSec | nAvgBytesPerSec | nBlockAlign | wBitsPerSample | cbSize |
 |------------|-----------|----------------|-----------------|-------------|----------------|--------|
