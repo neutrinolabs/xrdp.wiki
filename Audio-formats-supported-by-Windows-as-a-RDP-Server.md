@@ -1,4 +1,5 @@
-# Supported Windows as a Server
+# Audio formats supported by Windows as a RDP Server
+Summary of [Server Audio Formats and Version PDU](https://msdn.microsoft.com/en-us/library/cc240956.aspx) sent from Windows.
 
 ## Windows 7 Enterprise SP1
 | wFormatTag | nChannels | nSamplesPerSec | nAvgBytesPerSec | nBlockAlign | wBitsPerSample | cbSize |
