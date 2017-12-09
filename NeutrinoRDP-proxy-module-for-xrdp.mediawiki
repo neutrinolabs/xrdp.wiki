@@ -13,7 +13,7 @@ you can find NeutrinoRDP client branch [https://github.com/neutrinolabs/Neutrino
 
 == How to build NeutrinoRDP Proxy Module? ==
 1. Build NeutirnoRDP client
-* walk through NeutrinoRDP [http://www.xrdp.org/index.php?option=com_content&view=article&id=28:building-neutrinordp-client-on-centos-debian&catid=2:documents&Itemid=7 building guide].
+* walk through NeutrinoRDP [compilation steps](https://github.com/neutrinolabs/NeutrinoRDP/wiki/Compilation).
 
 2. Build xrdp with neutrinordp proxy module
 * Note that we don't need to build X11rdp in proxy scenario.
