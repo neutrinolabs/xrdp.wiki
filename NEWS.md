@@ -1,3 +1,24 @@
+# Release notes for xrdp v0.9.5 (2017/12/xx)
+
+## Security fixes
+* Fix local denial of service [CVE-2017-16927](http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-16927) 
+
+## New features
+* SSH agent forwarding via RDP #867 #868 FreeRDP/FreeRDP#4122
+* Support horizontal wheel properly #928
+
+
+
+
+## Other changes
+* Add US Dvorak keyboard #929
+* Add Finnish keyboard #972
+
+## Known issues
+* 
+
+
+
 # Release notes for xrdp v0.9.4 (2017/09/28)
 
 ## New features
