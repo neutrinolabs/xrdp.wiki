@@ -1,0 +1,84 @@
+# Prerequisites
+Prepare xrdp source in your home directory. Of course you can choose another directory.
+ 
+```
+cd ~
+git clone https://github.com/neutrinolabs/xrdp.git
+```
+
+# Debian 9
+
+## Prerequisites
+
+Some build tools and package development tools are required. Make sure install the tools.
+
+```
+apt install build-essential dpkg-dev
+```
+
+## How to build
+In this instruction, pulseaudio version is **10.0**. Replace the version number in this instruction if your environment have different versions.
+
+Install pulseaudio and requisite packages to build pulseaudio.
+
+```
+apt install pulseaudio
+apt build-dep pulseaudio
+```
+
+Fetch the pulseaudio source . You'll see `pulseaudio-10.0` directory in your current directory.
+
+```
+apt source pulseaudio
+```
+
+Enter into the directory and build the pulseaudio package.
+
+```
+cd pulseaudio-10.0
+dpkg-buildpackage -rfakeroot -uc -b
+```
+
+Enter into pulse directory in xrdp source.
+```
+cd ~/xrdp/sesman/chansrv/pulse
+nano Makefile
+```
+
+Edit the `Makefile`. Replace `/tmp/pulseaudio-10.0` with your pulseaudio source directory.
+```diff
+diff --git a/sesman/chansrv/pulse/Makefile b/sesman/chansrv/pulse/Makefile
+index 74977221..395ef0a0 100644
+--- a/sesman/chansrv/pulse/Makefile
++++ b/sesman/chansrv/pulse/Makefile
+@@ -3,7 +3,7 @@
+ #
+ 
+ # change this to your pulseaudio source directory
+-PULSE_DIR = /tmp/pulseaudio-10.0
++PULSE_DIR = /home/debian/pulseaudio-10.0
+ CFLAGS    = -Wall -O2 -I$(PULSE_DIR) -I$(PULSE_DIR)/src -DHAVE_CONFIG_H -fPIC
+ 
+ all: module-xrdp-sink.so module-xrdp-source.so
+```
+
+Finally, let's make. You'll have two .so files `module-xrdp-sink.so` and `module-xrdp-source.so`.
+```
+make
+```
+
+## Install
+
+Install these two .so files into the pulseaudio modules directory. Typically, the directory is `/usr/lib/pulse-10.0/modules`. Look into the directory with `ls` command. You'll see lots of `module-*.so` files.
+
+```
+for f in *.so; do install -s -m 644 $f /usr/lib/pulse-10.0/modules; done
+```
+
+This command is equivalent to following:
+```
+install -s -m 644 module-xrdp-sink.so /usr/lib/pulse-10.0/modules
+install -s -m 644 module-xrdp-source.so /usr/lib/pulse-10.0/modules
+```
+
+Well done! Pulseaudio modules should be properly built and installed.
