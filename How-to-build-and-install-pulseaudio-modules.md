@@ -8,6 +8,8 @@ git clone https://github.com/neutrinolabs/xrdp.git
 
 # Debian 9
 
+This instruction also should be applicable for Ubuntu family.
+
 ## Prerequisites
 
 Some build tools and package development tools are required. Make sure install the tools.
