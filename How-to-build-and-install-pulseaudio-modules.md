@@ -81,12 +81,39 @@ Finally, let's make. You'll have two .so files `module-xrdp-sink.so` and `module
 make
 ```
 
+## Other distro
+
+First off, find out your pulseaudio version using `pulseaudio --version` command. Download the tarball of the pulseaudio version that you have.
+
+* https://freedesktop.org/software/pulseaudio/releases/
+
+After downloading the tarball, extact the tarball and `cd` into the source directory, then run `./configure`.
+```
+wget https://freedesktop.org/software/pulseaudio/releases/pulseaudio-10.0.tar.xz
+tar xf pulseaudio-10.0.tar.gz
+cd pulseaudio-10.0
+./configure
+```
+
+If additional packages are required to run `./configure`, install requisite packages depending on your environment.
+
+Next, enter into pulse directory in xrdp source and replace `/tmp/pulseaudio-10.0` in `Makefile` with your pulseaudio source directory.
+
+```
+cd ~/xrdp/sesman/chansrv/pulse
+nano Makefile
+```
+
+Finally, let's make. You'll have two .so files `module-xrdp-sink.so` and `module-xrdp-source.so`.
+```
+make
+```
+
 # Install
 
 Install process is not distro specific except for install destination.  Install built two .so files into the pulseaudio modules directory. Typically, `/usr/lib/pulse-10.0/modules` for Debian, `/usr/lib64/pulse-10.0/modules` for CentOS 7. Other distro might have different path. Find out the right path for your distro. 
 
 Look into the directory with `ls` command. You'll see lots of `module-*.so` files. There's the place!
-
 
 ```
 cd ~/xrdp/sesman/chansrv/pulse
@@ -100,3 +127,8 @@ install -s -m 644 module-xrdp-source.so /usr/lib/pulse-10.0/modules
 ```
 
 Well done! Pulseaudio modules should be properly built and installed.
+
+
+# See if it works
+
+To see if it works, run `pavumeter` in the xrdp session.  Playback any YouTube video in Firefox. You'll see "Showing signal levels of **xrdp sink**" and volume meter moving.
