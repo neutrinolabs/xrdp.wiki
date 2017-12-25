@@ -25,7 +25,7 @@
 * [Mac OS](/neutrinolabs/xrdp/wiki/Building-on-OSX)
 
 ## Virtual Channel support
-* [Audio output support using PulseAudio sink](/neutrinolabs/xrdp/wiki/Audio-Output-Virtual-Channel-support-in-xrdp)
+* [How to set up audio redirection](/neutrinolabs/xrdp/wiki/How-to-set-up-audio-redirection)
 
 ## Codec support
 * RemoteFX codec 
