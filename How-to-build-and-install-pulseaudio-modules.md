@@ -87,7 +87,9 @@ Install process is not distro specific except for install destination.  Install 
 
 Look into the directory with `ls` command. You'll see lots of `module-*.so` files. There's the place!
 
+
 ```
+cd ~/xrdp/sesman/chansrv/pulse
 for f in *.so; do install -s -m 644 $f /usr/lib/pulse-10.0/modules; done
 ```
 
