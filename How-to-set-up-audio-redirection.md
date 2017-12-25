@@ -1,6 +1,3 @@
-The latest version of this document can be seen 
-
-
 # Overview
 xrdp supports audio redirection using PulseAudio, which is a sound system for
 POSIX operating systems. Server to client redirection is compliant to Remote
