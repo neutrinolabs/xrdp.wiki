@@ -1,3 +1,8 @@
+NOTE: This document has been merged into the following document:
+https://github.com/neutrinolabs/xrdp/wiki/How-to-set-up-audio-redirection
+
+This document is kept only for the record. Please refer the above document from now on.
+
 ## Audio Output Virtual Channel support in xrdp
 
 xrdp supports audio output (server to client) redirection using PulseAudio, which  is a sound system for Linux systems.
@@ -104,7 +109,3 @@ The `PULSE_SCRIPT` environment variable will point to xrdp's own "default.pa" fi
 You can find that default.pa file in `/etc/xrdp/pulse/default.pa`. 
 
 Note: the xrdp default.pa is separate/distinct from your linux system's /etc/pulse/default.pa configuration file.
-
-
-
-
