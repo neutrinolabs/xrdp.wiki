@@ -21,7 +21,7 @@
 * Suppress some misleading logs #964
 * Add Finnish keyboard #972
 * Add more user-friendlier description about Xorg config #974
-
+* Renew pulseaudio document #984
 * Lots of cleanups and refactoring
 
 ## Known issues
