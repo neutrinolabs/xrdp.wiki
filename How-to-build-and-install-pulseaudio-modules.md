@@ -1,5 +1,11 @@
+# Overview
+xrdp supports audio redirection using PulseAudio, which is a sound system for POSIX operating systems. Server to client redirection is compliant to Remote Desktop Procol standard [[MS-RDPEA]](https://msdn.microsoft.com/en-us/library/cc240933.aspx) 
+but client to server redirection implementation is proprietary. Accordingly, server to client redirection is available with many of RDP clients including Microsoft client but client to server redirection requires NeutrinoRDP client, not available with other clients.
+
+Here is how to build pulseaudio modules for your distro, so you can have audio support through xrdp.
+
 # Prerequisites
-Prepare xrdp source in your home directory. Of course you can choose another directory.
+Prepare xrdp source in your home directory. Of course, you can choose another directory.
  
 ```
 cd ~
@@ -8,7 +14,7 @@ git clone https://github.com/neutrinolabs/xrdp.git
 
 # Debian 9
 
-This instruction also should be applicable for Ubuntu family.
+This instruction also should be applicable to Ubuntu family.
 
 ## Prerequisites
 
@@ -19,7 +25,7 @@ apt install build-essential dpkg-dev
 ```
 
 ## How to build
-In this instruction, pulseaudio version is **10.0**. Replace the version number in this instruction if your environment have different versions.
+In this instruction, pulseaudio version is **10.0**. Replace the version number in this instruction if your environment has different versions.
 
 Install pulseaudio and requisite packages to build pulseaudio.
 
