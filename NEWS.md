@@ -15,7 +15,6 @@
 * Implement vsock support #930 #935 #948
 * Avoid 100% CPU usage on SSL accept #956
 
-
 ## Other changes
 * Add US Dvorak keyboard #929
 * Suppress some misleading logs #964
@@ -27,6 +26,7 @@
 ## Known issues
 * Audio redirection by MP3 codec doesn't sound with some client, use AAC instead #965
 
+-----------------------
 
 # Release notes for xrdp v0.9.4 (2017/09/28)
 
@@ -52,6 +52,8 @@
   * Windows 10 (1703) shows black blank screen in RemoteFX mode
    * This issue is already fixed at Insider Preview build 16273
 
+-----------------------
+
 # Release notes for xrdp v0.9.3.1 (2017/08/16)
 
 This release fixes a trivial packaging issue #848 occurred in v0.9.3.  The issue only affects systemd systems.  This release is principally for distro packagers or users who compile & install xrdp from source.
@@ -60,6 +62,8 @@ Users who running xrdp on these systems don't need to upgrade from v0.9.3 to v0.
 
 * Linux systems without systemd
 * non-Linux systems such as BSD operating systems
+
+-----------------------
 
 # Release notes for xrdp v0.9.3 (2017/07/15)
 
