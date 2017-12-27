@@ -1,14 +1,15 @@
-# Release notes for xrdp v0.9.5 (2017/12/xx)
+# Release notes for xrdp v0.9.5 (2017/12/27)
 
 ## Security fixes
 * Fix local denial of service [CVE-2017-16927](http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-16927) #958 #979
 
 ## New features
+* Add a new log level TRACE more verbose than DEBUG #835 #944
 * SSH agent forwarding via RDP #867 #868 FreeRDP/FreeRDP#4122
 * Support horizontal wheel properly #928
 
 ## Bug fixes
-* Add a new log level TRACE more verbose than DEBUG #835 944
+
 * Avoid use of hard-coded sesman port #895
 * Workaround for corrupted display with Windows Server 2008 using NeutrinoRDP #869
 * Fix glitch in audio redirection by AAC #910 #936
@@ -20,7 +21,7 @@
 * Suppress some misleading logs #964
 * Add Finnish keyboard #972
 * Add more user-friendlier description about Xorg config #974
-* Renew pulseaudio document #984
+* Renew pulseaudio document #984 #985
 * Lots of cleanups and refactoring
 
 ## Known issues
