@@ -8,7 +8,7 @@
 
 ## Install Dev tools
   ```bash
-  yum groupinstall -y 'Developer Tools'
+  yum groupinstall -y 'Development Tools'
   ```
 
 ## Set Graphical Target
