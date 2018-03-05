@@ -27,3 +27,8 @@ xrdp_keyboard.ini
     [layouts_map_ru]
     rdp_layout_us=us,ru
     rdp_layout_ru=us,ru
+
+
+or you can execute this command, but after re-login you should repeat the command.
+
+    setxkbmap -layout us,ru -variant ',winkeys' -option 'grp:alt_shift_toggle,grp_led:scroll'
