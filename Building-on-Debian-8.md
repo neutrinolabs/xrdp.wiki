@@ -20,6 +20,8 @@ You must install at least one of these backends!
 sudo apt-get install git autoconf libtool pkg-config gcc g++ make  libssl-dev libpam0g-dev libjpeg-dev libx11-dev libxfixes-dev libxrandr-dev  flex bison libxml2-dev intltool xsltproc xutils-dev python-libxml2 g++ xutils libfuse-dev libmp3lame-dev nasm libpixman-1-dev xserver-xorg-dev
 ```
 
+Note for Ubuntu 16.04: if your system is using `-hwe-16.04` suffixed packages (for example `linux-generic-hwe-16.04` and `xserver-xorg-core-hwe-16.04`), then the `-dev` packages also need to be `-hwe-16.04` suffixed (i.e. make sure `xserver-xorg-dev` is not installed and `xserver-xorg-dev-hwe-16.04` is installed instead).
+
 ## Sources for xrdp and xorgxrdp
 
 Get sources from the release page, or clone xrdp and xorgxrdp repository from GitHub if you need the devel branch:
