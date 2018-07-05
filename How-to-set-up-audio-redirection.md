@@ -56,7 +56,7 @@ Enter into the directory and build the pulseaudio package.
 Finally, let's make. You'll have two .so files `module-xrdp-sink.so` and
 `module-xrdp-source.so`.
 
-    cd ~/xrdp/sesman/chansrv/pulse
+    cd ~/sesman/chansrv/pulse
     make PULSE_DIR="~/pulseaudio-11.1"
 
 ## Other distro
