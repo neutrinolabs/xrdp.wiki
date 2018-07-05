@@ -52,11 +52,12 @@ Enter into the directory and build the pulseaudio package.
 
     cd pulseaudio-11.1
     ./configure
+    make
 
 Finally, let's make. You'll have two .so files `module-xrdp-sink.so` and
 `module-xrdp-source.so`.
 
-    cd ~/sesman/chansrv/pulse
+    cd ~/xrdp/sesman/chansrv/pulse
     make PULSE_DIR="~/pulseaudio-11.1"
 
 ## Other distro
@@ -80,7 +81,7 @@ packages depending on your environment.
 Finally, let's make. You'll have two .so files `module-xrdp-sink.so` and
 `module-xrdp-source.so`.
 
-    cd ~/sesman/chansrv/pulse
+    cd ~/xrdp/sesman/chansrv/pulse
     make PULSE_DIR="~/pulseaudio-11.1"
 
 # Install
@@ -94,7 +95,7 @@ your distro.
 Look into the directory with `ls` command. You'll see lots of `module-*.so`
 files. There's the place!
 
-    cd ~/sesman/chansrv/pulse
+    cd ~/xrdp/sesman/chansrv/pulse
     for f in *.so; do install -s -m 644 $f /usr/lib/pulse-11.1/modules; done
 
 This command is equivalent to following:
