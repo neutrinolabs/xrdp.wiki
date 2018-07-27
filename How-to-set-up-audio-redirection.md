@@ -65,7 +65,7 @@ Finally, let's make. You'll have two .so files `module-xrdp-sink.so` and
 First off, find out your pulseaudio version using `pulseaudio --version`
 command. Download the tarball of the pulseaudio version that you have.
 
-# Notes for Centos 7.5: You will need to build these modules using  pulseaudio-10.0-5.el7.src.rpm file or it wont work.
+**Notes for Centos 7.5:** You will need to build these modules using  pulseaudio-10.0-5.el7.src.rpm file or it wont work.
 
 * https://freedesktop.org/software/pulseaudio/releases/
 
