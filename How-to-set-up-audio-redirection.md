@@ -92,7 +92,8 @@ built two .so files into the pulseaudio modules directory. Typically,
 CentOS 7. Other distro might have different path. Find out the right path for
 your distro. 
 
-**Notes for Centos 7.5:** You will need to build these modules using  [pulseaudio-10.0-5.el7.src.rpm](http://vault.centos.org/7.5.1804/os/Source/SPackages/pulseaudio-10.0-5.el7.src.rpm) file or it wont work.
+**Notes for Centos 7.5:** You will need to build these modules using  pulseaudio-10.0-5.el7.src.rpm file or it wont work.
+
 
 Look into the directory with `ls` command. You'll see lots of `module-*.so`
 files. There's the place!
