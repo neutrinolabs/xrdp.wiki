@@ -91,8 +91,8 @@ Finally, let's make. You'll have two .so files `module-xrdp-sink.so` and
 Install process is not distro specific except for install destination. Install
 built two .so files into the pulseaudio modules directory. Typically,
 `/usr/lib/pulse-11.1/modules` for Debian, `/usr/lib64/pulse-11.1/modules` for
-CentOS 7. Other distro might have different path. Find out the right path for
-your distro.
+CentOS 7. Other distro might have different path. Find out the right path and
+version that matches your distro/system.
 
 Look into the directory with `ls` command. You'll see lots of `module-*.so`
 files. There's the place!
