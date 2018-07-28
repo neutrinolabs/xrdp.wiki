@@ -17,8 +17,8 @@ directory.
     cd ~
     git clone https://github.com/neutrinolabs/xrdp.git
 
-In this instruction, pulseaudio version is **11.1**. Replace the version number
-in this instruction if your environment has different versions. You can find
+In this instruction, pulseaudio version is **11.1**. You need to **replace the version
+number in this instruction** if your environment has different versions. You can find
 out your pulseaudio version executing the following command:
 
     pulseaudio --version
@@ -90,7 +90,7 @@ Finally, let's make. You'll have two .so files `module-xrdp-sink.so` and
 
 Install process is not distro specific except for install destination. Install
 built two .so files into the pulseaudio modules directory. Typically,
-`/usr/lib/pulse-11.1/modules` for Debian, `/usr/lib64/pulse-11.1/modules` for
+`/usr/lib/pulse-11.1/modules` for Debian, `/usr/lib64/pulse-10.0/modules` for
 CentOS 7. Other distro might have different path. Find out the right path and
 version that matches your distro/system.
 
