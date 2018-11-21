@@ -70,7 +70,7 @@ sudo service xrdp start
 ## Compilation of X11rdp
 If you don't want to use the xorgxrdp module, you can still build a local Xserver dedicated to xrdp: X11rdp
 ```
-cd "${BD}"/git/neutrinolabs/xorg/X11R7.6
+cd "${BD}"/git/neutrinolabs/xrdp-0.9.4/xorg/X11R7.6
 ./buildx.sh /opt/X11rdp
 sudo ln -s /opt/X11rdp/bin/X11rdp /usr/bin
 ```
