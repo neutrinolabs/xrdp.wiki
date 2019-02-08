@@ -32,3 +32,13 @@ Get the release tarball xorgrdp-0.2.0.tar.gz and unpack it.
 make
 sudo make install
 ```
+
+## Ok, whats next?
+
+- service is in 
+```
+❯ which xrdp
+/usr/local/sbin/xrdp
+```
+- How do we make this service auto start on macOS High Sierra?
+- can run `sudo /usr/local/sbin/xrdp` and connect via client.. but produces black screen why?
