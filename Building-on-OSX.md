@@ -35,7 +35,7 @@ sudo make install
 
 ## Ok, whats next?
 
-- service is in 
+- service is in ... 
 ```
 ❯ which xrdp
 /usr/local/sbin/xrdp
