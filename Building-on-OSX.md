@@ -63,3 +63,5 @@ Make sure you re-run the configuration generation before compiling again:
 ./bootstrap
 ./configure PKG_CONFIG_PATH=/usr/local/opt/openssl/lib/pkgconfig
 ```
+
+**Tested Versions:** MacOS 10.14.3 with XRDP v0.9.9
