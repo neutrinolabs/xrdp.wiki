@@ -56,3 +56,10 @@ sudo make install
 **Fix:** The local libraries in /usr/local/include directory are outdated despite updated libraries being installed on the system as part of the OSX commandline tools. As a workaround to tell g++/clang to ignore the outdated libaries in this directory, change the directory name: 
 
 `# mv /usr/local/include /usr/local/include_old`
+
+Make sure you re-run the configuration generation before compiling again:
+
+```
+./bootstrap
+./configure PKG_CONFIG_PATH=/usr/local/opt/openssl/lib/pkgconfig
+```
