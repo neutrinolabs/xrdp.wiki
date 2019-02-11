@@ -42,3 +42,17 @@ sudo make install
 ```
 - How do we make this service auto start on macOS High Sierra?
 - can run `sudo /usr/local/sbin/xrdp` and connect via client.. but produces black screen why?
+
+## Common Troubleshooting Notes
+
+### Unknown Type Error
+
+**Error:** Compiling xrdp fails and the console spits out a bunch of unknown type errors
+
+**Example:** `/usr/include/sys/resource.h:198:2: error: unknown type name 'uint64_t'
+        uint64_t ri_system_time;
+        ^`
+
+**Fix:** The local libraries in /usr/local/include directory are outdated despite updated libraries being installed on the system as part of the OSX commandline tools. As a workaround to tell g++/clang to ignore the outdated libaries in this directory, change the directory name: 
+
+`# mv /usr/local/include /usr/local/include_old`
