@@ -35,12 +35,15 @@ sudo make install
 
 ## Ok, whats next?
 
+- The remaining work is to be able to start X with the xrdpxorg module. This is the actual stopper.
+
+
 - service is in ... 
 ```
 ❯ which xrdp
 /usr/local/sbin/xrdp
 ```
-- How do we make this service auto start on macOS High Sierra?
+- a launchDaemon will be responsible to start the service (not needed for the moment)
 - can run `sudo /usr/local/sbin/xrdp` and connect via client.. but produces black screen why?
 
 ## Common Troubleshooting Notes
