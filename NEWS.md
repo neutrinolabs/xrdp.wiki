@@ -1,3 +1,124 @@
+# Release notes for xrdp v0.9.9 (2018/12/25)
+
+# Release cycle
+From the next release, release cycle will be changed from quarterly to every
+4 months. xrdp will be released in April, August, December.
+
+# New features
+* Disconnection by idle timeout (requires xorgxrdp v0.2.9 or later) #1227
+* Glyph cache v2 (fixes no font issue on iOS/macOS/Android client) #367 #1235
+
+# Bug fixes
+* Fix xrdp-chansrv crashes caused in drive redirection #1202 #1225
+* Fix build with FDK AAC v2 #1257
+* Do not enable RemoteApp if the INFO_RAIL flag is not set (RDP-RDP proxy) #1253
+
+# Other changes
+* Add Spanish Latin Amarican keyboard #1237 #1240 #1244
+* Dynamic channel improvements #1222 #1224
+* Remove some deprecated sesman session types #1232
+* Refactoring and cleanups
+
+# Known issues
+* FreeRDP 2.0.0-rc4 or later might not able to connect to xrdp due to
+  xrdp's bad-mannered behaviour, add `+glyph-cache` option to FreeRDP to connect #1266
+* Audio redirection by MP3 codec doesn't sound with some client, use AAC instead #965
+
+-----------------------
+
+# Release notes for xrdp v0.9.8 (2018/09/25)
+
+## Deprecation notice
+We removed TLSv1 and TLSv1.1 from the default config. The current default is TLSv1.2
+and TLSv1.3. Users can whenever re-enable these early TLS versions by editing xrdp.
+To use TLSv1.3, OpenSSL or LibreSSL must support TLSv1.3. You can know the OpenSSL
+or LibreSSL version by `xrdp --version` command that compiled with xrdp.
+
+## Other topics
+
+Pulseaudio modules has been removed from xrdp source tree since it is actually
+independent and not part of xrdp. The repository has been moved to:
+https://github.com/neutrinolabs/pulseaudio-module-xrdp
+
+If you want to use audio redirection, make sure install the module separately.
+
+## New features
+* Add TLSv1.3 support #1193
+
+## Bug fixes
+* Ensure unmount redirected drive on fatal X error #1140
+
+## Other changes
+* Show more helpful message if xrdp-dis failed #1206
+* Pass pulse socket name via environment variable #1198
+* Fix xrdp's log path in man page #1168
+
+# Release notes for xrdp v0.9.7 (2018/06/29)
+
+## Deprecation notice
+x11rdp has been removed from xrdp reposiory and stored in the separate repository.
+Checkout [x11rdp repository](https://github.com/neutrionlabs/x11rdp) if you still need x11rdp.
+In most cases, [xorgxrdp](https://github.com/neutrinolabs/xorgxrdp) can replace x11rdp.
+
+## Bug fixes
+* Fix endianness detection on ppc64el #1082
+* Fix a bug xrdp file copy slow #1112 #1132
+* Copy the PAM session environment for the reconnect script #1120
+* Accept fullpath for DefaultWindowManager, ReconnectScript #1147
+
+## Other changes
+* Add PAM support for Arch Linux #1078
+* Show OpenSSL version to '--version' CLI option #1096
+* Separate x11rdp from xrdp repository #1104
+* Support sesrun start xorgxrdp sessions #1108
+* Show configure summary when configure is done #1126 #1134 #1137
+* Less spit on the console when sesman starts #1142
+* Fix memory leaks #1146
+* Separate rc script for FreeBSD into xrdp and xrdp-sesman #1153
+* Improve documents and helps
+
+## Known issues
+* Audio redirection by MP3 codec doesn't sound with some client, use AAC instead #965
+
+-----------------------
+
+# Release notes for xrdp v0.9.6 (2018/03/26)
+
+## Compatibility notice
+Exclamation mark (`!`) has been removed from comment out symbol of config files.
+Use number sign (`#`) or semicolon (`;`) instead. As a result of this change, now
+you can use exclamation mark as config value such as in `tls_ciphers`.
+
+```
+tls_ciphers=HIGH:!aNULL:!eNULL:!EXPORT:!RC4
+```
+
+See also: #1033
+
+## macOS supports
+Please note that xrdp still doesn't support macOS officially so far.
+However, a volunteer is working on macOS compatibility.
+
+* Generate dylibs for macOS #1015
+* Add PAM support for macOS #1021
+
+## Bug fixes
+* Make listen check before daemon fork #988
+* Fix xrdp sometimes become zombie processes #1000
+* Include hostname in sesman password file name #1006 #1007 #1076
+* Fix default startwm.sh to use bash explicitly #1009 #1049
+* Fix the issue FreeBSD doesn't acknowledge terminated sessions #1016 #1030
+
+## Other changes
+* Add Swiss French keyboard #1053
+* Improve perfect forward secrecy, explicitly enable ECDHE/DHE #1024 #1052 #1063
+* Lots of leak fixes, cleanups and refactoring
+
+## Known issues
+* Audio redirection by MP3 codec doesn't sound with some client, use AAC instead #965
+
+-----------------------
+
 # Release notes for xrdp v0.9.5 (2017/12/27)
 
 ## Security fixes
