@@ -1,3 +1,7 @@
+# Release notes for xrdp v0.9.10 (2019/04/TBD)
+
+-----------------------
+
 # Release notes for xrdp v0.9.9 (2018/12/25)
 
 # Release cycle
