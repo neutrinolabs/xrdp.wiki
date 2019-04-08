@@ -6,10 +6,13 @@
 ## Bug fixes
 * Fix the issue libscp v1 not setting width but height twice #1293
 * Fix the issue reconnecting to session causes duplicate drive entries in fuse fs #1299
-
+* Fix default_wm and reconnect_sh refer wrong path after sesman caught SIGUP #1315
+* Shutdown xrdp more responsively #1325
 
 ## Other changes
 * Add Danish Keyboard #1290
+* Put xrdp- prefix to some executables appear in man page #1313
+* Replace some URLs from SF.net to xrdp.org #1313
 
 ## Known issues
 * FreeRDP 2.0.0-rc4 or later might not able to connect to xrdp due to
