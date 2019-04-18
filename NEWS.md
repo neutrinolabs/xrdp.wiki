@@ -1,13 +1,15 @@
 # Release notes for xrdp v0.9.10 (2019/04/TBD)
 
 ## New features
-* Restrict outbound (server->client) clipboard transfer #1298
+* Restrict outbound (server->client) clipboard transfer, configured in `sesman.ini` #1298
 
 ## Bug fixes
 * Fix the issue libscp v1 not setting width but height twice #1293
 * Fix the issue reconnecting to session causes duplicate drive entries in fuse fs #1299
-* Fix default_wm and reconnect_sh refer wrong path after sesman caught SIGUP #1315
+* Fix default_wm and reconnect_sh refer wrong path after sesman caught SIGUP #1315 #1331
 * Shutdown xrdp more responsively #1325
+* Improve remote file lookup in drive redirection #996 #1327 
+* Overwriting & appending to existing files is are now supported #1327
 
 ## Other changes
 * Add Danish Keyboard #1290
