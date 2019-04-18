@@ -1,5 +1,8 @@
 # Release notes for xrdp v0.9.10 (2019/04/TBD)
 
+## Special thanks
+Thank you for matt335672 contributing to lots of improvements in drive redirection!
+
 ## New features
 * Restrict outbound (server->client) clipboard transfer, configured in `sesman.ini` #1298
 
