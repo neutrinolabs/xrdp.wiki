@@ -1,3 +1,9 @@
+# Disclaimer
+
+xrdp on macOS is supported so far, but we welcome your contributions and volunteers. This document is brought by contributors. Feel free to edit this document but we xrdp team are not involved xrdp on macOS.
+
+To whom want to use xrdp on macOS, **SHARE YOUR KNOWLEDGE WITH EACH OTHER**.
+
 # Building xrdp on OSX
 
 Work in progress.
