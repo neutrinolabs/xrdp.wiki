@@ -1,3 +1,9 @@
+# Disclaimer
+
+This is not written by xrdp developers. xrdp developers does not guarantee the correctness of the content.
+
+# view desktop of connected users
+
 So. this is a lifehack, how to view desktop of connected to xrdp server users.
 Just make user by template: User№
 example: user1, user111, user214.
