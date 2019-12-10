@@ -1,5 +1,18 @@
 # Release notes for xrdp v0.9.12 (2019/12/TBD)
 
+## Bug fixes
+* Fix "The log reference is NULL" error when sesman startup #1425
+* Fix behavior when shmem_id changes #1439
+* Make vsock config accept -1 for cid and port #1441
+* Cleanup refresh rect and check stream bounds #1437
+
+## Other changes
+* Proprietary microphone redirection via rdpsnd is now default off
+  RDP compatible microphone redirection is on instead #1427
+* Skip connecting to chansrv when no channels enabled #1393
+* Add openSUSE's pam rules #1442
+* Do not terminate xrdp daemon when caught SIGHUP #1319
+
 ## Known issues
 * FreeRDP 2.0.0-rc4 or later might not able to connect to xrdp due to
   xrdp's bad-mannered behaviour, add `+glyph-cache` option to FreeRDP to connect #1266
