@@ -1,7 +1,6 @@
-# Release notes for xrdp v0.9.13 (2020/03/DD)
+# Release notes for xrdp v0.9.13 (2020/03/11)
 
-This release is an intermediate bugfix release. The previous version has some regressions on drive redirection.
-Sorry for the breakage and inconvenience.
+This release is an intermediate bugfix release. The previous version v0.9.12 has some regressions on drive redirection.
 
 ## Bug fixes (drive redirection related)
 * Fix chansrv crashes with segmentation fault (regression in #1449) #1487
