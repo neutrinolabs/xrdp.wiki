@@ -74,3 +74,12 @@ Make sure you re-run the configuration generation before compiling again:
 ```
 
 **Tested Versions:** MacOS 10.14.3 with XRDP v0.9.9
+
+## Possible Source of Insight
+
+Has anyone looked into the changes made by this user on MacRumors?
+https://forums.macrumors.com/threads/how-to-control-your-mac-using-win-rdp-client-xrdp-compiling-guide-on-osx.1770325/
+
+He or she packaged everything up with version 0.6.0 (ancient, yes), but it just works on MacOS Mojave, as long as you disable SIP before installing (haven't tested on Catalina).
+
+(I apologize if this is the wrong place to put this. I couldn't find any open issues that seemed fitting. Feel free to delete/move this where appropriate...)
