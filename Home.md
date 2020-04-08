@@ -31,9 +31,16 @@
 * RemoteFX codec 
 * TurboJPEG codec (using NeutrinoRDP client only)
 
-## Misc
+## Developer information
 * [Architecture](/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
 * [Coding Style](/neutrinolabs/xrdp/wiki/Coding-Style)
+* [Running cppcheck in development](/neutrinolabs/xrdp/wiki/Running-cppcheck-in-development)
+* [The socksdir directory](/neutrinolabs/xrdp/wiki/The-socksdir-directory)
+
+## Packaging information
+* [Running the xrdp process as non root](/neutrinolabs/xrdp/wiki/Running-the-xrdp-process-as-non-root)
+
+## Misc
 * [Xorg versions](/neutrinolabs/xrdp/wiki/Xorg-versions)
 * [TODOs](/neutrinolabs/xrdp/wiki/XRDP-TODOs)
 * [Drive redirection features](/neutrinolabs/xrdp/wiki/Drive-redirection-features)
