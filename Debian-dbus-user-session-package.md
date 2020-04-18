@@ -1,7 +1,7 @@
 # Using the console and XRDP together in Debian / Ubuntu / Mint
 Some users of Debian derivatives have noted that XRDP cannot be used by a user if the same user is logged in to the machine's graphical console.
 
-If your way of working requires this functionality, you will need to remove the package `dbus-user-session` from your system.
+If your way of working requires this functionality, you will need to remove the package `dbus-user-session` from your system and replace it with `dbus-x11`
 
 More information can be found with the command `apt show dbus-user-session`, which at the time of writing contains the following paragraphs:-
 
