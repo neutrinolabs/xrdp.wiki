@@ -44,3 +44,4 @@
 * [Xorg versions](/neutrinolabs/xrdp/wiki/Xorg-versions)
 * [TODOs](/neutrinolabs/xrdp/wiki/XRDP-TODOs)
 * [Drive redirection features](/neutrinolabs/xrdp/wiki/Drive-redirection-features)
+* [Using the console and XRDP together in Debian / Ubuntu / Mint](/neutrinolabs/xrdp/wiki/Debian-dbus-user-session-package)
