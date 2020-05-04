@@ -19,4 +19,4 @@ More information can be found with the command `apt show dbus-user-session`, whi
 > artificially isolated from each other, remove this package and install
 > dbus-x11 instead.
 
-**Note:** Currently with the recently released Ubuntu 20.04 LTS, a logged in XRDP session can interfere with console logins. A resolution for this has not yet been found. Further technical information can be found under issue [#1559](../issues/1559)
+**Note:** Currently there are significant limitations with the GNOME edition of the recently released Ubuntu 20.04 LTS. These limitations prevent it being possible to use the same user simultaneously over XRDP and on the console. Further technical information can be found under issue [#1565](../issues/1565)
