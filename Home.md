@@ -16,6 +16,7 @@
 * [NeutrinoRDP Proxy module](/neutrinolabs/xrdp/wiki/NeutrinoRDP-proxy-module-for-xrdp)
 * [Known issues with RDP clients](/neutrinolabs/xrdp/wiki/RDP-clients-support-issues)
 * [Known issues with xrdp 0.9.1](https://github.com/neutrinolabs/xrdp/wiki/Known-issues-with-xrdp-0.9.1)
+* [Xvnc multi-monitor / resize support](https://github.com/neutrinolabs/xrdp/wiki/Xvnc-backend---Multi-monitor-and-resize-support)
 
 ## Building from sources
 * [CentOS](/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions))
