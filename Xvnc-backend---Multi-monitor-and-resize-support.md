@@ -24,7 +24,7 @@ Previous versions of XRDP did not resize the RDP client when connecting to an ex
 
 # Technical notes
 ## Simulating previous behaviour
-The previous version of XRDP, where different sessions are created for different initial connection sizes can be approached by changing the `Policy` setting in `sesman.ini` - see `sesman.ini(5)`.
+The previous version of XRDP, where different sessions are created for different initial connection sizes can be approached by changing the `Policy` setting in `sesman.ini` - see `sesman.ini(5)`. Be aware that changing this setting will change it for all backends you may be using.
 
 ## Disabling server resize with TigerVNC
 If you are using TigerVNC and you do not wish to have the server resize to the client, you will probably to set `disabled_encodings_mask=1` for the connection in `xrdp.ini`.
