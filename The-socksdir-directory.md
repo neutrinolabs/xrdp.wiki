@@ -7,7 +7,7 @@ The directory is currently a flat directory containing names qualified by the lo
 | File   |  Created by? | Used by? | More info  |
 |:--     | :--          | :--      | :--      |
 | `xrdpapi_$DISPLAY`                 | chansrv   | session applications | [see below](#xrdpapi_display) |
-| `xrdp_chansrv_$DISPLAY`            | chansrv   | XRDP process         | [see below](#xrdp_chansrv_display) |
+| `xrdp_chansrv_socket_$DISPLAY`     | chansrv   | XRDP process         | [see below](#xrdp_chansrv_socket_display) |
 | `xrdp_chansrv_audio_in_socket_$DISPLAY`  | chansrv   | session pulseaudio server | [see below](#xrdp_chansrv_audio_)  |
 | `xrdp_chansrv_audio_out_socket_$DISPLAY` | chansrv   | session pulseaudio server | [see below](#xrdp_chansrv_audio_)  |
 | `xrdp_display_$DISPLAY`            | xorgxrdp module  | XRDP process         | [see below](#xrdp_display_display) |
@@ -18,8 +18,10 @@ An up-to-date list can be found in the source file `common/xrdp_sockets.h`.
 ## xrdpapi_$DISPLAY
 Socket used for communicating with chansrv by libxrdpapi applications (e.g. `vrplayer`)
 
-## xrdp_chansrv_$DISPLAY
+## xrdp_chansrv_socket_$DISPLAY
 This socket is connected to by the XRDP process (`xrdp(8)`). It carries virtual channel data between XRDP and chansrv.
+
+This socket is only present in the file system while chansrv is awaiting a connection from `xrdp(8)`. The listening socket is removed when `xrdp(8)` connects to prevent concurrent connections to chansrv. It is re-created when the connection to `xrdp(8)` is closed.
 
 ## xrdp_chansrv_audio_*
 These sockets are connected to by the pulseaudio server in the user's session.
