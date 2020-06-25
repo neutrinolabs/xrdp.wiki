@@ -23,6 +23,8 @@ This release is an intermediate bugfix release. The previous version v0.9.12 has
   xrdp's bad-mannered behaviour, add `+glyph-cache` option to FreeRDP to connect #1266
 * Audio redirection by MP3 codec doesn't sound with some client, use AAC instead #965
 
+-----------------------
+
 # Release notes for xrdp v0.9.12 (2019/12/28)
 
 ## Bug fixes
@@ -109,7 +111,7 @@ Thank you for matt335672 contributing to lots of improvements in drive redirecti
 
 -----------------------
 
-## Release notes for xrdp v0.9.9 (2018/12/25)
+# Release notes for xrdp v0.9.9 (2018/12/25)
 
 ## Release cycle
 From the next release, release cycle will be changed from quarterly to every
