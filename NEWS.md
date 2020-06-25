@@ -1,3 +1,13 @@
+# Release notes for xrdp v0.9.13.1 (2020/06/TBD)
+
+This is a security fix release that includes fixes for the following local buffer overflow vulnerability.
+
+This update is recommended for all users. 
+
+* [CVE-2022-4044: Local users can perform a buffer overflow attack against the xrdp-sesman service and then impersonate it](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-4044)
+
+-----------------------
+
 # Release notes for xrdp v0.9.13 (2020/03/11)
 
 This release is an intermediate bugfix release. The previous version v0.9.12 has some regressions on drive redirection.
