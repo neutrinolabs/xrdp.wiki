@@ -40,6 +40,7 @@
 
 ## Packaging information
 * [Running the xrdp process as non root](/neutrinolabs/xrdp/wiki/Running-the-xrdp-process-as-non-root)
+* [Running a user logout script](/neutrinolabs/xrdp/wiki/Running-a-user-logout-script)
 
 ## Misc
 * [Xorg versions](/neutrinolabs/xrdp/wiki/Xorg-versions)
