@@ -1,10 +1,14 @@
-# Release notes for xrdp v0.9.13.1 (2020/06/TBD)
+# Release notes for xrdp v0.9.13.1 (2020/06/30)
 
 This is a security fix release that includes fixes for the following local buffer overflow vulnerability.
 
-This update is recommended for all users. 
-
 * [CVE-2022-4044: Local users can perform a buffer overflow attack against the xrdp-sesman service and then impersonate it](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-4044)
+
+This update is recommended for all xrdp users.
+
+## Special thanks
+
+Thanks to [Ashley Newson](https://github.com/ashleynewson) reporting the vulnerability and reviewing fix.
 
 -----------------------
 
