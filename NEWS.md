@@ -4,10 +4,11 @@
 
 ## New features
 * VNC resizing blah blah blah
+* Support Slackware for PAM #1558 #1560
 
 ## Bug fixes
 * Fix odd shift key behavior (workaround) #397 #1522
-* Fix Xorg path in document for Arch Linux #1448 #1529
+* Fix Xorg path in the document for Arch Linux #1448 #1529
 
 ## Other changes
 
