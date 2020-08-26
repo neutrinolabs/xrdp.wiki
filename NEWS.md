@@ -1,3 +1,17 @@
+# Release notes for xrdp v0.9.14 (2020/08/TBD)
+
+## New features
+* VNC resizing blah blah blah
+
+## Bug fixes
+
+## Other changes
+
+## Known issues
+* FreeRDP 2.0.0-rc4 or later might not able to connect to xrdp due to
+  xrdp's bad-mannered behaviour, add `+glyph-cache` option to FreeRDP to connect #1266
+* Audio redirection by MP3 codec doesn't sound with some client, use AAC instead #965
+
 # Release notes for xrdp v0.9.13.1 (2020/06/30)
 
 This is a security fix release that includes fixes for the following local buffer overflow vulnerability.
