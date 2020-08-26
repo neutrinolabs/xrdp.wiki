@@ -6,6 +6,8 @@
 * VNC resizing blah blah blah
 
 ## Bug fixes
+* Fix odd shift key behavior (workaround) #397 #1522
+* Fix Xorg path in document for Arch Linux #1448 #1529
 
 ## Other changes
 
