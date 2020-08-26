@@ -1,10 +1,10 @@
 # Release notes for xrdp v0.9.14 (2020/08/TBD)
 
-## Now VNC sessions can resize blah blah
-
 ## New features
-* VNC resizing blah blah blah
+* VNC sessions now resize by default on reconnection if you are using a suitable Xvnc server #1343
 * Support Slackware for PAM #1558 #1560
+
+VNC resizing is a significant change. It is described in more detail on the [XRDP Wiki](https://github.com/neutrinolabs/xrdp/wiki/Xvnc-backend---Multi-monitor-and-resize-support)
 
 ## Bug fixes
 * Fix odd shift key behavior (workaround) #397 #1522
