@@ -1,5 +1,7 @@
 # Release notes for xrdp v0.9.14 (2020/08/TBD)
 
+## Now VNC sessions can resize blah blah
+
 ## New features
 * VNC resizing blah blah blah
 
