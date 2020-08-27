@@ -10,7 +10,7 @@ These features will only be available if they are also supported by the VNC serv
 Because both features use the same protocol message, a VNC server which supports one of the features will almost certainly support the other one as well.
 
 # VNC servers supporting multi-monitor/resize
-At the time of writing, the only known VNC server which supports these features is TigerVNC (version 1.3.0 and later).
+At the time of writing, the only known VNC server which supports these features is [TigerVNC](https://github.com/tigervnc/tigervnc) (version 1.3.0 and later).
 
 # Resize behaviour
 ## Connecting (or reconnecting) to a VNC server supporting multi-monitor/resize
@@ -20,7 +20,7 @@ The VNC server is asked to configure its screen(s) to match the RDP client confi
 Providing the same colour depth is selected, the RDP client is resized to match the VNC server screen. If a different colour depth is used, a new session is created using the different colour depth.
 
 ## Change in reconnect behaviour
-Previous versions of XRDP did not resize the RDP client when connecting to an existing session of a different size. Instead, a different session was initiated. This behaviour was found to be confusing, as it is somewhat different from the Xorg backend behaviour.
+Previous versions of xrdp did not resize the RDP client when connecting to an existing session of a different size. Instead, a different session was initiated. This behaviour was found to be confusing, as it is somewhat different from the Xorg backend behaviour.
 
 # Technical notes
 ## Simulating previous behaviour
