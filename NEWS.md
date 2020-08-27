@@ -5,7 +5,8 @@
 * VNC sessions now resize by default on reconnection if you are using a suitable Xvnc server #1343
 * Support Slackware for PAM #1558 #1560
 
-The VNC changes are significant. They described in more detail on the [XRDP Wiki](https://github.com/neutrinolabs/xrdp/wiki/Xvnc-backend-:-Multi-monitor-and-resize-support)
+**[HEADS UP]** The VNC changes are significant. They described in more detail on the following wiki page.
+* [Xvnc backend : Multi monitor and resize support](https://github.com/neutrinolabs/xrdp/wiki/Xvnc-backend-:-Multi-monitor-and-resize-support)
 
 ## Bug fixes
 * Fix odd shift key behavior (workaround) #397 #1522
@@ -13,11 +14,13 @@ The VNC changes are significant. They described in more detail on the [XRDP Wiki
 * Fix Xorg path in the document for CentOS 8 #1646 #1647
 * Fix internal username/password buffer is smaller than RDP protocol specification #1648 #1653
 * Fix possible memory out-of-bounds accesses #1549
+* Fix memory allocation overflow #1557
 * Prevent chansrv input channels being scanned during a server reset #1595
+* Minor manpage fixes #1611
 
 ## Other changes
-* CI improvements
-* 
+* CI error fixes 
+* Introduce cppcheck
 
 ## Known issues
 * FreeRDP 2.0.0-rc4 or later might not able to connect to xrdp due to
