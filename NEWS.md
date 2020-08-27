@@ -10,6 +10,8 @@ The VNC changes are significant. They described in more detail on the [XRDP Wiki
 ## Bug fixes
 * Fix odd shift key behavior (workaround) #397 #1522
 * Fix Xorg path in the document for Arch Linux #1448 #1529
+* Fix Xorg path in the document for CentOS 8 #1646 #1647
+* Fix internal username/password buffer is smaller than RDP protocol specification #1648 #1653
 
 ## Other changes
 
