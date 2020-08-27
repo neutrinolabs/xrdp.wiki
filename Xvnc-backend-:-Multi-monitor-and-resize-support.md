@@ -1,7 +1,7 @@
 # Description
 The Xvnc backend is used to connect `xrdp(8)` to VNC servers.
 
-From version v0.9.14 of XRDP, the following features are supported by the Xvnc backend:-
+From version v0.9.14 of xrdp, the following features are supported by the Xvnc backend:-
 - multi-monitor (multi-head) support.
 - server resizes requested by the client.
 
