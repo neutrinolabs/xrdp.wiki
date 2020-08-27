@@ -12,8 +12,12 @@ The VNC changes are significant. They described in more detail on the [XRDP Wiki
 * Fix Xorg path in the document for Arch Linux #1448 #1529
 * Fix Xorg path in the document for CentOS 8 #1646 #1647
 * Fix internal username/password buffer is smaller than RDP protocol specification #1648 #1653
+* Fix possible memory out-of-bounds accesses #1549
+* Prevent chansrv input channels being scanned during a server reset #1595
 
 ## Other changes
+* CI improvements
+* 
 
 ## Known issues
 * FreeRDP 2.0.0-rc4 or later might not able to connect to xrdp due to
