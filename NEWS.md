@@ -1,9 +1,10 @@
-# Release notes for xrdp v0.9.14 (2020/08/TBD)
+# Release notes for xrdp v0.9.14 (2020/08/31)
 
 ## New features
 * VNC multi-monitor support if you are using a suitable Xvnc server #1343
 * VNC sessions now resize by default on reconnection if you are using a suitable Xvnc server #1343
 * Support Slackware for PAM #1558 #1560
+* Support Programmer Dvorak Keyboard #1663
 
 **[HEADS UP]** The VNC changes are significant. They described in more detail on the following wiki page.
 * [Xvnc backend : Multi monitor and resize support](https://github.com/neutrinolabs/xrdp/wiki/Xvnc-backend-:-Multi-monitor-and-resize-support)
@@ -16,6 +17,7 @@
 * Fix possible memory out-of-bounds accesses #1549
 * Fix memory allocation overflow #1557
 * Prevent chansrv input channels being scanned during a server reset #1595
+* Ignore TS_MULTIFRAGMENTUPDATE_CAPABILITYSET from client if fp disabled #1593
 * Minor manpage fixes #1611
 
 ## Other changes
