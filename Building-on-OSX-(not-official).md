@@ -50,7 +50,7 @@ sudo make install
 /usr/local/sbin/xrdp
 ```
 - a launchDaemon will be responsible to start the service (not needed for the moment)
-- can run `sudo /usr/local/sbin/xrdp` and connect via client.. but produces black screen why?
+- can run `sudo /usr/local/sbin/xrdp` and connect via client.. but produces black screen why? (Perhaps no window manager?)
 
 ## Common Troubleshooting Notes
 
