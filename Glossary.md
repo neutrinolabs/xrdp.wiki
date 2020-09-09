@@ -14,4 +14,6 @@
 
 **PDU**: an acronym for "Protocol Data Unit"
 
+**PR**: an acronym for "[Pull Request](http://oss-watch.ac.uk/resources/pullrequest)"
+
 **recv**: an abbreviation for "receive"
