@@ -37,6 +37,7 @@
 * [Coding Style](/neutrinolabs/xrdp/wiki/Coding-Style)
 * [Running cppcheck in development](/neutrinolabs/xrdp/wiki/Running-cppcheck-in-development)
 * [The socksdir directory](/neutrinolabs/xrdp/wiki/The-socksdir-directory)
+* [Glossary](/neutrinolabs/xrdp/wiki/Glossary)
 
 ## Packaging information
 * [Running the xrdp process as non root](/neutrinolabs/xrdp/wiki/Running-the-xrdp-process-as-non-root)
