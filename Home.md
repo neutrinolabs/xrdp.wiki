@@ -48,3 +48,4 @@
 * [TODOs](/neutrinolabs/xrdp/wiki/XRDP-TODOs)
 * [Drive redirection features](/neutrinolabs/xrdp/wiki/Drive-redirection-features)
 * [Using the console and XRDP together in Debian / Ubuntu / Mint](/neutrinolabs/xrdp/wiki/Debian-dbus-user-session-package)
+* [Using Authy/Google authenticator for 2FA with XRDP](/neutrinolabs/xrdp/wiki/Using-Authy-or-Google-Authenticator-for-2FA-with-XRDP)
