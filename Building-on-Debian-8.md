@@ -1,6 +1,7 @@
 # Introduction
 These are steps for building xrdp 0.9.4, on debian 8 (jessie) system. 
-Buildprocess, as described here, confirmed working on 09.10.2017 on Ubuntu-Gnome 16.4.1.
+Buildprocess, as described here, confirmed working on 09.10.2017 on Ubuntu-Gnome 16.4.1.  
+Confirmed working with versions XRDP_VER=0.9.14 and XORG_XRDP_VER=0.2.4 on Ubuntu 16.04.7.  
 There are still caveats with ubuntu due to systemd integration
 
 xrdp can one of these backends: 
@@ -29,7 +30,9 @@ Get sources from the release page, or clone xrdp and xorgxrdp repository from Gi
 BD=`pwd`
 mkdir -p "${BD}"/git/neutrinolabs
 cd "${BD}"/git/neutrinolabs
+# check https://github.com/neutrinolabs/xrdp/releases/latest to find the latest version
 wget https://github.com/neutrinolabs/xrdp/releases/download/v0.9.4/xrdp-0.9.4.tar.gz
+# check https://github.com/neutrinolabs/xorgxrdp/releases/latest to find the latest version
 wget https://github.com/neutrinolabs/xorgxrdp/releases/download/v0.2.4/xorgxrdp-0.2.4.tar.gz
 ```
 
