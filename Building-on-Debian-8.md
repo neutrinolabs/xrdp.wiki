@@ -17,7 +17,7 @@ You must install at least one of these backends!
 
 # Dependencies
 
-* Install xrdp's dependencies
+Install xrdp's dependencies:
 ```bash
 sudo apt-get install git autoconf libtool pkg-config gcc g++ make  libssl-dev libpam0g-dev \
              libjpeg-dev libx11-dev libxfixes-dev libxrandr-dev  flex bison libxml2-dev \
@@ -43,7 +43,7 @@ mv xrdp-0.9.4 "${XRDP_SRC_DIR}"  # renaming to make the other steps clearer
 ```
 Alternatively, clone the git repository if you need the devel branch: `git clone git@github.com:neutrinolabs/xrdp.git`.
 
-## Build the sources:
+## Build
 
 Note: adapt the `configure` line bellow to activate your needed features:
 
