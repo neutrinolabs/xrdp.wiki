@@ -93,8 +93,6 @@ sudo make install
 ```bash
 sudo systemctl enable xrdp
 sudo service xrdp start
-# optional: set the service to start after a reboot
-# sudo systemctl enable xrdp
 ```
 
 # Compilation of X11rdp
