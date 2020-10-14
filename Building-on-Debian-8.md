@@ -15,7 +15,7 @@ This configuration only activates the `Xorg` backend, so when connecting with a 
 
 You must install at least one of these backends!
 
-## Dependencies
+# Dependencies
 
 * Install xrdp's dependencies
 ```bash
@@ -30,63 +30,78 @@ Note for Ubuntu 16.04: if your system is using `-hwe-16.04` suffixed packages
 then the `-dev` packages also need to be `-hwe-16.04` suffixed  
 (i.e. make sure `xserver-xorg-dev` is not installed and `xserver-xorg-dev-hwe-16.04` is installed instead).
 
-## Sources for xrdp and xorgxrdp
-Define workspace where to build xrdp and xorgxrdp. Define the versions to build.
-Get sources from the release page, or clone xrdp and xorgxrdp repository from GitHub if you need the devel branch:
+# Build & Install xrdp
+
+## Get the sources 
+
+Check https://github.com/neutrinolabs/xrdp/releases/latest to find the latest version
 ```bash
-# define workspace
-GIT_WS="${PWD}"/git/neutrinolabs
-mkdir -p "${GIT_WS}"
-cd "${GIT_WS}"
-
-# check https://github.com/neutrinolabs/xrdp/releases/latest to find the latest version
-XRDP_VER=0.9.4
-# check https://github.com/neutrinolabs/xorgxrdp/releases/latest to find the latest version
-XORG_XRDP_VER=0.2.4
-
-wget "https://github.com/neutrinolabs/xrdp/releases/download/v${XRDP_VER}/xrdp-${XRDP_VER}.tar.gz"
-wget "https://github.com/neutrinolabs/xorgxrdp/releases/download/v${XORG_XRDP_VER}/xorgxrdp-${XORG_XRDP_VER}.tar.gz"
+XRDP_SRC_DIR="${PWD}"/xrdp
+wget https://github.com/neutrinolabs/xrdp/releases/download/v0.9.4/xrdp-0.9.4.tar.gz
+tar xvzf xrdp-0.9.4.tar.gz
+mv xrdp-0.9.4 "${XRDP_SRC_DIR}"  # renaming to make the other steps clearer
 ```
+Alternatively, clone the git repository if you need the devel branch: `git clone git@github.com:neutrinolabs/xrdp.git`.
 
-* Build and install xrdp server (Adapt the configure line to activate your needed features)
+## Build the sources:
+
+Note: adapt the `configure` line bellow to activate your needed features:
+
 ```bash
-cd "${GIT_WS}"
-tar xvfz xrdp-"${XRDP_VER}".tar.gz
-cd xrdp-"${XRDP_VER}"
+cd "${XRDP_SRC_DIR}"
 ./bootstrap
 ./configure --enable-fuse --enable-mp3lame --enable-pixman
 make
+```
+
+## Install the xrdp server on your system 
+
+If you have  xrdp installed from a debian/ubuntu package, remove it first with `sudo apt remove xrdp`.
+```bash
+cd "${XRDP_SRC_DIR}"
 sudo make install
 sudo ln -s /usr/local/sbin/xrdp{,-sesman} /usr/sbin
 ```
 
-* Build and install xorgxrdp
+# Build & Install xorgxrdp
+
+## Get the sources 
+Check https://github.com/neutrinolabs/xorgxrdp/releases/latest to find the latest version
 ```bash
-cd "${GIT_WS}"
-tar xvfz xorgxrdp-"${XORG_XRDP_VER}".tar.gz
-cd xorgxrdp-"${XORG_XRDP_VER}"
+XORG_XRDP_SRC_DIR="${PWD}"/xorgxrdp
+wget https://github.com/neutrinolabs/xorgxrdp/releases/download/v0.2.4/xorgxrdp-0.2.4.tar.gz
+tar xvzf xorgxrdp-0.2.4.tar.gz
+mv xorgxrdp-0.2.4 xorgxrdp  # renaming to make the other steps clearer
+```
+Alternatively, clone the git repository if you need the devel branch: `git clone git@github.com:neutrinolabs/xorgxrdp.git`.
+
+## Build & Install the sources:
+
+```bash
+cd "${XORG_XRDP_SRC_DIR}"
 ./bootstrap
 ./configure
 make
-# optional: sudo apt remove xrdp
 sudo make install
 ```
 
-* Configure xrdp
- - Generate certificate /etc/xrdp/{cert,key}.pem if you don't want to use the self-signed certificat
- - Edit /etc/xrdp/xrdp.ini and /etc/xrdp/sesman.ini to match your needs
+# Configure xrdp
+ - Generate certificate `/etc/xrdp/{cert,key}.pem` if you don't want to use the self-signed certificat
+ - Edit `/etc/xrdp/xrdp.ini` and `/etc/xrdp/sesman.ini` to match your needs
 
-* Start xrdp
+# Start xrdp
 ```bash
 sudo systemctl enable xrdp
 sudo service xrdp start
+# optional: set the service to start after a reboot
+# sudo systemctl enable xrdp
 ```
 
+# Compilation of X11rdp
+If you don't want to use the xorgxrdp module, you can still build a local Xserver dedicated to xrdp: X11rdp.
 
-## Compilation of X11rdp
-If you don't want to use the xorgxrdp module, you can still build a local Xserver dedicated to xrdp: X11rdp
 ```bash
-cd "${GIT_WS}/xrdp-${XRDP_VER}/xorg/X11R7.6"
+cd "${XRDP_SRC_DIR}"/xorg/X11R7.6"
 ./buildx.sh /opt/X11rdp
 sudo ln -s /opt/X11rdp/bin/X11rdp /usr/bin
 ```
