@@ -1,3 +1,5 @@
+# (Draft) Release notes for xrdp v0.9.15(YYYY/MM/DD)
+
 # Release notes for xrdp v0.9.14 (2020/08/31)
 
 ## New features
