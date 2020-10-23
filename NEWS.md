@@ -1,5 +1,26 @@
 # (Draft) Release notes for xrdp v0.9.15(YYYY/MM/DD)
 
+## New features
+* Allow token sign in without autologon for SSO (#1667 #1668)
+* Norwegian keyboard support (#1675)
+* Improved config support for chansrv (#1635)
+* Unified chansrv logging (#1633) - thanks to @aquesnel
+* Support SUSE move to /usr/etc (#1702)
+* Paramters may now be specified for user-specified shell (#1270)
+* xrdp now allows an alternative config file to be specified with -c (#1651)
+
+## Bug fixes
+* Additional buffer overflow checks (#1662)
+* FUSE support now builds on 32-bit platforms (#1682)
+* genkeymap array size conflict fixed (#1691)
+* Various documentation fixes (#1704)
+
+## Internal changes
+* Compilation warnings with newer compilers (#1659 #1680)
+* Continuation Integration checks on 32-bit platforms now include FUSE support (#1682)
+* Continuation Integration builds now default to the Ubunto Focal platform (#1666)
+* FUSE type tidy-ups (#1686)
+
 # Release notes for xrdp v0.9.14 (2020/08/31)
 
 ## New features
