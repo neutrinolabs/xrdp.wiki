@@ -6,7 +6,7 @@
 * Improved config support for chansrv (#1635)
 * Unified chansrv logging (#1633) - thanks to @aquesnel
 * Support SUSE move to /usr/etc (#1702)
-* Paramters may now be specified for user-specified shell (#1270)
+* Paramters may now be specified for user-specified shell (#1270 #1695)
 * xrdp now allows an alternative config file to be specified with -c (#1651)
 
 ## Bug fixes
