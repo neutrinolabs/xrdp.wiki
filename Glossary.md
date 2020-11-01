@@ -28,6 +28,8 @@
 
 **sck**: an abbreviation for "socket"
 
+**sesman**: an abbreviation for "session manager"
+
 **trans**: an abbreviation for "transport"
 
 **wm**: an acronym for "window manager"
