@@ -6,13 +6,14 @@
 * Improved config support for chansrv (#1635)
 * Unified chansrv logging (#1633) - thanks to @aquesnel
 * Support SUSE move to /usr/etc (#1702)
-* Paramters may now be specified for user-specified shell (#1270 #1695)
+* Parameters may now be specified for user-specified shell (#1270 #1695)
 * xrdp now allows an alternative config file to be specified with -c (#1651)
 
 ## Bug fixes
 * Additional buffer overflow checks (#1662)
 * FUSE support now builds on 32-bit platforms (#1682)
 * genkeymap array size conflict fixed (#1691)
+* Buffering issue with neutrinordp over a slow link fixed (#1608 1634)
 * Various documentation fixes (#1704)
 
 ## Internal changes
