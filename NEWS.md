@@ -21,6 +21,7 @@
 * Continuation Integration checks on 32-bit platforms now include FUSE support (#1682)
 * Continuation Integration builds now default to the Ubunto Focal platform (#1666)
 * FUSE type tidy-ups (#1686)
+* Switch from Travis CI to GitHub Actions (#1728)
 
 # Release notes for xrdp v0.9.14 (2020/08/31)
 
