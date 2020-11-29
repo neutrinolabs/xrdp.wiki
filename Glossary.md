@@ -4,6 +4,8 @@
 
 **caps**: an abbreviation for "capabilities"
 
+**chansrv**: an abbreviation for "channel server"
+
 **CI build**: an abbreviation for "[Continuous integration](https://en.wikipedia.org/wiki/Continuous_integration) build". This usually refers to a build performed on a build server from a known clean initial state to repeatably reproduce a build.
 
 **DVC**: an acronym for "Dynamic Virtual Channel"
