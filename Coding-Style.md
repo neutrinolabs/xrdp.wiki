@@ -3,7 +3,7 @@ xrdp Coding Style
 
 The coding style used by xrdp is described below.
 
-The xrdp project uses astyle (artistic style) to format the code. Astyle
+The xrdp project uses [astyle 3.1 (artistic style)](http://astyle.sourceforge.net/) to format the code. Astyle
 requires a configuration file that describes how you want your code
 formatted. This file is present in the XRdp root directory and is named
 `astyle_config.as`.
