@@ -22,6 +22,7 @@
 * Continuation Integration builds now default to the Ubunto Focal platform (#1666)
 * FUSE type tidy-ups (#1686)
 * Switch from Travis CI to GitHub Actions (#1728 #1732)
+* Easier to set up console logging for utilities (#1711)
 
 # Release notes for xrdp v0.9.14 (2020/08/31)
 
