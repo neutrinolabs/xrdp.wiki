@@ -7,7 +7,7 @@
 * Unified chansrv and sesman logging (#1633 #1708) - thanks to @aquesnel
 * Support SUSE move to /usr/etc (#1702)
 * Parameters may now be specified for user-specified shell (#1270 #1695)
-* xrdp now allows an alternative config file to be specified with -c (#1651)
+* xrdp executables now allow alternative config files to be specified with -c (#1588 #1650 #1651)
 
 ## Bug fixes
 * Additional buffer overflow checks (#1662)
