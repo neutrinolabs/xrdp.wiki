@@ -33,6 +33,7 @@
 * TurboJPEG codec (using NeutrinoRDP client only)
 
 ## Developer information
+* [Referring to the project](/neutrinolabs/xrdp/wiki/Referring-to-the-project)
 * [Architecture](/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
 * [Coding Style](/neutrinolabs/xrdp/wiki/Coding-Style)
 * [Running cppcheck in development](/neutrinolabs/xrdp/wiki/Running-cppcheck-in-development)
