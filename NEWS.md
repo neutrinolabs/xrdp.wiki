@@ -15,6 +15,7 @@
 * genkeymap array size conflict fixed (#1691)
 * Buffering issue with neutrinordp over a slow link fixed (#1608 1634)
 * Various documentation fixes (#1704)
+* Prevent PAM info message from causing authentication failure (#1727)
 
 ## Internal changes
 * Compilation warnings with newer compilers (#1659 #1680)
