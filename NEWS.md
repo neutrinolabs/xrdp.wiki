@@ -8,19 +8,22 @@
 * Support SUSE move to /usr/etc (#1702)
 * Parameters may now be specified for user-specified shell (#1270 #1695)
 * xrdp executables now allow alternative config files to be specified with -c (#1588 #1650 #1651)
+* sesrun improvements (#1741)
 
 ## Bug fixes
 * Additional buffer overflow checks (#1662)
 * FUSE support now builds on 32-bit platforms (#1682)
 * genkeymap array size conflict fixed (#1691)
 * Buffering issue with neutrinordp over a slow link fixed (#1608 1634)
-* Various documentation fixes (#1704)
+* Various documentation fixes (#1704 #1741 #1755)
 * Prevent PAM info message from causing authentication failure (#1727)
+* Cosmetic fixes for minor issues (#1751)
+* Try harder to clean up socket files on session exit (#1756)
 
 ## Internal changes
 * Compilation warnings with newer compilers (#1659 #1680)
 * Continuation Integration checks on 32-bit platforms now include FUSE support (#1682)
-* Continuation Integration builds now default to the Ubunto Focal platform (#1666)
+* Continuation Integration builds now default to the Ubuntu Focal platform (#1666)
 * FUSE type tidy-ups (#1686)
 * Switch from Travis CI to GitHub Actions (#1728 #1732)
 * Easier to set up console logging for utilities (#1711)
