@@ -17,8 +17,8 @@
 * Buffering issue with neutrinordp over a slow link fixed (#1608 1634)
 * Various documentation fixes (#1704 #1741 #1755)
 * Prevent PAM info message from causing authentication failure (#1727)
-* Cosmetic fixes for minor issues (#1751)
-* Try harder to clean up socket files on session exit (#1756)
+* Cosmetic fixes for minor issues (#1751 #1755 #1749)
+* Try harder to clean up socket files on session exit (#1740 #1756)
 
 ## Internal changes
 * Compilation warnings with newer compilers (#1659 #1680)
