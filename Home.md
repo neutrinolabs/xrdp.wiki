@@ -4,6 +4,10 @@
 
 *Current Version:* 0.9.14
 
+## Guides for newbies
+
+* [Tips and FAQ](/neutrinolabs/xrdp/wiki/Tips-and-FAQ)
+
 ## General Updates
 * [TLS support in xrdp](/neutrinolabs/xrdp/wiki/TLS-security-layer)
 * [Compiling and using xorgxrdp](/neutrinolabs/xrdp/wiki/Compiling-and-using-xorgxrdp)
