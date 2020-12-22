@@ -9,16 +9,18 @@
 * Parameters may now be specified for user-specified shell (#1270 #1695)
 * xrdp executables now allow alternative config files to be specified with -c (#1588 #1650 #1651)
 * sesrun improvements (#1741)
+* Drive redirection location can now be specified (#1048)
 
 ## Bug fixes
 * Additional buffer overflow checks (#1662)
 * FUSE support now builds on 32-bit platforms (#1682)
 * genkeymap array size conflict fixed (#1691)
 * Buffering issue with neutrinordp over a slow link fixed (#1608 1634)
-* Various documentation fixes (#1704 #1741 #1755)
+* Various documentation fixes (#1704 #1741 #1755 #1759)
 * Prevent PAM info message from causing authentication failure (#1727)
 * Cosmetic fixes for minor issues (#1751 #1755 #1749)
 * Try harder to clean up socket files on session exit (#1740 #1756)
+* xrdp-chansrv become defunct in docker while file copy (#1658)
 
 ## Internal changes
 * Compilation warnings with newer compilers (#1659 #1680)
