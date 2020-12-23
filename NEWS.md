@@ -10,6 +10,7 @@
 * xrdp executables now allow alternative config files to be specified with -c (#1588 #1650 #1651)
 * sesrun improvements (#1741)
 * Drive redirection location can now be specified (#1048)
+* Now compiles on RISC-V (#1761)
 
 ## Bug fixes
 * Additional buffer overflow checks (#1662)
