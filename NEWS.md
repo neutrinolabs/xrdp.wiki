@@ -4,7 +4,7 @@
 * Allow token sign in without autologon for SSO (#1667 #1668)
 * Norwegian keyboard support (#1675)
 * Improved config support for chansrv (#1635)
-* Unified chansrv and sesman logging (#1633 #1708) - thanks to @aquesnel
+* Unified chansrv, sesman and libxrdp logging (#1633 #1708 #1738) - thanks to @aquesnel
 * Support SUSE move to /usr/etc (#1702)
 * Parameters may now be specified for user-specified shell (#1270 #1695)
 * xrdp executables now allow alternative config files to be specified with -c (#1588 #1650 #1651)
