@@ -1,4 +1,4 @@
-# (Draft) Release notes for xrdp v0.9.15(YYYY/MM/DD)
+# Release notes for xrdp v0.9.15 (2020/12/28)
 
 ## New features
 * Allow token sign in without autologon for SSO (#1667 #1668)
