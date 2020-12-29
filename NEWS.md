@@ -1,3 +1,11 @@
+# Release notes for xrdp v0.9.16 (yyyy/mm/dd)
+## New features
+*
+## Bug fixes
+* Fix some regressions in sesman auth modules (#1769)
+## Internal changes
+*
+
 # Release notes for xrdp v0.9.15 (2020/12/28)
 
 ## New features
