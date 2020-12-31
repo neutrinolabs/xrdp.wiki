@@ -4,7 +4,7 @@
 ## Bug fixes
 * Fix some regressions in sesman auth modules (#1769)
 ## Internal changes
-*
+* cppcheck version for CI bumped to 2.3 (#1771)
 
 # Release notes for xrdp v0.9.15 (2020/12/28)
 
