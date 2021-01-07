@@ -1,5 +1,7 @@
 ***still work in progress***
 
+The work has been started in PR [#1633](https://github.com/neutrinolabs/xrdp/pull/1633) and the new logging system is documented on the [Logging](/neutrinolabs/xrdp/wiki/Logging) page.
+
 # Goal
 
 Eliminate all logs written to stdout/stdout. All logs should be written to log files.
