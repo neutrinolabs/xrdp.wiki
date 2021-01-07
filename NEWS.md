@@ -1,8 +1,11 @@
 # Release notes for xrdp v0.9.16 (yyyy/mm/dd)
 ## New features
-*
+* xrdp can now use key algorithms other than RSA for TLS (#1776)
+* Do not spit on the console 2nd stage (inspired by Debian) #1762
+
 ## Bug fixes
 * Fix some regressions in sesman auth modules (#1769)
+
 ## Internal changes
 * cppcheck version for CI bumped to 2.3 (#1771)
 
