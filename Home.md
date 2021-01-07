@@ -42,7 +42,7 @@
 * [Coding Style](/neutrinolabs/xrdp/wiki/Coding-Style)
 * [Running cppcheck in development](/neutrinolabs/xrdp/wiki/Running-cppcheck-in-development)
 * [The socksdir directory](/neutrinolabs/xrdp/wiki/The-socksdir-directory)
-* [Logging](neutrinolabs/xrdp/wiki/Logging)
+* [Logging](/neutrinolabs/xrdp/wiki/Logging)
 * [Glossary](/neutrinolabs/xrdp/wiki/Glossary)
 
 ## Packaging information
