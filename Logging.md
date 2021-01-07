@@ -1,6 +1,8 @@
 
 ## Logging functions
 
+XRDP uses the following macros to emit log messages:
+
 `LOG` : Logging macro for messages that are for a system administrator to configure and run XRDP on their machine.
 
 `LOG_DEVEL` : Logging macro for messages that are for an XRDP developer to understand and debug XRDP code.
@@ -11,7 +13,9 @@ Note: `LOG`, `LOG_DEVEL`, and `LOG_DEVEL_HEXDUMP` add the source code file name,
 
 Note: `LOG_DEVEL` and `LOG_DEVEL_HEXDUMP` only emit log messages when XRDP is compiled with XRDP_DEBUG defined.
 
-The logging macros above should be used instead of the `log_message`, `log_message_with_location`, and `log_hexdump_with_location` functions because the macros to ensure consistency of the logging features for all log messages.
+The logging macros above should be used instead of the `log_message`, `log_message_with_location`, and `log_hexdump_with_location` functions to ensure consistency of the logging features for all log messages.
+
+For more details see the code of the [logging macros](https://github.com/neutrinolabs/xrdp/blob/c76c58044119e6fc2bbe7fa6e9819448e07582ea/common/log.h#L73)
 
 ## Log levels
 
@@ -30,6 +34,8 @@ XRDP supports logging to the following outputs:
 * console
 * syslog
 * log file
+
+The logging outputs are configured independently for xrdp, xrdp-sesman, xrdp-chansrv in [xrdp.ini](https://github.com/neutrinolabs/xrdp/blob/c76c58044119e6fc2bbe7fa6e9819448e07582ea/xrdp/xrdp.ini.in#L152) and [sesman.ini](https://github.com/neutrinolabs/xrdp/blob/c76c58044119e6fc2bbe7fa6e9819448e07582ea/sesman/sesman.ini.in#L66,L128) respectively, and documented in the [xrdp.ini.5](https://github.com/neutrinolabs/xrdp/blob/c76c58044119e6fc2bbe7fa6e9819448e07582ea/docs/man/xrdp.ini.5.in#L15) and [sesman.ini.5](https://github.com/neutrinolabs/xrdp/blob/c76c58044119e6fc2bbe7fa6e9819448e07582ea/docs/man/sesman.ini.5.in#L16) man pages.
 
 ## Log files
 
