@@ -37,6 +37,8 @@ xrdp supports logging to the following outputs:
 
 The logging outputs are configured independently for xrdp, xrdp-sesman, xrdp-chansrv in [xrdp.ini](https://github.com/neutrinolabs/xrdp/blob/c76c58044119e6fc2bbe7fa6e9819448e07582ea/xrdp/xrdp.ini.in#L152) and [sesman.ini](https://github.com/neutrinolabs/xrdp/blob/c76c58044119e6fc2bbe7fa6e9819448e07582ea/sesman/sesman.ini.in#L66,L128) respectively, and documented in the [xrdp.ini.5](https://github.com/neutrinolabs/xrdp/blob/c76c58044119e6fc2bbe7fa6e9819448e07582ea/docs/man/xrdp.ini.5.in#L15) and [sesman.ini.5](https://github.com/neutrinolabs/xrdp/blob/c76c58044119e6fc2bbe7fa6e9819448e07582ea/docs/man/sesman.ini.5.in#L16) man pages.
 
+The console output is only usable when xrdp is run with `--no-daemon`. This is because when xrdp is run as a daemon then stdout and stderr are redirected to `/dev/null`.
+
 ## Log files
 
 | Process Name | Default Log File            | Multiplicity  |
