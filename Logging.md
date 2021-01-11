@@ -1,17 +1,17 @@
 
 ## Logging functions
 
-XRDP uses the following macros to emit log messages:
+xrdp uses the following macros to emit log messages:
 
-`LOG` : Logging macro for messages that are for a system administrator to configure and run XRDP on their machine.
+`LOG` : Logging macro for messages that are for a system administrator to configure and run xrdp on their machine.
 
-`LOG_DEVEL` : Logging macro for messages that are for an XRDP developer to understand and debug XRDP code.
+`LOG_DEVEL` : Logging macro for messages that are for an xrdp developer to understand and debug xrdp code.
 
 `LOG_DEVEL_HEXDUMP` : Logging macro for logging the contents of a byte array using a hex dump format.
 
 Note: `LOG`, `LOG_DEVEL`, and `LOG_DEVEL_HEXDUMP` add the source code file name, line number, and function name as a prefix to the log message when XRDP is compiled with XRDP_DEBUG defined.
 
-Note: `LOG_DEVEL` and `LOG_DEVEL_HEXDUMP` only emit log messages when XRDP is compiled with XRDP_DEBUG defined.
+Note: `LOG_DEVEL` and `LOG_DEVEL_HEXDUMP` only emit log messages when xrdp is compiled with XRDP_DEBUG defined.
 
 The logging macros above should be used instead of the `log_message`, `log_message_with_location`, and `log_hexdump_with_location` functions to ensure consistency of the logging features for all log messages.
 
@@ -29,7 +29,7 @@ For more details see the code of the [logging macros](https://github.com/neutrin
 
 ## Logging outputs
 
-XRDP supports logging to the following outputs:
+xrdp supports logging to the following outputs:
 
 * console
 * syslog
@@ -39,11 +39,13 @@ The logging outputs are configured independently for xrdp, xrdp-sesman, xrdp-cha
 
 ## Log files
 
-| Process Name | Log File            | Multiplicity  |
+| Process Name | Default Log File            | Multiplicity  |
 |--------------|---------------------|---------------|
 | xrdp         | xrdp.log            | 1 per server  |
 | xrdp-sesman  | xrdp-sesman.log     | 1 per server  |
-| xrdp-chansrv | xrdp-chansrv.%d.log | 1 per display |
+| xrdp-chansrv | xrdp-chansrv.%d.log | 1 per user display |
 
-The XRDP process forks upon receiving connections and runs as multiple process. Therefore the log file is opened using `O_APPEND` to allow the multiple processes to write to the same file without corrupting the log messages.
+The directories containing the log files are OS dependent and can be found in the xrdp.ini man pages.
+
+The xrdp and xrdp-sesman processes fork upon receiving connections and runs as multiple process. Therefore the log file is opened using `O_APPEND` to allow the multiple processes to write to the same file without corrupting the log messages.
 
