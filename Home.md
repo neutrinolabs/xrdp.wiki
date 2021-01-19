@@ -38,12 +38,13 @@
 
 ## Developer information
 * [Referring to the project](/neutrinolabs/xrdp/wiki/Referring-to-the-project)
+* [Glossary](/neutrinolabs/xrdp/wiki/Glossary)
 * [Architecture](/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
 * [Coding Style](/neutrinolabs/xrdp/wiki/Coding-Style)
 * [Running cppcheck in development](/neutrinolabs/xrdp/wiki/Running-cppcheck-in-development)
 * [The socksdir directory](/neutrinolabs/xrdp/wiki/The-socksdir-directory)
 * [Logging](/neutrinolabs/xrdp/wiki/Logging)
-* [Glossary](/neutrinolabs/xrdp/wiki/Glossary)
+* [SCP Protocol and future direction](/neutrinolabs/xrdp/wiki/SCP-Protocol-and-future-direction)
 
 ## Packaging information
 * [Running the xrdp process as non root](/neutrinolabs/xrdp/wiki/Running-the-xrdp-process-as-non-root)
