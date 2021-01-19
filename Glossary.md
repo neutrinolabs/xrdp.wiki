@@ -32,6 +32,8 @@
 
 **sck**: an abbreviation for "socket"
 
+**SCP**: an acronym for "sesman control protocol"
+
 **sesman**: an abbreviation for "session manager"
 
 **SVC**: an acronym for "Static Virtual Channel"
