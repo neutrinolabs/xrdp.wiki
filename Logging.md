@@ -19,13 +19,13 @@ For more details see the code of the [logging macros](https://github.com/neutrin
 
 ## Log levels
 
-| Level   | Purpose                                                                                         |
-|---------|-------------------------------------------------------------------------------------------------|
-| ERROR   | for describing non-recoverable error states in a request or method                              |
-| WARNING | for describing recoverable error states in a request or method                                  |
-| INFO    | for low verbosity and high level descriptions of normal operations                              |
-| DEBUG   | for medium verbosity and low level descriptions of normal operations                            |
-| TRACE   | for high verbosity and low level descriptions of normal operations (eg. method or wire tracing) |
+| Level   | Purpose                                                                                                                                                                                                                                                         |
+|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ERROR   | for describing non-recoverable error states in a request or method<br /> <br /> Note: all errors which results in a session disconnection should be logged with `LOG(ERROR,)` <br />     to ensure that user provided error reports contain the error messages. |
+| WARNING | for describing recoverable error states in a request or method                                                                                                                                                                                                  |
+| INFO    | for low verbosity and high level descriptions of normal operations                                                                                                                                                                                              |
+| DEBUG   | for medium verbosity and low level descriptions of normal operations                                                                                                                                                                                            |
+| TRACE   | for high verbosity and low level descriptions of normal operations (eg. method or wire tracing)                                                                                                                                                                 |
 
 ## Logging outputs
 
