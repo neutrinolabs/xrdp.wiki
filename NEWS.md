@@ -6,6 +6,7 @@
 ## Bug fixes
 * Fix some regressions in sesman auth modules (#1769)
 * Minor manpage fixes (#1787)
+* Fix TS_PLAY_SOUND_PDU_DATA to set the correct frequency and duration (#1793)
 
 ## Internal changes
 * cppcheck version for CI bumped to 2.3 (#1771)
