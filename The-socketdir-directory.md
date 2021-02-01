@@ -1,5 +1,7 @@
 # Introduction
-The _socksdir_ contains file sockets used to link user session components together.
+The _socketdir_ contains file sockets used to link user session components together.
+
+At compile time, the directive `--with-socketdir=` can be used to set the socketdir to a suitable location for the system.
 
 # Contents
 The directory is currently a flat directory containing names qualified by the local X display number for the session. At the time of writing, the following sockets can be found in this directory:-
