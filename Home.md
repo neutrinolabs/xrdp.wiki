@@ -42,7 +42,7 @@
 * [Architecture](/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
 * [Coding Style](/neutrinolabs/xrdp/wiki/Coding-Style)
 * [Running cppcheck in development](/neutrinolabs/xrdp/wiki/Running-cppcheck-in-development)
-* [The socksdir directory](/neutrinolabs/xrdp/wiki/The-socksdir-directory)
+* [The socketdir directory](/neutrinolabs/xrdp/wiki/The-socketdir-directory)
 * [Logging](/neutrinolabs/xrdp/wiki/Logging)
 * [SCP Protocol and future direction](/neutrinolabs/xrdp/wiki/SCP-Protocol-and-future-direction)
 
