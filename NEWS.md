@@ -12,6 +12,7 @@
 ## Internal changes
 * cppcheck version for CI bumped to 2.3 (#1771)
 * FreeBSD version for CI bumped to 12-2 (#1804)
+* Refactored window manager states in xrdp executable to use symbolic constants instead of numbers (#1803)
 
 # Release notes for xrdp v0.9.15 (2020/12/28)
 
