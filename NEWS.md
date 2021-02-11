@@ -2,7 +2,7 @@
 ## New features
 * xrdp can now use key algorithms other than RSA for TLS (#1776)
 * Do not spit on the console 2nd stage (inspired by Debian) #1762
-* Unified and improved logging in libxrdp (#1742) - thanks to @aquesnel for this detailed work.
+* Unified and improved logging in libxrdp (#1742), xup (#1802) - thanks to @aquesnel for this detailed work.
 
 ## Bug fixes
 * Fix some regressions in sesman auth modules (#1769)
@@ -11,6 +11,7 @@
 
 ## Internal changes
 * cppcheck version for CI bumped to 2.3 (#1771)
+* FreeBSD version for CI bumped to 12-2 (#1804)
 
 # Release notes for xrdp v0.9.15 (2020/12/28)
 
