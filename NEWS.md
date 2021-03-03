@@ -15,6 +15,8 @@
 * Refactoring:-
    * Confusing preprocessor macro USE_NOPAM replaced with USE_PAM (#1800)
    * Window manager states in xrdp executable now use symbolic constants instead of numbers (#1803)
+* Documentation improvements
+   * KRDC added to client list (#1817)
 
 # Release notes for xrdp v0.9.15 (2020/12/28)
 
