@@ -26,7 +26,7 @@ Operating systems:
 * FreeBSD
 * other UNIX-like operating systems
 
-## Tier 2.5: It unlikely to work
+## Tier 2.5: Almost abandoned
 
 xrdp is once designed to be work on Windows but it is not tested and maintained for years. It no longer works on Windows. It is almost abandoned, just there's no official statement yet.
 
