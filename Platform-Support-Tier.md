@@ -37,4 +37,4 @@ Operating systems:
 
 Tier 3 platforms are not supported in any form by the project. No PRs will be accepted anymore. Architecture-specific codes are to be removed to reduce code complexity.
 
-Currently, nothing is marked as Tier 3.
+Currently, no platforms are marked as Tier 3.
