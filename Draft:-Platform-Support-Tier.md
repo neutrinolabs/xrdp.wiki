@@ -1,6 +1,6 @@
 # Platform Support Tier
 
-This document defines the platform support tier and policy. 
+This document defines the platform support tier and policy. This is inspired by [FreeBSD Support Tier](https://docs.freebsd.org/en/articles/committers-guide/#archs).
 
 ## Tier 1: Primarily targeted
 
