@@ -2,7 +2,7 @@
 ## New features
 * xrdp can now use key algorithms other than RSA for TLS (#1776)
 * Do not spit on the console 2nd stage (inspired by Debian) #1762
-* Unified and improved logging (#1742, #1767, #1802, #1806, #1807) - thanks to @aquesnel for this detailed work.
+* Unified and improved logging (#1742, #1767, #1802, #1806, #1807, #1826) - thanks to @aquesnel for this detailed work.
 
 ## Bug fixes
 * Fix some regressions in sesman auth modules (#1769)
