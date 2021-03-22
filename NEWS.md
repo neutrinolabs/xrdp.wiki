@@ -10,7 +10,7 @@
 * Fix TS_PLAY_SOUND_PDU_DATA to set the correct frequency and duration (#1793)
 
 ## Internal changes
-* cppcheck version for CI bumped to 2.3 (#1771)
+* cppcheck version for CI bumped to 2.4 (#1771, #1836)
 * FreeBSD version for CI bumped to 12-2 (#1804)
 * Compilation support added for additional Debian platforms (#1818)
 * Refactoring:-
