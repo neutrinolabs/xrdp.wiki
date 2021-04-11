@@ -35,6 +35,7 @@ Get the release tarball xorgrdp-0.2.0.tar.gz and unpack it.
 ```bash
 ./bootstrap
 ./configure PKG_CONFIG_PATH=/opt/X11/lib/pkgconfig
+#on Big Sur I had to use following command: ./configure PKG_CONFIG_PATH=/opt/X11/lib/pkgconfig:/usr/local/lib/pkgconfig
 make
 sudo make install
 ```
