@@ -12,6 +12,7 @@
 ## Internal changes
 * cppcheck version for CI bumped to 2.4 (#1771, #1836)
 * FreeBSD version for CI bumped to 12-2 (#1804)
+* FreeBSD FUSE module now compiles under CI but needs additional work (#1856)
 * Compilation support added for additional Debian platforms (#1818)
 * Refactoring:-
    * Confusing preprocessor macro USE_NOPAM replaced with USE_PAM (#1800)
