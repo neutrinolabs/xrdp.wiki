@@ -21,6 +21,7 @@
 * Documentation improvements
    * KRDC added to client list (#1817)
    * Platform support tier added (#1822)
+* Don't install test+development executables by default (#1858)
 
 # Release notes for xrdp v0.9.15 (2020/12/28)
 
