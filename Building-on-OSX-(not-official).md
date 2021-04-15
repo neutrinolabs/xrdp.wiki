@@ -76,6 +76,33 @@ Make sure you re-run the configuration generation before compiling again:
 
 **Tested Versions:** MacOS 10.14.3 with XRDP v0.9.9
 
+### 'X11/fonts/libxfont2.h' file not found
+
+**Error Message:**
+
+```
+/Library/Developer/CommandLineTools/usr/bin/make all-recursive
+Making all in module
+CC rdpDraw.lo
+In file included from rdpDraw.c:44:
+/opt/X11/include/xorg/dixfontstr.h:30:10: fatal error: 'X11/fonts/libxfont2.h' file not found
+#include <X11/fonts/libxfont2.h>
+^~~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+make[3]: *** [rdpDraw.lo] Error 1
+make[2]: *** [all-recursive] Error 1
+make[1]: *** [all-recursive] Error 1
+make: *** [all] Error 2
+```
+
+**Fix:** Modify the file `/opt/X11/include/xorg/dixfontstr.h`. Change the include statement into:
+
+```
+#include "../X11/fonts/libxfont2.h"
+```
+
+**Tested Versions:** MacOS 11.0.1 with XRDP v0.9.15
+
 ## Possible Source of Insight
 
 Has anyone looked into the changes made by this user on MacRumors?
