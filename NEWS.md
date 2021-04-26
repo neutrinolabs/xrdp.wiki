@@ -3,7 +3,7 @@
 * xrdp can now use key algorithms other than RSA for TLS (#1776)
 * Do not spit on the console 2nd stage (inspired by Debian) #1762
 * Unified and improved logging (#1742, #1767, #1802, #1806, #1807, #1826, #1843) - thanks to @aquesnel for this detailed work.
-* chansrv can now work on DISPLAY=:0 so it can be used with x11vnc/Vino/etc sessions (#1849)
+* chansrv can now work on `DISPLAY=:0` so it can be used with x11vnc/Vino/etc sessions (#1849)
 
 ## Bug fixes
 * Fix some regressions in sesman auth modules (#1769)
