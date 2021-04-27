@@ -1,6 +1,8 @@
 # Release notes for xrdp v0.9.16 (yyyy/mm/dd)
 ## New features
-* On-the-fly resolution change now supported for Xvnc and Xorg (#448, #1820) - thanks to @Nexarian for this significant first contribution. See [[https://youtu.be/6kfAkyLUgFY]] for a demo.
+* On-the-fly resolution change now supported for Xvnc and Xorg (#448, #1820) - thanks to @Nexarian for this significant first contribution. See the following YouTube video for a demo.
+    * [Windows] https://youtu.be/cZ0ebieZHeA
+    * [Mac] https://youtu.be/6kfAkyLUgFY
 * xrdp can now use key algorithms other than RSA for TLS (#1776)
 * Do not spit on the console 2nd stage (inspired by Debian) #1762
 * Unified and improved logging (#1742, #1767, #1802, #1806, #1807, #1826, #1843) - thanks to @aquesnel for this detailed work.
