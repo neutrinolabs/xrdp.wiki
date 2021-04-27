@@ -1,4 +1,5 @@
 # Release notes for xrdp v0.9.16 (yyyy/mm/dd)
+
 ## New features
 * On-the-fly resolution change now supported for Xvnc and Xorg (#448, #1820) - thanks to @Nexarian for this significant first contribution. See the following YouTube video for a demo.
     * [Windows] https://youtu.be/cZ0ebieZHeA
@@ -34,6 +35,15 @@ These changes are likely to impact operating system package builders and those b
 * (#1843, #1860) This release introduces an additional optional compile-time dependency on the `check` unit test framework. The dependency is recommended when packaging for compile-time tests.
 * (#1858) The executables `memtest` and `tcp_proxy` are no longer copied to the sbin directory on a package install.
 
+## Known issues
+
+There are some on-the-fly resolution change related issues.
+
+* Microsoft Remote Desktop client crashes when drawing xrdp's login dialog (#1869)
+* xrdp's login dialog is not relocated at the center of the new resolution after on-the-fly resolution change happens (#1867)
+
+-----------------------
+
 # Release notes for xrdp v0.9.15 (2020/12/28)
 
 ## New features
@@ -66,6 +76,8 @@ These changes are likely to impact operating system package builders and those b
 * FUSE type tidy-ups (#1686)
 * Switch from Travis CI to GitHub Actions (#1728 #1732)
 * Easier to set up console logging for utilities (#1711)
+
+-----------------------
 
 # Release notes for xrdp v0.9.14 (2020/08/31)
 
