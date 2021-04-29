@@ -14,6 +14,7 @@
 * Fix some regressions in sesman auth modules (#1769)
 * Minor manpage fixes (#1787)
 * Fix TS_PLAY_SOUND_PDU_DATA to set the correct frequency and duration (#1793)
+* Fix password leakage to logs in NeutrinoRDP module (#1872) - thanks to @TOMATO-ONE for reporting.
 
 ## Internal changes
 * cppcheck version for CI bumped to 2.4 (#1771, #1836)
