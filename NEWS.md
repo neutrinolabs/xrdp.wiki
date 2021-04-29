@@ -37,9 +37,7 @@ These changes are likely to impact operating system package builders and those b
 
 ## Known issues
 
-There are some on-the-fly resolution change related issues.
-
-* Microsoft Remote Desktop client crashes when drawing xrdp's login dialog (#1869)
+* On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
 * xrdp's login dialog is not relocated at the center of the new resolution after on-the-fly resolution change happens (#1867)
 
 -----------------------
