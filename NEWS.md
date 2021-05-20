@@ -1,6 +1,27 @@
 # Release notes for xrdp v0.9.16 (2021/04/30)
 
 ## New features
+* The IP address, port, and user name of NeutrinoRDP Proxy connection are logged in xrdp.log - these connections may not have a sesman log to use (#1873)
+
+## Bug fixes
+TBD
+
+## Internal changes
+TBD
+
+## Changes for packagers
+TBD
+
+## Known issues
+
+* On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
+* xrdp's login dialog is not relocated at the center of the new resolution after on-the-fly resolution change happens (#1867)
+
+-----------------------
+
+# Release notes for xrdp v0.9.16 (2021/04/30)
+
+## New features
 * On-the-fly resolution change now supported for Xvnc and Xorg (#448, #1820) - thanks to @Nexarian for this significant first contribution. See the following YouTube video for a demo.
     * [Windows] https://youtu.be/cZ0ebieZHeA
     * [Mac] https://youtu.be/6kfAkyLUgFY
