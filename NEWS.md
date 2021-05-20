@@ -1,4 +1,4 @@
-# Release notes for xrdp v0.9.16 (2021/04/30)
+# Release notes for xrdp v0.9.17 (2021/??/??)
 
 ## New features
 * The IP address, port, and user name of NeutrinoRDP Proxy connection are logged in xrdp.log - these connections may not have a sesman log to use (#1873)
