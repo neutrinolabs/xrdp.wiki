@@ -7,7 +7,7 @@
 TBD
 
 ## Internal changes
-TBD
+* astyle formatting is now checked during CI builds (#1879)
 
 ## Changes for packagers
 TBD
