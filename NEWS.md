@@ -8,6 +8,7 @@ TBD
 
 ## Internal changes
 * astyle formatting is now checked during CI builds (#1879)
+* Generalise development build options, and add --enable-devel-streamcheck (#1887)
 
 ## Changes for packagers
 TBD
