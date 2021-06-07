@@ -10,8 +10,8 @@
 * astyle formatting is now checked during CI builds (#1879)
 * Generalise development build options, and add --enable-devel-streamcheck (#1887)
 
-## Changes for packagers
-TBD
+## Changes for packagers or developers
+* The `--enable-xrdpdebug` developer option has been replaced with finer-grained `--enable-devel-*` options. Consequently, specifying `--enable-xrdpdebug` is now an error (#1913)
 
 ## Known issues
 
