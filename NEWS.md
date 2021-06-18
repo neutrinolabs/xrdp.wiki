@@ -4,6 +4,7 @@
 * The IP address, port, and user name of NeutrinoRDP Proxy connection are logged in xrdp.log - these connections may not have a sesman log to use (#1873)
 
 ## Bug fixes
+* PAM_USER environment variable is not set when using pam_exec module (#1882)
 * Allow common channel settings to be overridden for modules as well as chansrv (#1899)
 
 ## Internal changes
