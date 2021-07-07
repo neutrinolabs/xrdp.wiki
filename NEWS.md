@@ -7,6 +7,7 @@
 ## Bug fixes
 * PAM_USER environment variable is not set when using pam_exec module (#1882)
 * Allow common channel settings to be overridden for modules as well as chansrv (#1899)
+* The text only-copy/paste interface for the VNC module (used only when chansrv is not active) has been improved.
 
 ## Internal changes
 * astyle formatting is now checked during CI builds (#1879)
