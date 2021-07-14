@@ -12,6 +12,7 @@
 ## Internal changes
 * astyle formatting is now checked during CI builds (#1879)
 * Generalise development build options, and add --enable-devel-streamcheck (#1887)
+* Now uses cppcheck 2.5 for CI builds (#1938)
 
 ## Changes for packagers or developers
 * The `--enable-xrdpdebug` developer option has been replaced with finer-grained `--enable-devel-*` options. Consequently, specifying `--enable-xrdpdebug` is now an error (#1913)
