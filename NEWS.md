@@ -9,6 +9,7 @@
 * Allow common channel settings to be overridden for modules as well as chansrv (#1899)
 * The text only-copy/paste interface for the VNC module (used only when chansrv is not active) has been improved (#1900)
 * The unsupported `tcutils` utility has been removed (#1943)
+* The quality of TLS logging has been improved (#1926)
 
 ## Internal changes
 * astyle formatting is now checked during CI builds (#1879)
