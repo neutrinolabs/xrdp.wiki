@@ -3,6 +3,7 @@
 ## New features
 * The IP address, port, and user name of NeutrinoRDP Proxy connection are logged in xrdp.log - these connections may not have a sesman log to use (#1873)
 * The performance settings for NeutrinoRDP can be now configured (#1903)
+* Support for Alpine Linux in startwm.sh (#1965)
 
 ## Bug fixes
 * PAM_USER environment variable is not set when using pam_exec module (#1882)
