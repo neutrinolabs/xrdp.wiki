@@ -1,9 +1,13 @@
 # Release notes for xrdp v0.9.17 (2021/??/??)
 
+## General announcements
+* Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
+
 ## New features
 * The IP address, port, and user name of NeutrinoRDP Proxy connection are logged in xrdp.log - these connections may not have a sesman log to use (#1873)
 * The performance settings for NeutrinoRDP can be now configured (#1903)
 * Support for Alpine Linux in startwm.sh (#1965)
+* clipboard: log file transfer for the purpose of audit (#1954)
 
 ## Bug fixes
 * PAM_USER environment variable is not set when using pam_exec module (#1882)
