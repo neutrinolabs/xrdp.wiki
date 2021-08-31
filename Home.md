@@ -6,7 +6,7 @@
 
 ## Guides for newbies
 
-* [Tips and FAQ](/neutrinolabs/xrdp/wiki/Tips-and-FAQ)
+* [Tips and FAQ (wip)](/neutrinolabs/xrdp/wiki/Tips-and-FAQ)
 
 ## General Updates
 * [TLS support in xrdp](/neutrinolabs/xrdp/wiki/TLS-security-layer)
