@@ -7,8 +7,10 @@
 * Backgrounds and logos on the login screen can now be zoomed and scaled (#1962)
 
 ## Bug fixes
+* Logging is improved for security protocol level decisions (#1974, #1975)
 
 ## Internal changes
+* Some 64-bit packages are removed during the 32-bit CI build process in an attempt to make this more robust (#1985)
 
 ## Changes for packagers or developers
 * The `--with-imlib2` option has been added. If xrdp is built with imlib2, the login screen supports more image formats for the background and logo, and better quality zooming and scaling (#1962)
