@@ -8,6 +8,7 @@
 
 ## Bug fixes
 * Logging is improved for security protocol level decisions (#1974, #1975)
+* A regression in the VNC module logging which might cause a connection to drop out has been identified and fixed (#1989)
 
 ## Internal changes
 * Some 64-bit packages are removed during the 32-bit CI build process in an attempt to make this more robust (#1985)
