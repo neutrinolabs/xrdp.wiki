@@ -10,7 +10,7 @@
 * Logging is improved for security protocol level decisions (#1974, #1975)
 * A regression in the VNC module logging which might cause a connection to drop out has been identified and fixed (#1989)
 * Remote drive redirection now works if printer redirection is also requested by the client (#327)
-* Some file names could not be copied from the client to the server over the clipboard. This is now fixed (#1995)
+* Some file names could not be copied from the client to the server over the clipboard. This is now fixed (#1992, #1995)
 
 ## Internal changes
 * Some 64-bit packages are removed during the 32-bit CI build process in an attempt to make this more robust (#1985)
