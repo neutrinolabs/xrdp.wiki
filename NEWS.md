@@ -11,9 +11,11 @@
 * A regression in the VNC module logging which might cause a connection to drop out has been identified and fixed (#1989)
 * Remote drive redirection now works if printer redirection is also requested by the client (#327)
 * Some file names could not be copied from the client to the server over the clipboard. This is now fixed (#1992, #1995)
+* A config value has been added which allows copy-pasting of files to work with Nautilus for GNOME 3 versions >= 3.29.92 (#1994, #1996)
 
 ## Internal changes
 * Some 64-bit packages are removed during the 32-bit CI build process in an attempt to make this more robust (#1985)
+* Minor improvements to error checking and logging for file copy-paste (#1996)
 
 ## Changes for packagers or developers
 * The `--with-imlib2` option has been added. If xrdp is built with imlib2, the login screen supports more image formats for the background and logo, and better quality zooming and scaling (#1962)
