@@ -22,6 +22,7 @@
 * Minor improvements to error checking and logging for file copy-paste (#1996)
 * Now uses cppcheck 2.6 for CI builds (#2008)
 * Generated systemd unit files now ignored by git (#2006)
+* More internal tests (#2015)
 
 ## Changes for packagers or developers
 * The `--with-imlib2` option has been added. If xrdp is built with imlib2, the login screen supports more image formats for the background and logo, and better quality zooming and scaling (#1962)
