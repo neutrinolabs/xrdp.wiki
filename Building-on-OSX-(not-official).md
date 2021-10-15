@@ -53,6 +53,8 @@ sudo make install
 - a launchDaemon will be responsible to start the service (not needed for the moment)
 - can run `sudo /usr/local/sbin/xrdp` and connect via client.. but produces black screen why? (Perhaps no window manager?)
 
+- I don't know if this is related but on Debian it is a common issue that you only get a black screen when connecting if you are still logged in on the host. I will compile this and try this myself, the solution I see would be running xrdp via daemon and logging out before connecting. 
+
 ## Common Troubleshooting Notes
 
 ### Unknown Type Error
