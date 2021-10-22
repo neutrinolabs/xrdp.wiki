@@ -1,3 +1,13 @@
+# General
+
+## What is RDP? 
+RDP stands for Remote Desktop Protocol. It's the protocol developed by Microsoft and used in Windows.
+The protocol specification is open and can be found at Microsoft's site. The most basic part is named [[MS-RDPBGCR]](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpbcgr/5073f4ed-1e93-45e1-b039-6e30c385867c) (RDP Basic Connectivity and Remoting Graphics). Many other extensions can be found by name prefixed **MS-RDP**.
+
+
+## What is xrdp?
+xrdp, usually spelled in lowercase, is an open-source implementation of the RDP server.
+
 # Clipboard
 
 ## What types of data does clipboard transfer supported?
