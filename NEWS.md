@@ -17,7 +17,7 @@
 * Clipboard now works properly when files can't be read (#1997 #2001)
 * (xorgxrdp v0.2.18) The screen is fully refreshed after initialising shared memory which should fix black screen problems like #1964
 * An incorrect initialisation reported by @qarmin has been fixed (#1909)
-* Some minor memory leaks have been fixed (#2014)
+* Some minor memory leaks have been fixed (#2014 #2028)
 
 ## Internal changes
 * Some 64-bit packages are removed during the 32-bit CI build process in an attempt to make this more robust (#1985)
