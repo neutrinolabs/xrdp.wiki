@@ -6,6 +6,7 @@
 ## New features
 * Backgrounds and logos on the login screen can now be zoomed and scaled (#1962)
 * Small change for Alpine Linux support (#2005)
+* loongarch support (#2057)
 
 ## Bug fixes
 * Logging is improved for security protocol level decisions (#1974, #1975)
