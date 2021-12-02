@@ -23,6 +23,7 @@
 * Some minor memory leaks have been fixed (#2014 #2028)
 * A hard hang in chansrv when copying files from the remote system has been addressed (#2032)
 * Users can now capitalise username and password on the login screen if required (#2061)
+* A failed size check in the fastpath code with `--enable-devel-streamcheck` has been addressed (#2066)
 
 ## Internal changes
 * Some 64-bit packages are removed during the 32-bit CI build process in an attempt to make this more robust (#1985)
