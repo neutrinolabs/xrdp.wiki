@@ -13,6 +13,7 @@
 * Logging is improved for security protocol level decisions (#1974, #1975)
 * An unnecessary log error message which is always generated when running neutrinordp has been removed (#2016)
 * An incorrect development log message has been fixed (#2074)
+* An informational message written to the console on stdout has been removed (#2078)
 * Failure to attach to the memory area shared with xorgxrdp is now logged (#2065)
 * A regression in the VNC module logging which might cause a connection to drop out has been identified and fixed (#1989)
 * Remote drive redirection now works if printer redirection is also requested by the client (#327)
