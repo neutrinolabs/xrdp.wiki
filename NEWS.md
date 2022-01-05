@@ -1,7 +1,8 @@
-# Release notes for xrdp v0.9.18(?) (yyyy/mm/dd)
+# Release notes for xrdp v0.9.18 (2022/01/dd)
 
 ## General announcements
 * Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
+* Special thanks for @trishume for contributing code to the RFX codec
 
 ## New features
 * Backgrounds and logos on the login screen can now be zoomed and scaled (#1962)
@@ -27,6 +28,7 @@
 * Users can now capitalise username and password on the login screen if required (#2061)
 * Some failed size checks in the fastpath code with `--enable-devel-streamcheck` have been addressed (#2066,#2070)
 * Log level for clipboard restriction has been promoted from DEVEL DEBUG to INFO  (#2088)
+* A buffer overflow in the RFX codec associated with large screens has been fixed (#2087)
 
 ## Internal changes
 * Some 64-bit packages are removed during the 32-bit CI build process in an attempt to make this more robust (#1985)
@@ -39,6 +41,9 @@
 * Additional unit tests added for `g_file_get_size()` (#1988)
 * A compiler warning with -O3 on gcc 11.1 has been addressed (#2105)
 * An unused declaration for xrdp_wm_drdynvc_up has been removed (#2098)
+* The SCP V0 code has been unified, which will make it easier to update and replace (#2011)
+* Monitor processing unit tests for existing xrdp_sec function have been added (#1932)
+* The librfxcodec has been updated as part of #2087, and also to add stack frames to assemble code to assist debugging
 
 ## Changes for packagers or developers
 * The `--with-imlib2` option has been added. If xrdp is built with imlib2, the login screen supports more image formats for the background and logo, and better quality zooming and scaling (#1962)
