@@ -38,6 +38,7 @@
 * The `which` command in shell scripts has been replaced with `command -v` (#2067)
 * Additional unit tests added for `g_file_get_size()` (#1988)
 * A compiler warning with -O3 on gcc 11.1 has been addressed (#2105)
+* An unused declaration for xrdp_wm_drdynvc_up has been removed (#2098)
 
 ## Changes for packagers or developers
 * The `--with-imlib2` option has been added. If xrdp is built with imlib2, the login screen supports more image formats for the background and logo, and better quality zooming and scaling (#1962)
