@@ -1,4 +1,25 @@
-# Release notes for xrdp v0.9.18 (2022/01/dd)
+# Release notes for xrdp v0.x.y (2022/mm/dd)
+
+## General announcements
+* Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
+
+## New features
+
+## Bug fixes
+* The versions of imlib2 used on RHEL 7 and 8 are now detected correctly (#2118)
+
+## Internal changes
+
+## Changes for packagers or developers
+
+## Known issues
+
+* On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
+* xrdp's login dialog is not relocated at the center of the new resolution after on-the-fly resolution change happens (#1867)
+
+-----------------------
+
+# Release notes for xrdp v0.9.18 (2022/01/10)
 
 ## General announcements
 * Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
