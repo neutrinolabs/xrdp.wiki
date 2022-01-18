@@ -4,7 +4,7 @@
 * Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
 
 ## New features
-* Both inbound and outbound clipboards can now be restricted for text, files or images [@kenhys] (#2087)
+* Both inbound and outbound clipboards can now be restricted for text, files or images [Sponsored by @CyberTrust @clear-code and @kenhys] (#2087)
 
 ## Bug fixes
 * The versions of imlib2 used on RHEL 7 and 8 are now detected correctly (#2118)
