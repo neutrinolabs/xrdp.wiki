@@ -17,6 +17,7 @@
    - When building against OpenSSL 3, an internal implementation of the RC4 cipher is used instead of the implementation from the OpenSSL legacy provider
    - The wrapping of the OpenSSL library has been improved which should make it simpler to provide an alternative cryptographic provider in the future, if required
 * cppcheck version used for CI bumped to 2.7 (#2140)
+* The `s_check()` macro which is easily mis-used has been removed (#2144)
 
 ## Changes for packagers or developers
 * On OpenSSL 3 systems, there is now no need to build with the `-Wno-error=deprecated-declarations` flag
