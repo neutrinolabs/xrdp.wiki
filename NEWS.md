@@ -9,6 +9,7 @@
 ## Bug fixes
 * The versions of imlib2 used on RHEL 7 and 8 are now detected correctly (#2118)
 * Some situations where zombie processes could exist have been resolved (2146)
+* Some null-pointer exceptions which can happen in the logging module have been addressed (#2149)
 
 ## Internal changes
 * Versions 0.13 and later of checklib can undefine the pre-processor symbol `HAVE_STDINT_H`. The xrdp tests now build successfully against these versions (#2124)
@@ -18,7 +19,7 @@
    - The wrapping of the OpenSSL library has been improved which should make it simpler to provide an alternative cryptographic provider in the future, if required
 * cppcheck version used for CI bumped to 2.7 (#2140)
 * The `s_check()` macro which is easily mis-used has been removed (#2144)
-* Some null-pointer exceptions which can happen in the logging module have been addressed (#2149)
+* Status values for the DRDYNVC channel are now available in `libxrdp/xrdp_channel.h`
 
 ## Changes for packagers or developers
 * On OpenSSL 3 systems, there is now no need to build with the `-Wno-error=deprecated-declarations` flag
