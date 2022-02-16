@@ -8,8 +8,9 @@
 
 ## Bug fixes
 * The versions of imlib2 used on RHEL 7 and 8 are now detected correctly (#2118)
-* Some situations where zombie processes could exist have been resolved (2146)
+* Some situations where zombie processes could exist have been resolved (#2146, #2151)
 * Some null-pointer exceptions which can happen in the logging module have been addressed (#2149)
+* Some minor logging errors have been corrected (#2152)
 
 ## Internal changes
 * Versions 0.13 and later of checklib can undefine the pre-processor symbol `HAVE_STDINT_H`. The xrdp tests now build successfully against these versions (#2124)
