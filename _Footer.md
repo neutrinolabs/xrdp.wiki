@@ -1,0 +1,1 @@
+To compile xorgxrdp I had to do: brew install xorgproto
