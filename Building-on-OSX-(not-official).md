@@ -40,6 +40,8 @@ make
 sudo make install
 ```
 
+To compile xorgxrdp I had to do: brew install xorgproto
+
 ## Ok, whats next?
 
 - The remaining work is to be able to start X with the xrdpxorg module. This is the actual stopper.
