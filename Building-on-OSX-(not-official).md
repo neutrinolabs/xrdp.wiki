@@ -29,6 +29,7 @@ Get the release tarball xrdp-0.9.1.tar.gz and unpack it.
 make
 sudo make install
 ```
+I had to do ./configure PKG_CONFIG_PATH=/opt/homebrew/opt/openssl/lib/pkgconfig
 
 ## Build xorgxrdp
 Get the release tarball xorgrdp-0.2.0.tar.gz and unpack it.
