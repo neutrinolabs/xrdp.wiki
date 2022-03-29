@@ -7,6 +7,7 @@
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
+* Some sesman config warning messages could be lost. This has now been fixed (#2198)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
