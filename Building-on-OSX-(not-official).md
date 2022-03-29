@@ -4,6 +4,9 @@ xrdp on macOS is not officially supported by the xrdp team so far, but we welcom
 
 To whom want to use xrdp on macOS, **SHARE YOUR KNOWLEDGE WITH EACH OTHER**.
 
+There's also a gitter chatroom to have talk with xrdp on Mac users.
+* https://gitter.im/neutrinolabs/xrdp-mac
+
 # Building xrdp on OSX
 
 Work in progress.
