@@ -10,6 +10,7 @@
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
+* Monitor processing logic, which was in two places, has now been unified (#1895)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
