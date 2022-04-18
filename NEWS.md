@@ -1,7 +1,7 @@
 # Release notes for xrdp v0.x.y (2022/??/??)
 
 ## General announcements
-* This release not longer supports running xrdp and xrdp-sesman on separate hosts.
+* This release no longer supports running xrdp and xrdp-sesman on separate hosts.
 * The move to Unix Domain Sockets for sesman has resulted in changes to `xrdp.ini` and `sesman.ini`. In particular:-
    * `sesman.ini/Globals/ListenAddress` is not longer used. A warning message is generated if this is found in the configuration.
    * `sesman.ini/Globals/ListenPort` is now a path to a socket, or an unqualified socket in a default directory. If the old default value `3350` is found, a warning is generated and a default value is used instead.
