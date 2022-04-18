@@ -1,21 +1,31 @@
 # Release notes for xrdp v0.x.y (2022/??/??)
 
 ## General announcements
-* **This may change!** Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
+* This release not longer supports running xrdp and xrdp-sesman on separate hosts.
+* The move to Unix Domain Sockets for sesman has resulted in changes to `xrdp.ini` and `sesman.ini`. In particular:-
+   * `sesman.ini/Globals/ListenAddress` is not longer used. A warning message is generated if this is found in the configuration.
+   * `sesman.ini/Globals/ListenPort` is now a path to a socket, or an unqualified socket in a default directory. If the old default value `3350` is found, a warning is generated and a default value is used instead.
+   * The `ip` and `pamsessionmng` parameters are no longer required in sections in `xrdp.ini` to locate the sesman port. Unnecessary usages of this parameter now generate warnings.
+
+   Old configuration files will continue to work, but users are urged to heed the warnings and update their configurarations.
 
 ## New features
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
 * Some sesman config warning messages could be lost. This has now been fixed (#2198)
+* Moving sesman to a Unix domain socket fixes a number of issues related to firewalls and Ipv4/v6 connectivity issues (#1596 #1805 #1855)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
+* SCP connections are now only supported on top of Unix Domain Sockets (#2207)
 * Monitor processing logic, which was in two places, has now been unified (#1895)
 * Simplifications to transport connect logic (#2204)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
+* The default setting for `--with-socketdir` is now `/var/run/xrdp` rather than `/tmp/.xrdp`. The new setting works for installations where `/tmp` is polyinstantiated ( see #1482 for more details)
+* A new directory owned by `root` is created for the default sesman Unix Domain Socket. The location is controlled by `--with-sesmanruntimedir` which defaults to `/var/run/xrdp-sesman`.
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
