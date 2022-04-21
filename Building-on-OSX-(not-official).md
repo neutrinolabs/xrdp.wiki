@@ -7,6 +7,14 @@ To whom want to use xrdp on macOS, **SHARE YOUR KNOWLEDGE WITH EACH OTHER**.
 There's also a gitter chatroom to have talk with xrdp on Mac users.
 * https://gitter.im/neutrinolabs/xrdp-mac
 
+# Tested Versions
+
+| MacOS   | xRDP   | XorgxRDP |
+| ------- | ------ | -------- |
+| 10.14.3 | 0.9.9  | ?        |
+| 11.0.1  | 0.9.15 | ?        |
+| 12.2.1  | 0.9.19 | 0.2.18   |
+
 # Building xrdp on OSX
 
 Work in progress.
@@ -19,32 +27,42 @@ Since Mac OS 10.10, the OpenSSL headers are not included with the Xcode command 
 * Install Homebrew: http://brew.sh/
 * Install OpenSSL from Homebrew: `brew install openssl`
 * Install Automake + Autoconf: `brew install automake`
-* Instal Libtool: `brew install libtool`
+* Install Libtool: `brew install libtool`
 * Install pkgconfig: `brew install pkgconfig`
 * Install nasm: `brew install nasm` (needed by librfxcodec)
-* Install XQuartz: https://www.xquartz.org/
+* Install XQuartz: `brew install xquartz`
+* Install libx1ll: `brew install libx11`
 
 ## Build xrdp
-Get the release tarball xrdp-0.9.1.tar.gz and unpack it.
+Get the release tarball xrdp-0.9.19.tar.gz and unpack it.
+
+Intel versions of Mac utilize `/usr/local`, while Apple Silicon versions of Mac use `/opt/homebrew` as noted [here](https://docs.brew.sh/Installation).  If you are on an Apple Silicon Mac, use the following `configure` command instead of the one noted below:
+```bash
+./configure PKG_CONFIG_PATH=/opt/homebrew/opt/openssl/lib/pkgconfig
+```
+
 ```bash
 ./bootstrap
 ./configure PKG_CONFIG_PATH=/usr/local/opt/openssl/lib/pkgconfig
 make
 sudo make install
 ```
-I had to do ./configure PKG_CONFIG_PATH=/opt/homebrew/opt/openssl/lib/pkgconfig
 
 ## Build xorgxrdp
-Get the release tarball xorgrdp-0.2.0.tar.gz and unpack it.
+Get the release tarball xorgrdp-0.2.18.tar.gz and unpack it.
+
+On Big Sur and later, you may need to use the following `configure` command instead of the one noted below:
+
+```bash
+./configure PKG_CONFIG_PATH=/opt/X11/lib/pkgconfig:/usr/local/lib/pkgconfig
+```
+
 ```bash
 ./bootstrap
 ./configure PKG_CONFIG_PATH=/opt/X11/lib/pkgconfig
-#on Big Sur I had to use following command: ./configure PKG_CONFIG_PATH=/opt/X11/lib/pkgconfig:/usr/local/lib/pkgconfig
 make
 sudo make install
 ```
-
-To compile xorgxrdp I had to do: brew install xorgproto
 
 ## Ok, whats next?
 
@@ -56,10 +74,14 @@ To compile xorgxrdp I had to do: brew install xorgproto
 ❯ which xrdp
 /usr/local/sbin/xrdp
 ```
+
+If you get an empty output from the `which xrdp` command, you need to add `/usr/local/sbin` to your path.  You can do this from your BASH or ZSH profile by `export PATH=$PATH:/usr/local/sbin` to the bottom of your profile.  From there, `source` the profile or restart your terminal and verify you get the proper output from the `which xrdp` command.
+
 - a launchDaemon will be responsible to start the service (not needed for the moment)
 - can run `sudo /usr/local/sbin/xrdp` and connect via client.. but produces black screen why? (Perhaps no window manager?)
 
 - I don't know if this is related but on Debian it is a common issue that you only get a black screen when connecting if you are still logged in on the host. I will compile this and try this myself, the solution I see would be running xrdp via daemon and logging out before connecting. 
+- [Update: April 2022] With regards to the above, using the commands to compile and build, I was successfully able to RDP into a Mac laptop from a Windows machine while getting the proper screen, without having to log out. YMMV.
 
 ## Common Troubleshooting Notes
 
