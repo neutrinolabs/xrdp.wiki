@@ -18,7 +18,7 @@
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
-* SCP connections are now only supported on top of Unix Domain Sockets (#2207)
+* SCP connections are now only supported on top of Unix Domain Sockets (#2207 #2235 #2247)
 * Monitor processing logic, which was in two places, has now been unified (#1895)
 * Simplifications to transport connect logic (#2204)
 
