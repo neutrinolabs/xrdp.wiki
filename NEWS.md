@@ -16,6 +16,7 @@
 * Some sesman config warning messages could be lost. This has now been fixed (#2198)
 * Moving sesman to a Unix domain socket fixes a number of issues related to firewalls and Ipv4/v6 connectivity issues (#1596 #1805 #1855)
 * Secondary groups are now added correctly on Linux from /etc/security/group.conf (#1978).
+* The `--disable-static` switch for `configure` now works (#1467 #2257)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
@@ -27,6 +28,7 @@
 * The libscp.so shared library is replaced with libipm.so
 * The default setting for `--with-socketdir` is now `/var/run/xrdp` rather than `/tmp/.xrdp`. The new setting works for installations where `/tmp` is polyinstantiated ( see #1482 for more details)
 * A new directory owned by `root` is created for the default sesman Unix Domain Socket. The location is controlled by `--with-sesmanruntimedir` which defaults to `/var/run/xrdp-sesman`.
+* Passing `--disable-static` to `configure` prevents unused static libraries being installed by `make install`.
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
