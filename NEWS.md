@@ -36,6 +36,10 @@
 * xrdp's login dialog is not relocated at the center of the new resolution after on-the-fly resolution change happens (#1867)
 
 -----------------------
+# Release notes for xrdp v0.9.20 (2022/??/??)
+
+-----------------------
+
 
 # Release notes for xrdp v0.9.19 (2022/03/17)
 
