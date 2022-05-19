@@ -4,12 +4,13 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 
 ## General announcements
 * This release no longer supports running xrdp and xrdp-sesman on separate hosts.
-* The move to Unix Domain Sockets for sesman has resulted in changes to `xrdp.ini` and `sesman.ini`. In particular:-
-   * `sesman.ini/Globals/ListenAddress` is not longer used. A warning message is generated if this is found in the configuration.
-   * `sesman.ini/Globals/ListenPort` is now a path to a socket, or an unqualified socket in a default directory. If the old default value `3350` is found, a warning is generated and a default value is used instead.
-   * The `ip` and `pamsessionmng` parameters are no longer required in sections in `xrdp.ini` to locate the sesman port. Unnecessary usages of this parameter now generate warnings.
+* The release introduces changes to `xrdp.ini` and `sesman.ini`. In particular:-
+   * `sesman.ini/Globals/ListenAddress` is not longer used. A warning message is generated if this is found in the configuration, but the configuration will continue to work.
+   * `sesman.ini/Globals/ListenPort` is now a path to a socket, or an unqualified socket in a default directory. If the old default value `3350` is found, a warning is generated and a default value is used instead. The configuration will continue to work.
+   * The `ip` and `pamsessionmng` parameters are no longer required in sections in `xrdp.ini` to locate the sesman port. Unnecessary usages of this parameter now generate warnings. The configuration will continue to work.
+   * The 'C' field for the session allocation policy has been replaced with `Policy=Separate`. This field is has a very specific specialist purpose, and will not be used by the vast majority of users. The renaming makes it much clearer what is happening (#2251 #2239). Any uses of the 'C' field will generate warnings, **and the configuration will require updating**
 
-   Old configuration files will continue to work, but users are urged to heed the warnings and update their configurarations.
+   Users are urged to heed any generated configuration warnings and update their configurations. Later major versions of xrdp may remove these warnings, or introduce other behaviours for the affected parameters.
 
 ## New features
 
@@ -20,6 +21,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * Secondary groups are now added correctly on Linux from /etc/security/group.conf (#1978).
 * The `--disable-static` switch for `configure` now works (#1467 #2257)
 * Windows RDS compatibility has been improved, so some old clients (e.g. Wyse Sx0) can now be used again with xrdp in non-TLS mode (#2166)
+* PAM_RHOST is now set for the PAM stack (#2251, #392)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
@@ -27,6 +29,8 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * Monitor processing logic, which was in two places, has now been unified (#1895)
 * Simplifications to transport connect logic (#2204)
 * FreeBSD version for CI bumped to 12-3 (#2226)
+* The fields in `struct trans` and `struct xrdp_client_info` used for storing client addressing information have been simplified (#2251)
+* A couple of string utility functions have been added to parse character strings like the one used for the session allocation policy (#2251)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
