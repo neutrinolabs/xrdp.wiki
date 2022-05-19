@@ -1,5 +1,7 @@
 # Release notes for xrdp v0.x.y (2022/??/??)
 
+This version of xrdp is based on v0.9.19, rather than any later releases in the v0.9.x series.
+
 ## General announcements
 * This release no longer supports running xrdp and xrdp-sesman on separate hosts.
 * The move to Unix Domain Sockets for sesman has resulted in changes to `xrdp.ini` and `sesman.ini`. In particular:-
@@ -24,6 +26,7 @@
 * SCP connections are now only supported on top of Unix Domain Sockets (#2207 #2235 #2247)
 * Monitor processing logic, which was in two places, has now been unified (#1895)
 * Simplifications to transport connect logic (#2204)
+* FreeBSD version for CI bumped to 12-3 (#2226)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
@@ -37,6 +40,24 @@
 
 -----------------------
 # Release notes for xrdp v0.9.20 (2022/??/??)
+
+## General announcements
+* Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is deprecated. It is removed in the next major release of xrdp.
+
+## New features
+
+## Bug fixes
+* Windows RDS compatibility has been improved, so some old clients (e.g. Wyse Sx0) can now be used again with xrdp in non-TLS mode (#2273)
+
+## Internal changes
+* FreeBSD version for CI bumped to 12-3 (#2226)
+
+## Changes for packagers or developers
+
+## Known issues
+
+* On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
+* xrdp's login dialog is not relocated at the center of the new resolution after on-the-fly resolution change happens (#1867)
 
 -----------------------
 
