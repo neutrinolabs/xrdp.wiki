@@ -37,6 +37,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * The default setting for `--with-socketdir` is now `/var/run/xrdp` rather than `/tmp/.xrdp`. The new setting works for installations where `/tmp` is polyinstantiated ( see #1482 for more details)
 * A new directory owned by `root` is created for the default sesman Unix Domain Socket. The location is controlled by `--with-sesmanruntimedir` which defaults to `/var/run/xrdp-sesman`.
 * Passing `--disable-static` to `configure` prevents unused static libraries being installed by `make install`.
+* The `simple.c` example xrdpapi program has been updated to work with logging changes, and is now built as part of the CI (#2276)
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
