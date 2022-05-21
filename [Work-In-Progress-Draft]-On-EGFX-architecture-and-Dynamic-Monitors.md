@@ -21,6 +21,6 @@ The main revelation is that JPEG, while highly compressed, is still a full frame
 
 
 # References
-https://github.com/neutrinolabs/xrdp/wiki/xrdp-unchained
-https://github.com/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project
-https://github.com/neutrinolabs/xrdp/issues/1422
+* https://github.com/neutrinolabs/xrdp/wiki/xrdp-unchained
+* https://github.com/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project
+* https://github.com/neutrinolabs/xrdp/issues/1422
