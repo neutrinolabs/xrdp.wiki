@@ -17,7 +17,15 @@ The main revelation is that JPEG, while highly compressed, is still a full frame
 Enter the MPEG compression technologies, which DVDs use, and were later adopted by remote desktop and streaming services. The current version that most Remote Desktop systems use is H264, which sends a key frame, and then a "Group of Pictures (GOP)" in series that contain diffs from the key frame. Video streaming services like Netflix will send a key frame periodically to make sure everything is in sync, but currently XRDP doesn't do this. Tuning when to send a key frame refresh is a subject of debate.
 
 
+# Architecture
 
+
+
+
+# Future work to merge these technologies into devel
+* Logging needs to be updated to the latest paradigm used by XRDP.
+* Intel's VA Lib integration needs to be streamlined through YAMI -- Right now this is very complex.
+* 
 
 
 # References
