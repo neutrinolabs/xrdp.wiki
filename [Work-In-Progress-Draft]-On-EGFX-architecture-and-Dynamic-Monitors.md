@@ -33,3 +33,4 @@ Enter the MPEG compression technologies, which DVDs use, and were later adopted 
 * https://github.com/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project
 * https://github.com/neutrinolabs/xrdp/issues/1422
 * https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/8131c1bc-1af8-4907-a05a-f72f4581160f
+* https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/solutions/resources/documents1/NVIDIA-vgpu-choosing-the-right-remoting-protocol-whitepaper.pdf
