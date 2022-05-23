@@ -103,13 +103,20 @@ Note, this Intel xorgxrdp_helper is using EGL and dmabufs to pass video to the e
 * Dynamic resizing needs to be tested with the xorgxrdp_helper and Intel integration.
 * YUV444 streaming needs to be enabled for all encoders as an option for higher-bandwidth, lower-latency connections.
 
-# References
-## Neutrinolabs (XRDP) references:
+# Appendices 
+## RDP client testing notes
+### Microsoft Clients
+### Non-Microsoft Clients
+* FreeRDP generally handles everything written above with ease (EGFX + Resizing). It's the most flexible client, and generally can't be relied upon to be a reference implementation as it's so tolerant of what might otherwise be a protocol error that would be enforced by other Microsoft clients. It works well on Linux with ffmpeg (OpenH264 only works well some of the time).
+** However, FreeRDP on Mac OS is poorly supported. It relies on XQuartz, which runs a small Xserver inside of MacOS, which does not integrate with Mac OS spaces.
+** FreeRDP also doesn't have good builds on Windows. There are ways to get a Windows build, but they are slapdash. YMMV
+## References
+### Neutrinolabs (XRDP) references:
 * https://github.com/neutrinolabs/xrdp/wiki/xrdp-unchained
 * https://github.com/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project
 * https://github.com/neutrinolabs/xrdp/issues/1422
 * https://github.com/neutrinolabs/xrdp/issues/448
-## Microsoft references:
+### Microsoft references:
 * [[MS-RDPEGFX]: Remote Desktop Protocol: Graphics Pipeline Extension](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/da5c75f9-cd99-450c-98c4-014a496942b0)
 * [3.3.5.14 Processing an RDPGFX_RESET_GRAPHICS_PDU message](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/f39e0c2d-004e-400e-8ef2-7f52d1f62d49)
 * [Protocol Overview for MS-RDEDISP](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpedisp/bdc90b21-4b14-43bc-9c03-b7fecbfc6a1f)
@@ -124,4 +131,3 @@ Note, this Intel xorgxrdp_helper is using EGL and dmabufs to pass video to the e
 * [Description of resize-on-the-fly and the EGFX connection for Microsoft clients](https://github.com/ogon-project/ogon/blob/master/rdp-server/frontend.c#L579)
 ## Misc
 * https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/solutions/resources/documents1/NVIDIA-vgpu-choosing-the-right-remoting-protocol-whitepaper.pdf
-
