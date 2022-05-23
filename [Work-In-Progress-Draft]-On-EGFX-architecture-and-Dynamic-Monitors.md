@@ -4,6 +4,8 @@ Nearly all the code referenced here was written by @jsorg71. @Nexarian wrote thi
 
 # Introduction
 
+The entire point of this is to hyper-accelerate the speed at which XRDP remoting sessions can work. The original version was useful for simple IT administrative tasks and maybe light development work, but after that the latency and the experience degraded significantly. When this project is finished, we should be able to have it all: Fast sessions, dynamic resizing, hardware acceleration, and easy installation.
+
 Right now the target audience is those who have some familiarity with Remote Desktop technologies. Some terms are not clearly defined, and some references are not directly called out. If this document needs more investment, please mention it on [the XRDP developer Gitter channel](https://gitter.im/neutrinolabs/xrdp)
 
 # Background and history
