@@ -62,6 +62,8 @@ functionality, just output list and those notifications.
 
 That alternative extension is called "lrandr" (Local RandR) and is present in [Nexarian's mainline merge branch](https://github.com/Nexarian/xorgxrdp/tree/mainline_merge). RandR is short for "Resize and Rotate," and is documented better elsewhere. The lrandr extension allows Gnome 3 to load. To my knowledge, this is the first time this type of integration has ever been possible and is a major win for the XRDP ecosystem. Before this, Nvidia only worked with window managers such as Mate and Cinnamon, which were not nearly as optimized for 3D acceleration. Anecdotally, Gnome 3 is 2x as fast as MATE in SxS 3D rendering.
 
+The other way around this is a system known as VirtualGL, which is what most remote desktop systems currently use, from NoMachine to Chrome Remote Desktop to X2Go. This version is superior: No emulation, the driver is DIRECTLY loaded into the Xsession.
+
 # Future work to merge these technologies into devel
 * Logging needs to be updated to the latest paradigm used by XRDP.
 * Intel's VA Lib integration needs to be streamlined through YAMI -- Right now this is very complex.
