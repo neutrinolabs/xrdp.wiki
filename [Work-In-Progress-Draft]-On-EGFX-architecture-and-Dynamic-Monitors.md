@@ -31,11 +31,40 @@ There are several codecs currently in use for XRDP prototypes for GFX integratio
 
 Note that while AMD appears to be working on an encoder for their upcoming RDNA 3 architecture, current versions of AMD's H264 encoders are considered inferior and not broadly adopted in the industry.
 
+## Special Topic: Nvidia Driver Integration with the Xorg server system
+Historically, Nvidia has been a trouble spot for Linux integration because their drivers aren't open source. When attempting to load Nvidia drivers into the virtual sessions, it would crash. jsorg71@ found a way around this. In his words:
+
+```
+Xorg has a built-in RandR support and there is something called an 'output'
+In the output, the driver can store its own private pointer for its
+own specific implementation.
+Normally when NVidia driver defects a monitor, they create the randr
+output and set up their private pointers.  All cool, when something
+gets the private pointer, it's valid and they dereference it and do
+whatever.
+When xorgxrdp adds an output, I don't create this private.  I don't
+even know what it is.  It's some internal structure they use.  Anyway
+then later something dereferences it and they don't check for nil
+because it should never be nil normally.  I can not fix this behavior,
+NVidia would have to.
+
+My work around.
+Start up Xorg with the RandR extension disabled.  In fact, never use
+any of the built- in RandR functions in Xorg.  Then after screen init
+and the X session is up, add an extension called RANDR.  There is a
+function for that.  It's the exact same name.  In this state, the
+NVidia driver thinks RandR is disable but X client apps see the
+extension and work as normal.  I just have to complete this
+alternative RANDR extension.  We don't need most of the randr
+functionality, just output list and those notifications.
+```
+
+That alternative extension is called "lrandr" and is present in [Nexarian's mainline merge branch](https://github.com/Nexarian/xorgxrdp/tree/mainline_merge). It allows Gnome 3 to load. To my knowledge, this is the first time this type of integration has ever been possible and is a major win for the XRDP ecosystem. Before this, Nvidia only worked with window managers such as Mate and Cinnamon, which were not nearly as optimized for 3D acceleration. Anecdotally, Gnome 3 is 2x as fast as MATE in SxS 3D rendering.
 
 # Future work to merge these technologies into devel
 * Logging needs to be updated to the latest paradigm used by XRDP.
 * Intel's VA Lib integration needs to be streamlined through YAMI -- Right now this is very complex.
-* 
+* Need to select better names for xorgxrdp_helper and lrandr
 
 
 # References
