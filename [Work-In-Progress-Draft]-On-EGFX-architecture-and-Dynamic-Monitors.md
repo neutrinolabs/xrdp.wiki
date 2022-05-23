@@ -22,13 +22,13 @@ In 2011 Intel released their Quick Sync GPU H264 encoder, and in 2013 Nvidia fol
 
 There are several codecs currently in use for XRDP prototypes for GFX integration:
 - Microsoft Progressive RFX
--- Based on Microsoft's RFX protocol, this is an adaptation that incorporates frame diffing into the JPEG2000 protocol to mimic H264. It is not as fast as H264.
+    - Based on Microsoft's RFX protocol, this is an adaptation that incorporates frame diffing into the JPEG2000 protocol to mimic H264. It is not as fast as H264.
 - H264: X264 CPU accelerated
--- When a supported hardware encoder is not available, this relies on the common Linux X264 library, which does encoding in CPU and system RAM. 
-- H264: Nvidia-NVENC accelerated
--- If you own a relatively recent Nvidia GPU and can enable the standard Nvidia drivers on your session
+    - When a supported hardware encoder is not available, this relies on the common Linux X264 library, which does encoding in CPU and system RAM. 
+- H264: Nvidia-NVENC accelerated. 
+    - If you own a relatively recent Nvidia GPU and can enable the standard Nvidia drivers on your session, this is blazing fast. It's also one of the preferred encoders for streamers that use software like OBS.
 - H264: Intel valib accelerated
--- Anecdotally the fastest experience available with XRDP right now, but it is also the hardest to install and configure. You'll need an Intel iGPU or presumably the up-and-coming Intel ARK GPUs for this. Note that for Enterprise servers most Xeon CPUs do not have the necessary encoder, also known as QuickSync.
+    - Anecdotally the fastest experience available with XRDP right now, but it is also the hardest to install and configure. You'll need an Intel iGPU or presumably the up-and-coming Intel ARK GPUs for this. Note that for Enterprise servers most Xeon CPUs do not have the necessary encoder, also known as QuickSync.
 
 Note that while AMD appears to be working on an encoder for their upcoming RDNA 3 architecture, current versions of AMD's H264 encoders are considered inferior and not broadly adopted in the industry.
 
