@@ -98,6 +98,6 @@ Note, this Intel xorgxrdp_helper is using EGL and dmabufs to pass video to the e
 * https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/1dcd953d-672b-457e-9dec-a6fe639bae8f
 * https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/DCC1320Wu_et_al20Hi-Res20Color.pdf
 * https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/solutions/resources/documents1/NVIDIA-vgpu-choosing-the-right-remoting-protocol-whitepaper.pdf
-*https://github.com/FreeRDP/FreeRDP/blob/master/libfreerdp/primitives/prim_YUV.c#L1486
-*https://github.com/ogon-project/ogon/blob/master/rdp-server/frontend.c#L579
-*https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/954d7546-6873-4466-95c8-20a7569c43e5
+* https://github.com/FreeRDP/FreeRDP/blob/master/libfreerdp/primitives/prim_YUV.c#L1486
+* https://github.com/ogon-project/ogon/blob/master/rdp-server/frontend.c#L579
+* https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/954d7546-6873-4466-95c8-20a7569c43e5
