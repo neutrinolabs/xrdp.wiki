@@ -4,9 +4,7 @@ Nearly all the code referenced here was written by @jsorg71. @Nexarian wrote thi
 
 # Introduction
 
-
-
-
+Right now the target audience is those who have some familiarity with Remote Desktop technologies. Some terms are not clearly defined, and some references are not directly called out. If this document needs more investment, please mention it on [https://gitter.im/neutrinolabs/xrdp](the XRDP developer Gitter channel)
 
 # Background and history
 
