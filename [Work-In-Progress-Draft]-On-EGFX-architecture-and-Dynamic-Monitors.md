@@ -85,9 +85,10 @@ Note, this Intel xorgxrdp_helper is using EGL and dmabufs to pass video to the e
 
 # Future work to merge these technologies into devel
 * Logging needs to be updated to the latest paradigm used by XRDP.
-* Intel's VA Lib integration needs to be streamlined through YAMI -- Right now this is very complex.
+* Intel's libva integration needs to be streamlined -- Right now this is very complex to install and set up.
 * Need to select better names for xorgxrdp_helper and lrandr
-
+* Dynamic resizing needs to be tested with the xorgxrdp_helper and Intel integration.
+* YUV444 streaming needs to be enabled for all encoders as an option for higher-bandwidth, lower-latency connections.
 
 # References
 * https://github.com/neutrinolabs/xrdp/wiki/xrdp-unchained
