@@ -64,6 +64,23 @@ That alternative extension is called "lrandr" (Local RandR) and is present in [N
 
 The other way around this is a system known as [VirtualGL](https://www.virtualgl.org/), which is what most remote desktop systems currently use, from NoMachine to Chrome Remote Desktop to X2Go. This version is superior: No emulation, the driver is DIRECTLY loaded into the Xsession.
 
+## Special Topic: Intel libva Integration
+Intel wrote libva for people to use QuickSync, and then didn't document it well. However, there is another library out there that does use it called libyami. To use, here are instructions from jsorg71:
+
+```
+yami_inf is a wrapper around libyami which is a wrapper around libva. Not saying it's going to stay this way, maybe we can later use libyami or libva directly. I was trying to follow the LoadLibrary / GetProcAddress thing that the NVidia encoder does.
+Easiest way to get yami_inf is to clone
+git clone https://github.com/jsorg71/builders.git
+cd into builders/yami/omatic/ and run
+./buildyami.sh --prefix=/opt/yami --disable-x11
+It will put everything in /opt/yami
+If you run buildyami.sh as regular user you might have to create /opt/yami as root and give yourself rights.
+It will build and patch libva, libyami, etc
+It would be great if you can get it working so far it's just me.
+
+Note, this Intel xorgxrdp_helper is using EGL and dmabufs to pass video to the encoder where as the NVidia xorgxrdp_helper is using GLX and NVEnc accepts an OpenGL texture. In both cases, there is zero copy to system memory.
+```
+
 # Future work to merge these technologies into devel
 * Logging needs to be updated to the latest paradigm used by XRDP.
 * Intel's VA Lib integration needs to be streamlined through YAMI -- Right now this is very complex.
