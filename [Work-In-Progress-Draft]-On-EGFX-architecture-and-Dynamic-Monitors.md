@@ -27,7 +27,7 @@ There are several codecs currently in use for XRDP prototypes for GFX integratio
     - When a supported hardware encoder is not available, this relies on the common Linux X264 library, which does encoding in CPU and system RAM. 
 - H264: Nvidia-NVENC accelerated. 
     - If you own a relatively recent Nvidia GPU and can enable the standard Nvidia drivers on your session, this is blazing fast. It's also one of the preferred encoders for streamers that use software like OBS.
-- H264: Intel valib accelerated
+- H264: Intel libva accelerated
     - Anecdotally the fastest experience available with XRDP right now, but it is also the hardest to install and configure. You'll need an Intel iGPU or presumably the up-and-coming Intel ARK GPUs for this. Note that for Enterprise servers most Xeon CPUs do not have the necessary encoder, also known as QuickSync.
 
 Note that while AMD appears to be working on an encoder for their upcoming RDNA 3 architecture, current versions of AMD's H264 encoders are considered inferior and not broadly adopted in the industry.
