@@ -45,3 +45,4 @@ Note that while AMD appears to be working on an encoder for their upcoming RDNA 
 * https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/8131c1bc-1af8-4907-a05a-f72f4581160f
 * https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/DCC1320Wu_et_al20Hi-Res20Color.pdf
 * https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/solutions/resources/documents1/NVIDIA-vgpu-choosing-the-right-remoting-protocol-whitepaper.pdf
+*https://github.com/FreeRDP/FreeRDP/blob/master/libfreerdp/primitives/prim_YUV.c#L1486
