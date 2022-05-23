@@ -36,6 +36,14 @@ Note that while AMD appears to be working on an encoder for their upcoming RDNA 
 
 
 ## Dynamic session resizing (aka resize-on-the-fly)
+Initial implementation of the ability [to resize the XRDP session dynamically](https://www.youtube.com/watch?v=6kfAkyLUgFY) was relatively straightforward, protocol-wise, at least. However, when combined with the GFX pipeline, things became much more complex. With non-GFX use-cases, the entire session can be resized in a single-threaded function and performed nearly instantly with blocking calls.
+
+This isn't possible given the way Microsoft has combined the two features in their clients. Microsoft gives us little to go on for how to orchestrate the resizing, and a lot of this information is derived from trial and error
+
+https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpedisp/bdc90b21-4b14-43bc-9c03-b7fecbfc6a1f
+
+
+
 
 
 
