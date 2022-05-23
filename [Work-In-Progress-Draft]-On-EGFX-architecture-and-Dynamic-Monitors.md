@@ -91,13 +91,18 @@ Note, this Intel xorgxrdp_helper is using EGL and dmabufs to pass video to the e
 * YUV444 streaming needs to be enabled for all encoders as an option for higher-bandwidth, lower-latency connections.
 
 # References
+## Neutrinolabs (XRDP) references:
 * https://github.com/neutrinolabs/xrdp/wiki/xrdp-unchained
 * https://github.com/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project
 * https://github.com/neutrinolabs/xrdp/issues/1422
+## Microsoft references:
 * https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/8131c1bc-1af8-4907-a05a-f72f4581160f
 * https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/1dcd953d-672b-457e-9dec-a6fe639bae8f
+* https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/954d7546-6873-4466-95c8-20a7569c43e5
 * https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/DCC1320Wu_et_al20Hi-Res20Color.pdf
-* https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/solutions/resources/documents1/NVIDIA-vgpu-choosing-the-right-remoting-protocol-whitepaper.pdf
+## FreeRDP references:
 * https://github.com/FreeRDP/FreeRDP/blob/master/libfreerdp/primitives/prim_YUV.c#L1486
 * https://github.com/ogon-project/ogon/blob/master/rdp-server/frontend.c#L579
-* https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/954d7546-6873-4466-95c8-20a7569c43e5
+## Misc
+* https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/solutions/resources/documents1/NVIDIA-vgpu-choosing-the-right-remoting-protocol-whitepaper.pdf
+
