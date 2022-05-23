@@ -103,8 +103,8 @@ Note, this Intel xorgxrdp_helper is using EGL and dmabufs to pass video to the e
 * [Tunneling High-Resolution Color Content through
 4:2:0 HEVC and AVC Video Coding Systems](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/DCC1320Wu_et_al20Hi-Res20Color.pdf)
 ## FreeRDP references:
-* https://github.com/FreeRDP/FreeRDP/blob/master/libfreerdp/primitives/prim_YUV.c#L1486
-* https://github.com/ogon-project/ogon/blob/master/rdp-server/frontend.c#L579
+* [Detailed code for implementing the RDP protocol's YUV444 stream combination]( https://github.com/FreeRDP/FreeRDP/blob/master/libfreerdp/primitives/prim_YUV.c#L1486)
+* [Description of resize-on-the-fly and the EGFX connection for Microsoft clients](https://github.com/ogon-project/ogon/blob/master/rdp-server/frontend.c#L579)
 ## Misc
 * https://www.nvidia.com/content/dam/en-zz/Solutions/design-visualization/solutions/resources/documents1/NVIDIA-vgpu-choosing-the-right-remoting-protocol-whitepaper.pdf
 
