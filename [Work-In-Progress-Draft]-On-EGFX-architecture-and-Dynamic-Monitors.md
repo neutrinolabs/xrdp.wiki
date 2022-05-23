@@ -96,6 +96,7 @@ Note, this Intel xorgxrdp_helper is using EGL and dmabufs to pass video to the e
 * https://github.com/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project
 * https://github.com/neutrinolabs/xrdp/issues/1422
 ## Microsoft references:
+* [[MS-RDPEGFX]: Remote Desktop Protocol: Graphics Pipeline Extension](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/da5c75f9-cd99-450c-98c4-014a496942b0)
 * [3.3.8.3.2 YUV420p Stream Combination for YUV444 mode](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/8131c1bc-1af8-4907-a05a-f72f4581160f)
 * [3.3.8.2 RemoteFX Progressive Codec Compression](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/1dcd953d-672b-457e-9dec-a6fe639bae8f)
 * [3.3.8.3.1 Color Conversion](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/954d7546-6873-4466-95c8-20a7569c43e5)
