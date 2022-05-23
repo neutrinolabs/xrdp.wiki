@@ -104,6 +104,8 @@ Note, this Intel xorgxrdp_helper is using EGL and dmabufs to pass video to the e
 ## Microsoft references:
 * [[MS-RDPEGFX]: Remote Desktop Protocol: Graphics Pipeline Extension](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/da5c75f9-cd99-450c-98c4-014a496942b0)
 * [3.3.5.14 Processing an RDPGFX_RESET_GRAPHICS_PDU message](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/f39e0c2d-004e-400e-8ef2-7f52d1f62d49)
+* [Protocol Overview for MS-RDEDISP](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpedisp/bdc90b21-4b14-43bc-9c03-b7fecbfc6a1f)
+    * This provides a brief description of how the EGFX pipeline and resizing intersect
 * [3.3.8.3.2 YUV420p Stream Combination for YUV444v2 mode](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/781406c3-5e24-4f2b-b6ff-42b76bf64f6d)
 * [3.3.8.2 RemoteFX Progressive Codec Compression](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/1dcd953d-672b-457e-9dec-a6fe639bae8f)
 * [3.3.8.3.1 Color Conversion](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/954d7546-6873-4466-95c8-20a7569c43e5)
