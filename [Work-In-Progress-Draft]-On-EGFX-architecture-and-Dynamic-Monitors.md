@@ -34,6 +34,11 @@ There are several codecs currently in use for XRDP prototypes for GFX integratio
 
 Note that while AMD appears to be working on an encoder for their upcoming RDNA 3 architecture, current versions of AMD's H264 encoders are considered inferior and not broadly adopted in the industry.
 
+
+## Dynamic session resizing (aka resize-on-the-fly)
+
+
+
 ## Special Topic: Nvidia Driver Integration with the Xorg server system
 Historically, Nvidia has been a trouble spot for Linux integration because their drivers aren't open source. When attempting to load Nvidia drivers into the virtual sessions, it would crash. jsorg71@ found a way around this. In his words:
 
@@ -95,6 +100,7 @@ Note, this Intel xorgxrdp_helper is using EGL and dmabufs to pass video to the e
 * https://github.com/neutrinolabs/xrdp/wiki/xrdp-unchained
 * https://github.com/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project
 * https://github.com/neutrinolabs/xrdp/issues/1422
+* https://github.com/neutrinolabs/xrdp/issues/448
 ## Microsoft references:
 * [[MS-RDPEGFX]: Remote Desktop Protocol: Graphics Pipeline Extension](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/da5c75f9-cd99-450c-98c4-014a496942b0)
 * [3.3.8.3.2 YUV420p Stream Combination for YUV444 mode](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/8131c1bc-1af8-4907-a05a-f72f4581160f)
