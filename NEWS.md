@@ -31,6 +31,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * FreeBSD version for CI bumped to 12-3 (#2226)
 * The fields in `struct trans` and `struct xrdp_client_info` used for storing client addressing information have been simplified (#2251)
 * A couple of string utility functions have been added to parse character strings like the one used for the session allocation policy (#2251)
+* cppcheck version used for CI bumped to 2.8 (#2278)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
