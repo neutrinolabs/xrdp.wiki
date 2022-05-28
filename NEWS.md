@@ -13,6 +13,9 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
    Users are urged to heed any generated configuration warnings and update their configurations. Later major versions of xrdp may remove these warnings, or introduce other behaviours for the affected parameters.
 
 ## New features
+* Add Ulalaca that enables remote access to macOS's native screen (developed by [team unstablers](https://unstabler.pl/))
+   * Ulalaca is still heavy in development, not suitable for production use yet
+   * `sessionbroker` and `sessionprojector` are also required, see also [README](https://github.com/unstabler/ulalaca)
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
