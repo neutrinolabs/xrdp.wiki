@@ -18,7 +18,7 @@ There's also a gitter chatroom to have talk with xrdp on Mac users.
 | architecture        | macOS   | xrdp    | ulalaca | ulalaca-xrdp | note                                                          |
 | ------------------- | ------- | ------- | ------- | ------------ | ------------------------------------------------------------- |
 | x86_64 (Hackintosh) | 12.3.1  | dee2992 | a65f739 | f06a166      |  H.264 H/W Encoder is enabled, but RFX has broken <br> H.264 H/W Encoder requires `fork=false` in /etc/xrdp/xrdp.ini <br> xrdp crashes on session disconnection |
-| x86_64 (Hackintosh) | 12.3.1  | 0.9.19  | a65f739 | f06a166      | RFX takes too much bandwidth (~20MB/s) when playing videos.   |
+| x86_64 (Hackintosh) | 12.3.1  | 0.9.19  | a65f739 | f06a166      | RFX takes too much bandwidth (~10MB/s) when playing videos.   |
 
 
 # Building xrdp on macOS
