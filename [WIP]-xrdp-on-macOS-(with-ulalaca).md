@@ -17,7 +17,7 @@ There's also a gitter chatroom to have talk with xrdp on Mac users.
 
 | architecture        | macOS   | xrdp    | ulalaca | ulalaca-xrdp | note                                                          |
 | ------------------- | ------- | ------- | ------- | ------------ | ------------------------------------------------------------- |
-| x86_64 (Hackintosh) | 12.3.1  | dee2992 | a65f739 | f06a166      |  H.264 H/W Encoder is enabled, but RFX has broken <br> H.264 H/W Encoder requires `fork=false` in /etc/xrdp/xrdp.ini <br> xrdp crashes on session disconnection |
+| x86_64 (Hackintosh) | 12.3.1  | dee2992 | a65f739 | f06a166      |  VideoToolbox support is enabled, but RFX has broken <br> VideoToolbox API requires `fork=false` in /etc/xrdp/xrdp.ini <br> xrdp crashes on session disconnection |
 | x86_64 (Hackintosh) | 12.3.1  | 0.9.19  | a65f739 | f06a166      | RFX takes too much bandwidth (~10MB/s) when playing videos.   |
 
 
@@ -38,6 +38,8 @@ There's also a gitter chatroom to have talk with xrdp on Mac users.
 ### With VideoToolbox support
 <details>
 <summary>Click to expand</summary>
+
+> **NOTE**: VideoToolbox provides hardware-accelerated H.264 encoder. 
 
 > **FIXME**: since [PR #2263](https://github.com/neutrinolabs/xrdp/pull/2263) has not merged yet, you should clone [unstabler/xrdp](https://github.com/unstabler/xrdp/tree/macos_h264enc) instead of upstream. 
 
