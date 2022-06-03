@@ -226,5 +226,7 @@ $ sudo cp sessionprojector/LaunchAgents/pl.unstabler.ulalaca.sessionprojector.pl
 
 # Troubleshooting
 
-TODO
+## General 
+
+- Since surface resizing is not implemented yet, an error may occur if the client's resolution is different from the host's screen resolution.
 
