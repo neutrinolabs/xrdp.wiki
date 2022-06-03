@@ -157,6 +157,26 @@ sudo make install
 
 </details>
 
+### Edit configuration file
+<details>
+<summary>Click to expand</summary>
+
+1. Open /etc/xrdp/xrdp.ini, and add below contents.
+
+```
+[Ulalaca]
+name=Ulalaca
+lib=libulalaca.dylib
+username=ask
+password=ask
+#pamsessionmng=127.0.0.1
+```
+
+2. Restart xrdp. 
+
+</details>
+
+
 ## Build Ulalaca
 
 <details>
@@ -201,6 +221,8 @@ $ sudo cp sessionprojector/LaunchAgents/pl.unstabler.ulalaca.sessionprojector.pl
 ![screenshot2](https://user-images.githubusercontent.com/964412/171825805-7a4bb56b-07ed-44e8-812f-0c4fd179a47c.png)
 
 </details>
+
+
 
 # Troubleshooting
 
