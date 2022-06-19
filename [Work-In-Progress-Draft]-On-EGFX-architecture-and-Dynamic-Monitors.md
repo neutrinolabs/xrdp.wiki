@@ -47,6 +47,14 @@ Essentially: The GFX Extended Virtual Channel has to be shut down, and then ever
 The XRDP architecture above poses a problem, then. While the EGFX connection is established, we also have an asynchronous encoder running. Worse, the encoder's settings are resolution specific. What do we do with that encoder when the resizing state machine begins?
 
 
+
+
+
+
+### State Machine/Sequence Diagram
+
+![Resizing Sequence Diagram](https://user-images.githubusercontent.com/3752093/174495344-94b57e5f-8efe-466b-8572-e9cd6c6139da.png)
+
 ## Special Topic: Nvidia Driver Integration with the Xorg server system
 Historically, Nvidia has been a trouble spot for Linux integration because their drivers aren't open source. When attempting to load Nvidia drivers into the virtual sessions, it would crash. jsorg71@ found a way around this. In his words:
 
