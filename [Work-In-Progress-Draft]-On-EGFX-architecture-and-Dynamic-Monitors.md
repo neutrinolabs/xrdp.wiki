@@ -53,7 +53,8 @@ The XRDP architecture above poses a problem, then. While the EGFX connection is 
 
 ### State Machine/Sequence Diagram
 
-![Resizing Sequence Diagram](https://user-images.githubusercontent.com/3752093/174495344-94b57e5f-8efe-466b-8572-e9cd6c6139da.png)
+![Resizing Sequence Diagram](https://user-images.githubusercontent.com/3752093/174495442-0fe0d3ea-ad9b-4497-958f-c1b8b6184827.png)
+
 
 ## Special Topic: Nvidia Driver Integration with the Xorg server system
 Historically, Nvidia has been a trouble spot for Linux integration because their drivers aren't open source. When attempting to load Nvidia drivers into the virtual sessions, it would crash. jsorg71@ found a way around this. In his words:
