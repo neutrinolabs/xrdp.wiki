@@ -48,13 +48,11 @@ Anecdotally, the only easy-to-access client that can handle H264/EGFX and resize
 
 First revelation is that the note from Ogon is correct. You MUST delete and re-create the EGFX connection, and you must MAKE SURE the connection is shut down before you re-create a new one. It currently has a bug where sometimes, if the EGFX connection is not dropped properly, the session is now dead. There is a zombie connection on the Mac OS side and if a new connection is attempted to be created, the client can go into an infinite loop and leak nearly a gigabyte of memory. Not fun.
 
+Second is that H264 is a delicate protocol. The Microsoft Mac OS client must receive the H264 keyframe before any incremental frames. If it doesn't receive the keyframe first after the EGFX connection is re-created, the session is again dead and can't be salvaged; you have to reconnect. Thus, the resizing workflow takes great pains to make sure that Frame 0 from the xorgxrdp backend is the first frame encoded (as a keyframe), that said frame is labeled as a keyframe, and that it's the first frame that is sent from the xrdp server to the client. This doesn't always work, and is continually being optimized. Currently, the "invalidate" signal is used to trigger this.
+
 
 
 The XRDP architecture above poses a problem, then. While the EGFX connection is established, we also have an asynchronous encoder running. Worse, the encoder's settings are resolution specific. What do we do with that encoder when the resizing state machine begins?
-
-### State Machine/Sequence Diagram
-
-![Resizing Sequence Diagram](https://user-images.githubusercontent.com/3752093/174495442-0fe0d3ea-ad9b-4497-958f-c1b8b6184827.png)
 
 ### Special Topic: Deleting and re-creating the encoder in the EGFX workflow for resizing
 
@@ -86,6 +84,12 @@ Furthermore, H264 and EGFX with NVENC and Intel QuickSync (hardware acceleration
 In the current master of xrdp, xorgxrdp captures software-video-driver's the memory into a shared memory buffer, it's encoded by xrdp, and then sent over the wire with the RDP protocol. On my Ubuntu system, when I query for this I use `glxinfo | grep vendor` and the video driver vendor is "SGI." This amounts to a RAM->RAM memory copy from xorgxrdp -> xrdp, not a huge order of magnitude change in performance.
 
 Ah but this doesn't work with hardware accelerated video memory, at least, not if you want performance. What needs to happen is all the encoding needs to happen in a separate video memory buffer, everything from RGB -> YUV conversion and then H264 encoding. Jay wrote a version that used NVENC where the frame was copied from video memory -> RAM, back to video memory for Nvidia NVENC encoding, and then back to RAM for sending over the network, and it was slowing than CPU accelerated X264!
+
+### State Machine/Sequence Diagram
+
+![Resizing Sequence Diagram](https://user-images.githubusercontent.com/3752093/174495442-0fe0d3ea-ad9b-4497-958f-c1b8b6184827.png)
+
+
 
 
 
