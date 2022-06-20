@@ -46,14 +46,53 @@ Essentially: The GFX Extended Virtual Channel has to be shut down, and then ever
 
 The XRDP architecture above poses a problem, then. While the EGFX connection is established, we also have an asynchronous encoder running. Worse, the encoder's settings are resolution specific. What do we do with that encoder when the resizing state machine begins?
 
-
-
-
-
-
 ### State Machine/Sequence Diagram
 
 ![Resizing Sequence Diagram](https://user-images.githubusercontent.com/3752093/174495442-0fe0d3ea-ad9b-4497-958f-c1b8b6184827.png)
+
+### Deleting and re-creating the encoder
+
+The EGFX workflow for resizing
+
+
+My proof that we need to delete the encoder, wait for xrdp and its modules to resize, and then restart
+the encoder is one of proof by contradiction.
+
+Let's assume that we delete and re-create the encoder in a single, single-threaded step. To make
+this easier, let's also say we're resizing from full screen to smaller screen.
+
+We have several choices of where to place this in the state machine:
+1. Before we resize xrdp/xorgxrdp
+2. Somewhere in the middle of resizing xrdp/xorgxrdp
+3. After resizing xrdp/xorgxrdp.
+
+Try (1): The encoder will now receive, at least temporarily, frames that do not match the size it's created for
+because it is now create for a screen that is small, but xorgxrdp is still sending it larger screens while waiting for
+the EGFX connection to the client to be reconstituted. This is wrong, and could cause the encoder to send garbled data
+to the client in the best case, or crash in the worst case.
+
+Try (2): Maybe between when xorgxrdp is resized and when xrdp is resized. Now the encoder may match what is being sent from xorgxrdp,
+but XRDP itself hasn't been resized, so if the encoder tries to use XRDP to send a frame of a different size into the XRDP network buffer that
+hasn't been resized yet, we could have issues.
+
+Try (3): xrdp/xorgxrdp are not consistent, but all the while the encoder has been running, it's now received both a full screen and a smaller
+screen frame, so the issue isn't that the recreating shouldn't happen here, it's that we left it exposed to shifting memory earlier. To double check,
+I just tried switching this in my mainline merge branch with EGFX and my torture test, it's not stable.
+
+So, there is no place in the state machine where we can delete and re-create the encoder in ONE STEP.
+
+Furthermore, H264 and EGFX with NVENC and Intel QuickSync (hardware acceleration) make this more complicated.
+
+In the current master of xrdp, xorgxrdp captures software-video-driver's the memory into a shared memory buffer,
+it's encoded by xrdp, and then sent over the wire with the RDP protocol. On my Ubuntu system, when I query for this
+I use "glxinfo | grep vendor" and the video driver vendor is "SGI." This amounts to a RAM->RAM
+memory copy from xorgxrdp -> xrdp, not a huge order of magnitude change in performance.
+
+Ah but this doesn't work with hardware accelerated video memory, at least, not if you want performance.
+What needs to happen is all the encoding needs to happen in a separate video memory buffer, everything from RGB -> YUV
+conversion and then H264 encoding. Jay wrote a version that used NVENC where the frame was copied from video memory -> ram, back to video
+memory for nvenc encoding, and then back to ram for sending over the network, and it was slowing than CPU accelerated X264!
+
 
 
 ## Special Topic: Nvidia Driver Integration with the Xorg server system
