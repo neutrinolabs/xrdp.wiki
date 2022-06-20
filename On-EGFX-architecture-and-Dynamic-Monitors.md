@@ -66,9 +66,9 @@ The XRDP architecture above poses a problem, then. While the EGFX connection is 
 
 ### Special Topic: Deleting and re-creating the encoder in the EGFX workflow for resizing
 
-My proof that we need to delete the encoder, wait for xrdp and its modules to resize, and then restart the encoder is one of proof by contradiction. This only applies if we have resizing in a state machine. Without a state machine or even without an EGFX state machine yes, we can get away with doing this and it does work.
+The current implementation deletes the encoder, waits for xrdp and its modules to resize, and then restarts the encoder. This only applies if we have resizing in a state machine, which we've proven we must have above for EGFX compatibility. For non-EGFX use-cases, resizing can be done in one single-threaded shot, including deleting and re-creating the encoder. However, forking the resizing code to be simpler in one mode and more complex in another is an opportunity to introduce more bugs. Instead, we should create one flow that supports all use-cases, which is good engineering.
 
-But once we introduce an EGFX state machine (see above as to why this is needed), it becomes messy.
+To show why we need to delete the encoder and re-create it in this way, and that it's the best option, let us use proof by contradiction:
 
 Let's assume that we delete and re-create the encoder in a one, single-threaded step. X is single-threaded, so this should work, right? To make this easier, let's also say we're resizing from full screen to smaller screen.
 
