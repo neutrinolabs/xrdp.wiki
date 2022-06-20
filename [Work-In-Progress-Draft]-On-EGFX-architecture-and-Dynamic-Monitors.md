@@ -24,7 +24,7 @@ There are successors to H264, such as H265. Google has VP8 (fork of H264) and VP
 
 There are several codecs currently in use for XRDP prototypes for GFX integration:
 - Microsoft Progressive RFX
-    - Based on Microsoft's RFX protocol, this is an adaptation that incorporates frame diffing into the JPEG2000 protocol to mimic H264. It is not as fast as H264.
+    - Based on Microsoft's RFX protocol, this is an adaptation that incorporates frame diffing into the JPEG2000 protocol to mimic H264. It is not as fast as H264 (It is merged into the `devel` branch as https://github.com/neutrinolabs/librfxcodec)
 - H264: X264 CPU accelerated
     - When a supported hardware encoder is not available, this relies on the common Linux X264 library, which does encoding in CPU and system RAM. 
 - H264: Nvidia-NVENC accelerated. 
