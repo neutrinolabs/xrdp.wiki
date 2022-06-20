@@ -7,7 +7,7 @@ This document is a work-in-progress. Some of the information here may be incompl
 
 # A note on authorship
 
-Nearly all the code referenced here was written by @jsorg71. @Nexarian wrote this wiki to help communicate the architecture and get reviewed to enable it to be checked in. @Nexarian also added the pieces to enable EGFX to work with Microsoft clients other than MSTSC as well as dynamic resizing, as well as misc fixes to enable the branched EGFX code to work rebased off of the devel branches of xrdp, xorgxrdp, and librfxcodec. But the core algorithms and code to implement them is @jsorg71's.
+Nearly all the code referenced here was written by [jsorg71](https://github.com/jsorg71). [Nexarian](https://github.com/Nexarian) wrote this wiki to help communicate the architecture and get reviewed to enable it to be checked in. @Nexarian also added the pieces to enable EGFX to work with Microsoft clients other than MSTSC as well as dynamic resizing, as well as misc fixes to enable the branched EGFX code to work rebased off of the devel branches of xrdp, xorgxrdp, and librfxcodec. But the core algorithms and code to implement them is @jsorg71's.
 
 # Introduction
 
