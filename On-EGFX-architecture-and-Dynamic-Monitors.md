@@ -109,7 +109,7 @@ Above, I neglected to mention a 4th option. We could "disable/pause" the encoder
 3. This has been extensively tested with multiple RDP clients (FreeRDP, Microsoft Remote Desktop App Store, MSTSC, and Microsoft Mac OS client). It works, and the problems with a NULL encoder were small (I think only a single condition was added to address this case).
 
 ### State Machine/Sequence Diagram
-
+I've attempted to dust off my UML skills to create a sequence diagram of the workflow, the main implementation of which is [here](https://github.com/Nexarian/xrdp/blob/mainline_merge/xrdp/xrdp_mm.c#L1440)
 ![Resizing Sequence Diagram](https://user-images.githubusercontent.com/3752093/174495442-0fe0d3ea-ad9b-4497-958f-c1b8b6184827.png)
 
 ## Special Topic: Nvidia Driver Integration with the Xorg server system
