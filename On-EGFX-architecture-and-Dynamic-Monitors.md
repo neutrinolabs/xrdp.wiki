@@ -5,7 +5,6 @@ This document is a work-in-progress. Some of the information here may be incompl
 
 ---
 
-
 # A note on authorship
 
 Nearly all the code referenced here was written by @jsorg71. @Nexarian wrote this wiki to help communicate the architecture and get reviewed to enable it to be checked in. @Nexarian also added the pieces to enable EGFX to work with Microsoft clients other than MSTSC as well as dynamic resizing, as well as misc fixes to enable the branched EGFX code to work rebased off of the devel branches of xrdp, xorgxrdp, and librfxcodec. But the core algorithms and code to implement them is @jsorg71's.
@@ -44,6 +43,9 @@ Note that while AMD appears to be working on an encoder for their upcoming RDNA 
 
 
 ## Dynamic session resizing (aka resize-on-the-fly)
+
+See the diagram of how this currently works [here](https://github.com/neutrinolabs/xrdp/wiki/On-EGFX-architecture-and-Dynamic-Monitors#state-machinesequence-diagram)
+
 Initial implementation of the ability [to resize the XRDP session dynamically](https://www.youtube.com/watch?v=6kfAkyLUgFY) was relatively straightforward, protocol-wise, at least. However, when combined with the GFX pipeline, things became much more complex. With non-GFX use-cases, the entire session can be resized in a single-threaded function and performed nearly instantly with blocking calls, including with RemoteFX.
 
 This isn't possible given the way Microsoft has combined the two features in their clients. Microsoft gives us little to go on for how to orchestrate the resizing, and a lot of this information is derived from [trial and error](https://github.com/ogon-project/ogon/blob/master/rdp-server/frontend.c#L579). What we do have is this quote: 
@@ -96,9 +98,6 @@ Ah but this doesn't work with hardware accelerated video memory, at least, not i
 ### State Machine/Sequence Diagram
 
 ![Resizing Sequence Diagram](https://user-images.githubusercontent.com/3752093/174495442-0fe0d3ea-ad9b-4497-958f-c1b8b6184827.png)
-
-
-
 
 
 ## Special Topic: Nvidia Driver Integration with the Xorg server system
