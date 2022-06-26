@@ -42,7 +42,7 @@ There are several codecs currently in use for XRDP prototypes for GFX integratio
 Note that while AMD appears to be working on an encoder for their upcoming RDNA 3 architecture, current versions of AMD's H264 encoders are considered inferior and not broadly adopted in the industry.
 
 
-## Dynamic session resizing (aka resize-on-the-fly)
+## Dynamic session resizing (aka resize-on-the-fly) as of 6-25-2022
 
 See the diagram of how this currently works [here](https://github.com/neutrinolabs/xrdp/wiki/On-EGFX-architecture-and-Dynamic-Monitors#state-machinesequence-diagram)
 
@@ -112,7 +112,7 @@ Above, I neglected to mention a 4th option. We could "disable/pause" the encoder
 I've attempted to dust off my UML skills to create a sequence diagram of the workflow, the main implementation of which is [here](https://github.com/Nexarian/xrdp/blob/mainline_merge/xrdp/xrdp_mm.c#L1440)
 ![Resizing Sequence Diagram](https://user-images.githubusercontent.com/3752093/175796157-7a5e57cc-409a-4bb4-90c1-52b3d6426878.svg)
 
-## Special Topic: Nvidia Driver Integration with the Xorg server system
+## Special Topic: Nvidia Driver Integration with the Xorg server system as of 6-25-2022
 Historically, Nvidia has been a trouble spot for Linux integration because their drivers aren't open source. When attempting to load Nvidia drivers into the virtual sessions, it would crash. jsorg71@ found a way around this. In his words:
 
 ```
@@ -144,7 +144,7 @@ That alternative extension is called "lrandr" (Local RandR) and is present in [N
 
 The other way around this is a system known as [VirtualGL](https://www.virtualgl.org/), which is what most remote desktop systems currently use, from NoMachine to Chrome Remote Desktop to X2Go. This version is superior: No emulation, the driver is DIRECTLY loaded into the Xsession.
 
-## Special Topic: Intel libva Integration
+## Special Topic: Intel libva Integration as of 6-25-2022
 Intel wrote libva for people to use QuickSync, and then didn't document it well. However, there is another library out there that does use it called libyami. To use, here are instructions from jsorg71:
 
 ```
