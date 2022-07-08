@@ -26,6 +26,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * Windows RDS compatibility has been improved, so some old clients (e.g. Wyse Sx0) can now be used again with xrdp in non-TLS mode (#2166)
 * PAM_RHOST is now set for the PAM stack (#2251, #392)
 * A minor spacing issue in a sesman log message has been fixed (#2282)
+* MSTSC crashes when resolution is changed by maximizing on a different monitor (#2300)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
