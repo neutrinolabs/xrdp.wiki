@@ -50,28 +50,6 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * xrdp's login dialog is not relocated at the center of the new resolution after on-the-fly resolution change happens (#1867)
 
 -----------------------
-# Release notes for xrdp v0.9.20 (2022/??/??)
-
-## General announcements
-* Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is deprecated. It is removed in the next major release of xrdp.
-
-## New features
-
-## Bug fixes
-* Windows RDS compatibility has been improved, so some old clients (e.g. Wyse Sx0) can now be used again with xrdp in non-TLS mode (#2273)
-
-## Internal changes
-* FreeBSD version for CI bumped to 12-3 (#2226)
-
-## Changes for packagers or developers
-
-## Known issues
-
-* On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
-* xrdp's login dialog is not relocated at the center of the new resolution after on-the-fly resolution change happens (#1867)
-
------------------------
-
 
 # Release notes for xrdp v0.9.19 (2022/03/17)
 
