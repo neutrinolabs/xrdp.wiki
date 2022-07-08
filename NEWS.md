@@ -30,7 +30,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
 * SCP connections are now only supported on top of Unix Domain Sockets (#2207 #2235 #2247)
-* Monitor processing logic, which was in two places, has now been unified (#1895)
+* Monitor processing logic, which was in two places, has now been unified (#1895 #2301)
 * Simplifications to transport connect logic (#2204)
 * FreeBSD version for CI bumped to 12-3 (#2226)
 * The fields in `struct trans` and `struct xrdp_client_info` used for storing client addressing information have been simplified (#2251)
