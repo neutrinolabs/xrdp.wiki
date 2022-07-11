@@ -108,6 +108,15 @@ Above, I neglected to mention a 4th option. We could "disable/pause" the encoder
 2. This adds complexity to the code. Now we have to check for a NULL encoder or a paused encoder, and certain parts of the code will have to address those differently. For instance, frame acknowledgement. Now we have to disable frame acknowledgement in both cases. It adds another mode to the code that increases the complexity unnecessarily given (1).
 3. This has been extensively tested with multiple RDP clients (FreeRDP, Microsoft Remote Desktop App Store, MSTSC, and Microsoft Mac OS client). It works, and the problems with a NULL encoder were small (I think only a single condition was added to address this case).
 
+#### Summary
+1. We have to re-create the encoder on resize because for at least some encoders, the size of the screen is set read-only on encoder creation.
+2. If we didn't have to use a state machine for the resizing workflow, re-creating the encoder in one step is preferred. I just checked that into devel [here](https://github.com/neutrinolabs/xrdp/commit/eeb5daa3382a6640121cb94f580500ab9e611c16)
+3. However, due to the impending integration of EGFX work, we need a state machine. That makes life harder, because now resizing happens in multiple asynchronous steps.
+4. During that async workflow, there is no easy way to prevent invalid data from being sent to the encoder. We could add some flag/state management to XRDP, but that is an additional opportunity for bugs.
+5. Thus, the solution is to shut down and delete the encoder during resize, and bring it back only after everything has settled. A NULL encoder is a supported state, and always has been as not all session types use it.
+6. Microsoft clients are super sensitive to the "wrong" data being sent to them, so we have to be extremely careful as to how the state machine is constructed.
+7. This involves juggling, with EGFX and HW accel integrated, the states of 3 different processes. It gets a little crazy
+
 ### State Machine/Sequence Diagram
 I've attempted to dust off my UML skills to create a sequence diagram of the workflow, the main implementation of which is [here](https://github.com/Nexarian/xrdp/blob/mainline_merge/xrdp/xrdp_mm.c#L1440)
 ![Resizing Sequence Diagram](https://user-images.githubusercontent.com/3752093/175796157-7a5e57cc-409a-4bb4-90c1-52b3d6426878.svg)
