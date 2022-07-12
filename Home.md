@@ -4,23 +4,33 @@
 
 [![Latest Version](https://img.shields.io/github/v/release/neutrinolabs/xrdp.svg?label=Latest%20Version)](https://github.com/neutrinolabs/xrdp/releases)
 
-## Guides for newbies
+## Guides
 
+Using xrdp and configuring a remote session:
 * [Tips and FAQ (wip)](/neutrinolabs/xrdp/wiki/Tips-and-FAQ)
-
-## General Updates
-* [TLS support in xrdp](/neutrinolabs/xrdp/wiki/TLS-security-layer)
-* [Compiling and using xorgxrdp](/neutrinolabs/xrdp/wiki/Compiling-and-using-xorgxrdp)
 * [Keyboard notes](/neutrinolabs/xrdp/wiki/Keyboard-notes) 
 * [Setting Russian keyboard layout](/neutrinolabs/xrdp/wiki/Example-of-xrdp_keyboard.ini-for-russian-keyboard)
-* [xrdp unchained](/neutrinolabs/xrdp/wiki/xrdp-unchained)
-* [RAIL support in xrdp](/neutrinolabs/xrdp/wiki/RAIL-support-in-xrdp)
-* [xrdp broker project](/neutrinolabs/xrdp/wiki/xrdp-broker-project)
-* [xrdp hardware encoder project](/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project)
+* [Using the console and XRDP together in Debian / Ubuntu / Mint](/neutrinolabs/xrdp/wiki/Debian-dbus-user-session-package)
+
+Configuring the xrdp server:
+* [How to set up audio redirection](/neutrinolabs/xrdp/wiki/How-to-set-up-audio-redirection)
+* [TLS support in xrdp](/neutrinolabs/xrdp/wiki/TLS-security-layer)
+* [Compiling and using xorgxrdp](/neutrinolabs/xrdp/wiki/Compiling-and-using-xorgxrdp)
 * [NeutrinoRDP Proxy module](/neutrinolabs/xrdp/wiki/NeutrinoRDP-proxy-module-for-xrdp)
+* [Xvnc multi-monitor / resize support](https://github.com/neutrinolabs/xrdp/wiki/Xvnc-backend-:-Multi-monitor-and-resize-support)
+* [Using Authy/Google authenticator for 2FA with XRDP](/neutrinolabs/xrdp/wiki/Using-Authy-or-Google-Authenticator-for-2FA-with-XRDP)
+
+## Supported Features
+
+* [Drive redirection features](/neutrinolabs/xrdp/wiki/Drive-redirection-features)
+
+Codecs:
+* RemoteFX codec 
+* TurboJPEG codec (using NeutrinoRDP client only)
+
+## Known issues
 * [Known issues with RDP clients](/neutrinolabs/xrdp/wiki/RDP-clients-support-issues)
 * [Known issues with xrdp 0.9.1](https://github.com/neutrinolabs/xrdp/wiki/Known-issues-with-xrdp-0.9.1)
-* [Xvnc multi-monitor / resize support](https://github.com/neutrinolabs/xrdp/wiki/Xvnc-backend-:-Multi-monitor-and-resize-support)
 
 ## Building from sources
 * [CentOS](/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions))
@@ -29,22 +39,28 @@
 * [OpenSUSE](/neutrinolabs/xrdp/wiki/Building-on-openSUSE-13.x-and-Leap-42.x)   
 * [Mac OS](/neutrinolabs/xrdp/wiki/Building-on-OSX)
 
-## Virtual Channel support
-* [How to set up audio redirection](/neutrinolabs/xrdp/wiki/How-to-set-up-audio-redirection)
-
-## Codec support
-* RemoteFX codec 
-* TurboJPEG codec (using NeutrinoRDP client only)
-
 ## Developer information
+
+Standards
 * [Referring to the project](/neutrinolabs/xrdp/wiki/Referring-to-the-project)
 * [Glossary](/neutrinolabs/xrdp/wiki/Glossary)
-* [Architecture](/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
 * [Coding Style](/neutrinolabs/xrdp/wiki/Coding-Style)
+
+Development environment and tools
 * [Running cppcheck in development](/neutrinolabs/xrdp/wiki/Running-cppcheck-in-development)
+
+Project Architecture
+* [Architecture](/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
 * [The socketdir directory](/neutrinolabs/xrdp/wiki/The-socketdir-directory)
 * [Logging](/neutrinolabs/xrdp/wiki/Logging)
+
+Future direction of the project
+* [TODOs](/neutrinolabs/xrdp/wiki/XRDP-TODOs)
+* [xrdp unchained graphics rendering](/neutrinolabs/xrdp/wiki/xrdp-unchained)
+* [RAIL support in xrdp](/neutrinolabs/xrdp/wiki/RAIL-support-in-xrdp)
 * [SCP Protocol and future direction](/neutrinolabs/xrdp/wiki/SCP-Protocol-and-future-direction)
+* [xrdp broker project](/neutrinolabs/xrdp/wiki/xrdp-broker-project)
+* [xrdp hardware encoder project](/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project)
 
 ## Packaging information
 * [Running the xrdp process as non root](/neutrinolabs/xrdp/wiki/Running-the-xrdp-process-as-non-root)
@@ -52,7 +68,3 @@
 
 ## Misc
 * [Xorg versions](/neutrinolabs/xrdp/wiki/Xorg-versions)
-* [TODOs](/neutrinolabs/xrdp/wiki/XRDP-TODOs)
-* [Drive redirection features](/neutrinolabs/xrdp/wiki/Drive-redirection-features)
-* [Using the console and XRDP together in Debian / Ubuntu / Mint](/neutrinolabs/xrdp/wiki/Debian-dbus-user-session-package)
-* [Using Authy/Google authenticator for 2FA with XRDP](/neutrinolabs/xrdp/wiki/Using-Authy-or-Google-Authenticator-for-2FA-with-XRDP)
