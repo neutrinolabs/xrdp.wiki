@@ -61,6 +61,7 @@ Future direction of the project
 * [SCP Protocol and future direction](/neutrinolabs/xrdp/wiki/SCP-Protocol-and-future-direction)
 * [xrdp broker project](/neutrinolabs/xrdp/wiki/xrdp-broker-project)
 * [xrdp hardware encoder project](/neutrinolabs/xrdp/wiki/xrdp-hardware-encoder-project)
+* [EGFX architecture and Dynamic Monitors](/neutrinolabs/xrdp/wiki/On-EGFX-architecture-and-Dynamic-Monitors)
 
 ## Packaging information
 * [Running the xrdp process as non root](/neutrinolabs/xrdp/wiki/Running-the-xrdp-process-as-non-root)
