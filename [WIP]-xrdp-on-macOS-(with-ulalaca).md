@@ -35,6 +35,8 @@ There's also a gitter chatroom to have talk with xrdp on Mac users.
 
 ## Build xrdp
 
+> **TODO**: describe about install xrdp as daemon
+
 ### With VideoToolbox support
 <details>
 <summary>Click to expand</summary>
@@ -194,7 +196,7 @@ $ xcodebuild DSTROOT=/usr/local/opt -workspace Ulalaca.xcworkspace -scheme sessi
 $ sudo xcodebuild DSTROOT=/usr/local/opt -workspace Ulalaca.xcworkspace -scheme sessionbroker install
 ```
 
-3. (Optional) Register sessionbroker as launchd service (for auto-start) 
+3. Register sessionbroker as Service (LaunchDaemon)
 ```sh
 $ sudo cp /usr/local/opt/ulalaca-sessionprojector/pl.unstabler.ulalaca.sessionbroker.plist /Library/LaunchDaemons
 $ launchctl load -w /Library/LaunchDaemons/pl.unstabler.ulalaca.sessionbroker.plist
@@ -205,22 +207,29 @@ $ launchctl load -w /Library/LaunchDaemons/pl.unstabler.ulalaca.sessionbroker.pl
 
 ```sh
 # build sessionprojector
-$ xcodebuild DSTROOT=`pwd`/build -workspace Ulalaca.workspace -scheme sessionprojector
+$ xcodebuild DSTROOT=`pwd`/build -workspace Ulalaca.workspace -scheme sessionprojector install
 
-# copy sessionprojector.app to /Applications
-$ open build/ 
+# copy sessionprojector.app /Library/PrivilegedHelperTools
+$ sudo cp -rv build/Applications/sessionprojector.app /Library/PrivilegedHelperTools
 ```
 
-5. (Optional) Register sessionprojector.app as launchd agent (for auto-start on each users login)
+5. (Optional) Register sessionprojector.app as LaunchAgent (for auto-start on each users login session)
 ```sh
 $ sudo cp sessionprojector/LaunchAgents/pl.unstabler.ulalaca.sessionprojector.plist /Library/LaunchAgents/
 ```
 
 6. Grant permissions to sessionproject.app
-![screenshot1](https://user-images.githubusercontent.com/964412/171825800-cba55181-95b3-4f33-9f74-4f616a985516.png)
-![screenshot2](https://user-images.githubusercontent.com/964412/171825805-7a4bb56b-07ed-44e8-812f-0c4fd179a47c.png)
+
+![out1](https://user-images.githubusercontent.com/964412/179658850-b12f332b-3c20-42d5-ad79-ce6dab97fdee.png)
+![out2](https://user-images.githubusercontent.com/964412/179658862-88d91df8-512f-4824-910e-c4673668ddfe.png)
+
+7. Reboot and check if the Ulalaca icon appears in the menu bar.
+
+<img width="199" alt="Screen Shot 2022-07-19 at 12 38 37 PM" src="https://user-images.githubusercontent.com/964412/179659387-45005561-d8e3-46b9-b19e-7fd5b0b5bd97.png">
+
 
 </details>
+
 
 
 
