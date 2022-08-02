@@ -12,13 +12,24 @@ There's also a gitter chatroom to have talk with xrdp on Mac users.
 
 > **NOTE**: librfxcodec has not optimized for Apple M1 (arm64) yet. You can contribute to librfxcodec by porting x86_64 assembly code to arm64.
 
-
 # Tested Versions
 
 | architecture        | macOS   | xrdp    | ulalaca | ulalaca-xrdp | note                                                          |
 | ------------------- | ------- | ------- | ------- | ------------ | ------------------------------------------------------------- |
 | x86_64 (Hackintosh) | 12.3.1  | dee2992<br>`unstabler/macos_h264enc` | a65f739 | f06a166      |  VideoToolbox support available, but RFX has broken <br> VideoToolbox API requires `fork=false` in /etc/xrdp/xrdp.ini <br> xrdp crashes on session disconnection |
 | x86_64 (Hackintosh) | 12.3.1  | 0.9.19  | a65f739 | f06a166      | RFX takes too much bandwidth (~10MB/s) when playing videos.   |
+
+
+## Tested Clients
+
+| name                         | platform | host arch | xrdp/ulalaca | working | note |
+| ---------------------------- | -------- | --------- | ------------ | ------- | ---- |
+| mstsc.exe                    | Windows 10 | x86_64    | 0.9.19; ? | ❓       | tested with RFX (librfxcodec@0.6); disconnected randomly with protocol error |
+| xfreerdp (2.7.0+)            | Linux    | x86_64    | 0.9.19; ? | ⭕       | tested with RFX (librfxcodec@0.6) |
+| mstsc.exe                    | Windows 10 | x86_64    | dee2992; implement-resize | ⭕       | tested with GFX(AVC/yuv420) |
+| xfreerdp (2.7.0+)            | Linux    | x86_64    | dee2992; implement-resize | ⭕       | works best with `/gfx:AVC420 /u: +toggle-fullscreen /smart-sizing` |
+| Microsoft Remote Desktop     | Android  | x86_64    | dee2992; implement-resize | ❌       | client requires rfx codec but broken (built with librfxcodec@0.5) |
+| Microsoft Remote Desktop     | iOS      | x86_64    | dee2992; implement-resize | ❌       | client requires rfx codec but broken (built with librfxcodec@0.5) |
 
 
 # Building xrdp on macOS
