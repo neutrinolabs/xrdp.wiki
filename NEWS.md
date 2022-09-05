@@ -38,6 +38,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * A couple of string utility functions have been added to parse character strings like the one used for the session allocation policy (#2251)
 * cppcheck version used for CI bumped to 2.9 (#2278, #2350)
 * The physical desktop size information sent from the client is now recorded in more situations (#2310)
+* Simple maintenance improvements (#2354)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
