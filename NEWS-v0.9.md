@@ -10,6 +10,7 @@
 
 ## Internal changes
 * FreeBSD version for CI bumped to 12-3 (#2226)
+* cppcheck version used for CI bumped to 2.9 (#2351)
 
 ## Changes for packagers or developers
 
