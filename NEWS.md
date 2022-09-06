@@ -16,6 +16,9 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * Add Ulalaca that enables remote access to macOS's native screen (developed by [team unstablers](https://unstabler.pl/))
    * Ulalaca is still heavy in development, not suitable for production use yet
    * `sessionbroker` and `sessionprojector` are also required, see also [README](https://github.com/unstabler/ulalaca)
+* Scaled login screen on higher DPI monitors (#2341)
+   * This feature works automatically when monitor DPI information is sent by the client (i.e. a full-screen session)
+   * Native platform tools are now provided to manipulate .fv1 format font files.
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
@@ -46,6 +49,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * A new directory owned by `root` is created for the default sesman Unix Domain Socket. The location is controlled by `--with-sesmanruntimedir` which defaults to `/var/run/xrdp-sesman`.
 * Passing `--disable-static` to `configure` prevents unused static libraries being installed by `make install`.
 * The `simple.c` example xrdpapi program has been updated to work with logging changes, and is now built as part of the CI (#2276)
+* If the `xrdp-mkfv1` utility is to be built, the switch `--with-freetype2` must be passed to `./configure`.
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
