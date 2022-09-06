@@ -11,6 +11,7 @@ Using xrdp and configuring a remote session:
 * [Keyboard notes](/neutrinolabs/xrdp/wiki/Keyboard-notes) 
 * [Setting Russian keyboard layout](/neutrinolabs/xrdp/wiki/Example-of-xrdp_keyboard.ini-for-russian-keyboard)
 * [Using the console and XRDP together in Debian / Ubuntu / Mint](/neutrinolabs/xrdp/wiki/Debian-dbus-user-session-package)
+* [Scaleable login screen](/neutrinolabs/xrdp/wiki/Scaleable-login-screen)
 
 Configuring the xrdp server:
 * [How to set up audio redirection](/neutrinolabs/xrdp/wiki/How-to-set-up-audio-redirection)
