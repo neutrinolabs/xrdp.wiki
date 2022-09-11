@@ -1,10 +1,10 @@
-# Release notes for xrdp v0.9.20 (2022/??/??)
+# Release notes for xrdp v0.9.20 (2022/09/??)
 
 ## General announcements
 * Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future v1.0 release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
 
 ## New features
-* Mitigation for too fast vertical scroll has been implemented. This is actually not a new feature of xrdp but see also [xorgxrdp v0.9.19 release note](https://github.com/neutrinolabs/xorgxrdp/releases/tag/v0.9.19).
+* Mitigation for too fast vertical scroll has been implemented. This is actually not a new feature of xrdp so see also [xorgxrdp v0.9.19 release note](https://github.com/neutrinolabs/xorgxrdp/releases/tag/v0.9.19).
 
 ## Bug fixes
 * Windows RDS compatibility has been improved, so some old clients (e.g. Wyse Sx0) can now be used again with xrdp in non-TLS mode (#2273)
