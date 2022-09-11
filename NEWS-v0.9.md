@@ -1,12 +1,18 @@
 # Release notes for xrdp v0.9.20 (2022/??/??)
 
 ## General announcements
-* Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is deprecated. It is removed in the next major release of xrdp.
+* Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future v1.0 release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
 
 ## New features
+* Mitigation for too fast vertical scroll has been implemented. This is actually not a new feature of xrdp but see also [xorgxrdp v0.9.19 release note](https://github.com/neutrinolabs/xorgxrdp/releases/tag/v0.9.19).
 
 ## Bug fixes
 * Windows RDS compatibility has been improved, so some old clients (e.g. Wyse Sx0) can now be used again with xrdp in non-TLS mode (#2273)
+* Update xrdpapi simple example to work with new logging (#2276)
+* sesman: fix spacing in log (#2282)
+* Fix MSTSC crashes when resolution is changed by maximizing on a different monitor (#2292 #1928)
+* Mark count with unused attribute (#2353)
+* Simple maintenance improvements (#2354)
 
 ## Internal changes
 * FreeBSD version for CI bumped to 12-3 (#2226)
