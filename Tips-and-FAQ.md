@@ -8,6 +8,12 @@ The protocol specification is open and can be found at Microsoft's site. The mos
 ## What is xrdp?
 xrdp, usually spelled in lowercase, is an open-source implementation of the RDP server.
 
+# Backends
+
+## How to choose backend xordxrdp vs xvnc
+
+Xvnc is the original backend. It supports most features, and is adequate for many use cases. In this mode, xrdp works as a bridge between the RFB(VNC) and RDP protocols. Xorg is an internal Xorg module implemented by `xorgxrdp`. Because it doesn't need data to be transferred from the Xvnc server over VNC, performance is almost always better, although a few users on high latency WAN links find Xvnc works better. Most new development targets this module first. Using this module does however introduce a dependency on the X server internal interfaces, so system upgrades which change this can occasionally require a new version of `xorgxrdp` to be provided. [matt335672]
+
 # Clipboard
 
 ## What types of data does clipboard transfer supported?
