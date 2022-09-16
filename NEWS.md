@@ -43,6 +43,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * cppcheck version used for CI bumped to 2.9 (#2278, #2350)
 * The physical desktop size information sent from the client is now recorded in more situations (#2310)
 * Simple maintenance improvements (#2354)
+* An opaque type is now used for the auth_info handle used by the sesman auth module (#2362)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
