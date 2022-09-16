@@ -19,6 +19,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * Scaled login screen on higher DPI monitors (#2341)
    * This feature works automatically when monitor DPI information is sent by the client (i.e. a full-screen session)
    * Native platform tools are now provided to manipulate .fv1 format font files.
+* Touchpad inertial scrolling (#2364). Thanks to new contributor @seflerZ
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
