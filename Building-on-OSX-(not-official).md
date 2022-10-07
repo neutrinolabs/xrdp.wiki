@@ -32,6 +32,8 @@ Since Mac OS 10.10, the OpenSSL headers are not included with the Xcode command 
 * Install nasm: `brew install nasm` (needed by librfxcodec)
 * Install XQuartz: `brew install xquartz`
 * Install libx1ll: `brew install libx11`
+* Install libxfixes: `brew install libxfixes`
+* Install libxrandr: `brew install libxrandr`
 
 ## Build xrdp
 Get the release tarball xrdp-0.9.19.tar.gz and unpack it.
