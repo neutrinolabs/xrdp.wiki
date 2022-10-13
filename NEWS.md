@@ -32,6 +32,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * PAM_RHOST is now set for the PAM stack (#2251, #392)
 * A minor spacing issue in a sesman log message has been fixed (#2282)
 * MSTSC crashes when resolution is changed by maximizing on a different monitor (#2291 #2300)
+* Fix swapped `require_credentials`/`enable_token_login` config options in xrdp.ini manpage (#2391)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
