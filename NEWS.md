@@ -1,4 +1,4 @@
-# Release notes for xrdp v0.x.y (2022/??/??)
+# Release notes for xrdp v1.0.0 (2022/??/??)
 
 This version of xrdp is based on v0.9.19, rather than any later releases in the v0.9.x series.
 
@@ -9,6 +9,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
    * `sesman.ini/Globals/ListenPort` is now a path to a socket, or an unqualified socket in a default directory. If the old default value `3350` is found, a warning is generated and a default value is used instead. The configuration will continue to work.
    * The `ip` and `pamsessionmng` parameters are no longer required in sections in `xrdp.ini` to locate the sesman port. Unnecessary usages of this parameter now generate warnings. The configuration will continue to work.
    * The 'C' field for the session allocation policy has been replaced with `Policy=Separate`. This field is has a very specific specialist purpose, and will not be used by the vast majority of users. The renaming makes it much clearer what is happening (#2251 #2239). Any uses of the 'C' field will generate warnings, **and the configuration will require updating**
+* The format of the date and time in the log file has been changed to ISO 8601 with milliseconds (#2386)
 
    Users are urged to heed any generated configuration warnings and update their configurations. Later major versions of xrdp may remove these warnings, or introduce other behaviours for the affected parameters.
 
