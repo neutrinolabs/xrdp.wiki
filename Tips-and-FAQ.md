@@ -8,6 +8,15 @@ The protocol specification is open and can be found at Microsoft's site. The mos
 ## What is xrdp?
 xrdp, usually spelled in lowercase, is an open-source implementation of the RDP server.
 
+## Why can't I log the same user on on the graphical console and over xrdp at the same time?
+If you're using a systemd-based distro, you will have noted that if you're logged in on the system graphical console, you can't use the same user to log in over xrdp successfully. Similarly, a user logged in over xrdp will have trouble logging in on the system graphical console.
+
+On systemd-based systems, multiple sessions for the same user share a single instance of the session D-Bus. This allows systemd to support long-lived services for the user, but causes confusion for desktop services which are not expecting to be shared.
+
+In the long term this needs to be resolved by systemd. See https://github.com/systemd/systemd/issues/24932 for a discussion on this.
+
+If your use-case requires the same user to have multiple graphical sessions on one machine you will need to use a distro which does not use systemd.
+
 # Backends
 
 ## How to choose backend xordxrdp vs xvnc
