@@ -39,7 +39,7 @@ Codecs:
 * [Fedora](/neutrinolabs/xrdp/wiki/Building-on-Fedora-19---20)
 * [OpenSUSE](/neutrinolabs/xrdp/wiki/Building-on-openSUSE-13.x-and-Leap-42.x)   
 * [Mac OS](/neutrinolabs/xrdp/wiki/Building-on-OSX)
-* [Windows](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
+
 ## Developer information
 
 Standards
