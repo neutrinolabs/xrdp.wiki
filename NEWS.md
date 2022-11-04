@@ -22,6 +22,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
    * Native platform tools are now provided to manipulate .fv1 format font files.
 * Touchpad inertial scrolling (#2364). Thanks to new contributor @seflerZ
 * New look of login screen (#2366)
+* Record codec GUID to identify unknown codc (#2401)
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
