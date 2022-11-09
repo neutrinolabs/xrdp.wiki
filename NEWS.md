@@ -24,6 +24,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * New look of login screen (#2366)
 * Record codec GUID to identify unknown codc (#2401)
 * OpenSuSE Tumbleweed move to /usr/lib/pam.d is now supported in the installation scripts (#2413)
+* xrdp-sesman now supports a `--reload` switch to allow for the configuration to be changed when sessions are active (#2416)
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
