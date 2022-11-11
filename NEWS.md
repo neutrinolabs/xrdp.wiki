@@ -60,6 +60,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * Passing `--disable-static` to `configure` prevents unused static libraries being installed by `make install`.
 * The `simple.c` example xrdpapi program has been updated to work with logging changes, and is now built as part of the CI (#2276)
 * If the `xrdp-mkfv1` utility is to be built, the switch `--with-freetype2` must be passed to `./configure`.
+* Minimum supported autoconf version is now 2.69 (#2408)
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
