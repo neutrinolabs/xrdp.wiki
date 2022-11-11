@@ -51,7 +51,8 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * Simple maintenance improvements (#2354)
 * An opaque type is now used for the auth_info handle used by the sesman auth module (#2362)
 * CI updates to cope with github upgrades (#2394)
-* GUIDs created for new sessions are now compliant with RFC4122 random UUIDs ('2420)
+* GUIDs created for new sessions are now compliant with RFC4122 random UUIDs (#2420)
+* Some 'magic numbers' have been replaced with constants (#2421)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
