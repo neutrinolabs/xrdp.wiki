@@ -17,7 +17,7 @@ This version of xrdp is based on v0.9.19, rather than any later releases in the 
 * Add Ulalaca that enables remote access to macOS's native screen (developed by [team unstablers](https://unstabler.pl/))
    * Ulalaca is still heavy in development, not suitable for production use yet
    * `sessionbroker` and `sessionprojector` are also required, see also [README](https://github.com/unstabler/ulalaca)
-* Scaled login screen on higher DPI monitors (#2341)
+* Scaled login screen on higher DPI monitors (#2341, #2427)
    * This feature works automatically when monitor DPI information is sent by the client (i.e. a full-screen session)
    * Native platform tools are now provided to manipulate .fv1 format font files.
 * Touchpad inertial scrolling (#2364). Thanks to new contributor @seflerZ
