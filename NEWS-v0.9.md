@@ -7,7 +7,7 @@
 Nothing this time.
 
 ## Bug fixes
-Nothing this time.
+* Passwords are no longer left on the heap in sesman (#1599 #2439)
 
 ## Internal changes
 * CI updates to cope with github upgrades (#2395)
