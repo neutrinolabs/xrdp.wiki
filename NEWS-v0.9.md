@@ -26,6 +26,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 
 ## Bug fixes
 * Passwords are no longer left on the heap in sesman (#1599 #2439)
+* Set permissions on pcsc socket dir to owner only (#2454 #2460)
 
 ## Internal changes
 * CI updates to cope with github upgrades (#2395)
