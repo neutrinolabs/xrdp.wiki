@@ -21,7 +21,7 @@ This update is recommended for all xrdp users and provides following important s
 These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/Team-BT5). We appreciate their great help with making and reviewing patches.
 
 ## New features
-* OpenSuSE Tumbleweed move to /usr/lib/pam.d is now supported in the installation scripts (#2413)
+* openSuSE Tumbleweed move to /usr/lib/pam.d is now supported in the installation scripts (#2413)
 * VNC backend session now supports extra mouse buttons 6, 7 and 8 (#2426)
 
 ## Bug fixes
