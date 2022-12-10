@@ -56,6 +56,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * MSTSC crashes when resolution is changed by maximizing on a different monitor (#2291 #2300)
 * Fix swapped `require_credentials`/`enable_token_login` config options in xrdp.ini manpage (#2391)
 * Passwords are no longer left on the heap in sesman (#1599 #2438)
+* Set permissions on pcsc socket dir to owner only (#2454 #2459)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
