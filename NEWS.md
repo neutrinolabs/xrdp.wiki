@@ -43,6 +43,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * OpenSuSE Tumbleweed move to /usr/lib/pam.d is now supported in the installation scripts (#2413)
 * xrdp-sesman now supports a `--reload` switch to allow for the configuration to be changed when sessions are active (#2416)
 * VNC backend session now supports extra mouse buttons 6, 7 and 8 (#2426)
+* `LogFile=<stdout>` redirects log to stdout, which is useful for debugging (#2407)
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
