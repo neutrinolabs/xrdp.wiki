@@ -83,6 +83,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * The `simple.c` example xrdpapi program has been updated to work with logging changes, and is now built as part of the CI (#2276)
 * If the `xrdp-mkfv1` utility is to be built, the switch `--with-freetype2` must be passed to `./configure`.
 * Minimum supported autoconf version is now 2.69 (#2408)
+* Add xrdp-sesman.system to distributed files (#2466 #2467)
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
