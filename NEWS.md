@@ -58,6 +58,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Fix swapped `require_credentials`/`enable_token_login` config options in xrdp.ini manpage (#2391)
 * Passwords are no longer left on the heap in sesman (#1599 #2438)
 * Set permissions on pcsc socket dir to owner only (#2454 #2459)
+* The Kerberos authentication module has been reworked and tested (#2453)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
@@ -84,6 +85,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * If the `xrdp-mkfv1` utility is to be built, the switch `--with-freetype2` must be passed to `./configure`.
 * Minimum supported autoconf version is now 2.69 (#2408)
 * Add xrdp-sesman.system to distributed files (#2466 #2467)
+* A developer-only utility to exercise the auth module selected at configure time has been provided (#2453)
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
