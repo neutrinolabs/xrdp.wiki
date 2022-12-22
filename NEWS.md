@@ -59,6 +59,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Passwords are no longer left on the heap in sesman (#1599 #2438)
 * Set permissions on pcsc socket dir to owner only (#2454 #2459)
 * The Kerberos authentication module has been reworked and tested (#2453)
+* Minor documentation fixes : #2481
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
