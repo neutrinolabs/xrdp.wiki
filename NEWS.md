@@ -44,6 +44,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * xrdp-sesman now supports a `--reload` switch to allow for the configuration to be changed when sessions are active (#2416)
 * VNC backend session now supports extra mouse buttons 6, 7 and 8 (#2426)
 * `LogFile=<stdout>` redirects log to stdout, which is useful for debugging (#2407)
+* xrdp-sesrun and xrdp-sesadmin can now authenticate automatically as the logged-in user without a password (#2472)
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
@@ -60,6 +61,13 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Set permissions on pcsc socket dir to owner only (#2454 #2459)
 * The Kerberos authentication module has been reworked and tested (#2453)
 * Minor documentation fixes : #2481
+* The correct message is now generated when the session limit is reached (#642)
+* sesman now returns better information to xrdp when session creation fails (#909, #1921)
+* MaxLoginRetry limit for sesman now works (#1739)
+* On systems where the same user can have multiple names, the correct session is now reconnected (#1823)
+* On FreeBSD, the correct peer is now logged for xorgxrdp connections (#146)
+* In some situations, xrdp sessions can be bootstrapped on system startup (#1303)
+
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
