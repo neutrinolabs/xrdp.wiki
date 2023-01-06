@@ -45,6 +45,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * VNC backend session now supports extra mouse buttons 6, 7 and 8 (#2426)
 * `LogFile=<stdout>` redirects log to stdout, which is useful for debugging (#2407)
 * xrdp-sesrun and xrdp-sesadmin can now authenticate automatically as the logged-in user without a password (#2472)
+* Empty passwords are no longer automatically passed though to sesman for authentication (#2487)
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
