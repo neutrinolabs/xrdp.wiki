@@ -1,8 +1,9 @@
-# Release notes for xrdp v1.0.0 (2022/??/??)
+# Release notes for xrdp v1.0.0 (2023/??/??)
 
 This version of xrdp is based on v0.9.19, rather than any later releases in the v0.9.x series.
 
 ## General announcements
+* This release no longer supports the [x11rdp](/neutrinolabs/x11rdp) X server. Users will need to move to xorgxrdp (#2489)
 * This release no longer supports running xrdp and xrdp-sesman on separate hosts.
 * The release introduces changes to `xrdp.ini` and `sesman.ini`. In particular:-
    * `sesman.ini/Globals/ListenAddress` is not longer used. A warning message is generated if this is found in the configuration, but the configuration will continue to work.
