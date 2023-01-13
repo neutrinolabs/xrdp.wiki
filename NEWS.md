@@ -47,6 +47,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * `LogFile=<stdout>` redirects log to stdout, which is useful for debugging (#2407)
 * xrdp-sesrun and xrdp-sesadmin can now authenticate automatically as the logged-in user without a password (#2472)
 * Empty passwords are no longer automatically passed though to sesman for authentication (#2487)
+* BSD setusercontext() is now supported (#2225, #2473)
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
