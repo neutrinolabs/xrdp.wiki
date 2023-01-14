@@ -157,17 +157,6 @@ Braces
         printf("i = %d\n", i);
     }
 
-* Please don't declare the loop variable as part of the for loop initialisation (like this):-
-
-☞
-<pre>
-    for (<s>int </s>i = 0; i &lt; 10; i++) /* Avoid this style */
-    {
-        printf("i = %d\n", i);
-    }
-</pre>
-
-The reason for this is simply that the development team are dependent on an old SPARC machine running Debian 7/gcc 4.6.3 for big-endian testing of changes. The compiler on this machine is unable to parse this.
 
 `while` and `do while` statements
 ---------------------------------
