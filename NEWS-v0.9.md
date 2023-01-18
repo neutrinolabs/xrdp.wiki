@@ -1,3 +1,29 @@
+-----------------------
+
+# Release notes for xrdp v0.9.22 (2023/??/??)
+
+## General announcements
+* Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future v1.0 release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
+
+## Security fixes 
+
+## New features
+* Empty passwords are no longer automatically passed though to sesman for authentication (#2509)
+* Don't try to listen on the scard socket if it isn't there (#2507)
+
+## Bug fixes
+* Minor documentation fixes : #2508
+
+## Internal changes
+
+## Changes for packagers or developers
+Nothing this time.
+
+## Known issues
+
+* On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
+* xrdp's login dialog is not relocated at the center of the new resolution after on-the-fly resolution change happens (#1867)
+
 # Release notes for xrdp v0.9.21.1 (2022/12/13)
 
 This release only includes following fix for packagers. Packagers try to build xrdp on distributions _other than_ Arch Linux, Debian, SUSE, Red Hat(ish), FreeBSD and macOS may be required to use this release.
