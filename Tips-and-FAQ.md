@@ -13,9 +13,11 @@ If you're using a systemd-based distro, you will have noted that if you're logge
 
 On systemd-based systems, multiple sessions for the same user share a single instance of the session D-Bus. This allows systemd to support long-lived services for the user, but causes confusion for desktop services which are not expecting to be shared.
 
-In the long term this needs to be resolved by systemd. See https://github.com/systemd/systemd/issues/24932 for a discussion on this.
+This has been raised with systemd - see https://github.com/systemd/systemd/issues/24932, but a possible solution has been rejected.
 
-If your use-case requires the same user to have multiple graphical sessions on one machine you will need to use a distro which does not use systemd.
+Issue [#2491](/neutrinolabs/xrdp/issues/2491) is looking into either possible workarounds or enforcing a single session per user on systemd-based systems.
+
+Currently, if your use-case requires the same user to have multiple graphical sessions on one machine you will need to use a distro which does not use systemd.
 
 # Backends
 
