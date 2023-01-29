@@ -15,6 +15,7 @@
 * Minor documentation fixes : #2508
 
 ## Internal changes
+* cppcheck version used for CI bumped to 2.10 (#2521)
 
 ## Changes for packagers or developers
 Nothing this time.
