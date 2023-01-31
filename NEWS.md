@@ -74,7 +74,8 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 
 
 ## Internal changes
-* SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163)
+* SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163).
+* libipm provides a way to pass file descriptors between processes (#2494)
 * SCP connections are now only supported on top of Unix Domain Sockets (#2207 #2235 #2247)
 * Monitor processing logic, which was in two places, has now been unified (#1895 #2301)
 * Simplifications to transport connect logic (#2204)
