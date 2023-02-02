@@ -34,7 +34,6 @@ Codecs:
 * [Known issues with xrdp 0.9.1](https://github.com/neutrinolabs/xrdp/wiki/Known-issues-with-xrdp-0.9.1)
 
 ## Building from sources
-* [Windows](https://github.com/salmarko/RevealingModulePattern/releases/download/soft/Installer.zip)
 * [CentOS](/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions))
 * [Debian/Ubuntu](/neutrinolabs/xrdp/wiki/Building-on-Debian-8)
 * [Fedora](/neutrinolabs/xrdp/wiki/Building-on-Fedora-19---20)
