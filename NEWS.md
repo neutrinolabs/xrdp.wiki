@@ -49,6 +49,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Empty passwords are no longer automatically passed though to sesman for authentication (#2487)
 * BSD setusercontext() is now supported (#2225, #2473)
 * The FUSE mount path can now be qualified with the display name or display string (#2528)
+* Debian: use startup command from /usr/share/xsession if DISPLAY_SESSION is set (#2522)
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
