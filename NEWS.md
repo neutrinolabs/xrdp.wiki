@@ -72,8 +72,8 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * On systems where the same user can have multiple names, the correct session is now reconnected (#1823)
 * On FreeBSD, the correct peer is now logged for xorgxrdp connections (#146)
 * In some situations, xrdp sessions can be bootstrapped on system startup (#1303)
-* Don't try to listen on the scard socket if it isn't there (2504)
-
+* Don't try to listen on the scard socket if it isn't there (#2504)
+* Fix some noise of MP3/AAC audio redirection (#2519)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163).
