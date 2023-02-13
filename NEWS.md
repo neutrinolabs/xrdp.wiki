@@ -96,6 +96,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * FreeBSD CI now runs a 'make check' (#2490)
 * Some logging improvements on audio redirection (#2537)
 * Extra executables : xrdp-waitforx (#2492)
+* The poll() system call now replaces select() for monitoring file descriptors (#2497)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
