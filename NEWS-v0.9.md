@@ -13,6 +13,7 @@
 
 ## Bug fixes
 * Minor documentation fixes : #2508
+* Memory management fixes to list module (#2548)
 
 ## Internal changes
 * cppcheck version used for CI bumped to 2.10 (#2521)
