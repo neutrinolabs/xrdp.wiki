@@ -74,6 +74,8 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * In some situations, xrdp sessions can be bootstrapped on system startup (#1303)
 * Don't try to listen on the scard socket if it isn't there (#2504)
 * Fix some noise of MP3/AAC audio redirection (#2519)
+* Memory management fixes to list module (#2536)
+* Session is not now started until X server is fully active (#2492)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163).
@@ -93,6 +95,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Some 'magic numbers' have been replaced with constants (#2421)
 * FreeBSD CI now runs a 'make check' (#2490)
 * Some logging improvements on audio redirection (#2537)
+* Extra executables : xrdp-waitforx (#2492)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
@@ -104,6 +107,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Minimum supported autoconf version is now 2.69 (#2408)
 * Add xrdp-sesman.system to distributed files (#2466 #2467)
 * A developer-only utility to exercise the auth module selected at configure time has been provided (#2453)
+* Extra executables have been added to this release (xrdp-waitforx)
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
