@@ -92,6 +92,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * GUIDs created for new sessions are now compliant with RFC4122 random UUIDs (#2420)
 * Some 'magic numbers' have been replaced with constants (#2421)
 * FreeBSD CI now runs a 'make check' (#2490)
+* Some logging improvements on audio redirection (#2537)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
