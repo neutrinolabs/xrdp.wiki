@@ -12,8 +12,9 @@
 * Don't try to listen on the scard socket if it isn't there (#2507)
 
 ## Bug fixes
-* Minor documentation fixes : #2508
+* Minor documentation fixes (#2508)
 * Memory management fixes to list module (#2548)
+* Fix some noise when MP3/AAC are in use and some logging improvements (#2519 #2537 #2554)
 
 ## Internal changes
 * cppcheck version used for CI bumped to 2.10 (#2521)
