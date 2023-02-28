@@ -10,6 +10,7 @@
 ## New features
 * Empty passwords are no longer automatically passed though to sesman for authentication (#2509)
 * Don't try to listen on the scard socket if it isn't there (#2507)
+* The directory where PAM configuration files is installed can now be set with --with-pamconfdir (#2552 #2557 #2566)
 
 ## Bug fixes
 * Minor documentation fixes (#2508)
@@ -20,7 +21,7 @@
 * cppcheck version used for CI bumped to 2.10 (#2521)
 
 ## Changes for packagers or developers
-Nothing this time.
+* openSUSE [Bug 1208121](https://bugzilla.opensuse.org/show_bug.cgi?id=1208121) has been addressed in upstream
 
 ## Known issues
 
