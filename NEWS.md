@@ -75,7 +75,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * In some situations, xrdp sessions can be bootstrapped on system startup (#1303)
 * Don't try to listen on the scard socket if it isn't there (#2504)
 * Fix some noise of MP3/AAC audio redirection (#2519)
-* Memory management fixes to list module (#2536)
+* Memory management fixes to list module (#2536 #2575)
 * Session is not now started until X server is fully active (#2492)
 * Fix potential NULL dereferences in chansrv (#2573)
 
