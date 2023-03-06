@@ -77,6 +77,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Fix some noise of MP3/AAC audio redirection (#2519)
 * Memory management fixes to list module (#2536)
 * Session is not now started until X server is fully active (#2492)
+* Fix potential NULL dereferences in chansrv (#2573)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163).
