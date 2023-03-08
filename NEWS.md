@@ -66,7 +66,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Passwords are no longer left on the heap in sesman (#1599 #2438)
 * Set permissions on pcsc socket dir to owner only (#2454 #2459)
 * The Kerberos authentication module has been reworked and tested (#2453)
-* Minor documentation fixes : #2481
+* Minor documentation fixes : #2481 #2581
 * The correct message is now generated when the session limit is reached (#642)
 * sesman now returns better information to xrdp when session creation fails (#909, #1921)
 * MaxLoginRetry limit for sesman now works (#1739)
