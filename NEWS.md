@@ -97,7 +97,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Some 'magic numbers' have been replaced with constants (#2421)
 * FreeBSD CI now runs a 'make check' (#2490)
 * Some logging improvements on audio redirection (#2537)
-* Extra executables : xrdp-waitforx (#2492)
+* Extra executables : xrdp-waitforx (#2492 #2591)
 * The poll() system call now replaces select() for monitoring file descriptors (#2497 #2568)
 * Some extra convenience functions were added for handling lists of strings (#2576)
 
