@@ -97,7 +97,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Some 'magic numbers' have been replaced with constants (#2421)
 * FreeBSD CI now runs a 'make check' (#2490)
 * Some logging improvements on audio redirection (#2537)
-* Extra executables : xrdp-waitforx (#2492 #2591)
+* Extra executables : waitforx (#2492 #2591 #2586)
 * The poll() system call now replaces select() for monitoring file descriptors (#2497 #2568)
 * Some extra convenience functions were added for handling lists of strings (#2576)
 
@@ -111,7 +111,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Minimum supported autoconf version is now 2.69 (#2408)
 * Add xrdp-sesman.system to distributed files (#2466 #2467)
 * A developer-only utility to exercise the auth module selected at configure time has been provided (#2453)
-* Extra executables have been added to this release (xrdp-waitforx)
+* Extra executables have been added to this release (waitforx) in pkglibexecdir
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
