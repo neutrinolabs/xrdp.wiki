@@ -78,6 +78,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Memory management fixes to list module (#2536 #2575)
 * Session is not now started until X server is fully active (#2492)
 * Fix potential NULL dereferences in chansrv (#2573)
+* An erroneous free in the smartcard handling code has been removed (#2607)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163).
