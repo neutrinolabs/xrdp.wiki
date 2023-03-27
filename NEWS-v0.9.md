@@ -17,6 +17,7 @@
 * Memory management fixes to list module (#2548 #2577)
 * Fix some noise when MP3/AAC are in use and some logging improvements (#2519 #2537 #2554)
 * Fix potential NULL dereferences in chansrv (#2574)
+* An erroneous free in the smartcard handling code has been removed (#2611)
 
 ## Internal changes
 * cppcheck version used for CI bumped to 2.10 (#2521)
