@@ -21,6 +21,7 @@
 
 ## Internal changes
 * cppcheck version used for CI bumped to 2.10 (#2521)
+* g_malloc, g_free, g_memset, and g_memcpy are now macros. These should not be used in new code (#2612)
 
 ## Changes for packagers or developers
 * openSUSE [Bug 1208121](https://bugzilla.opensuse.org/show_bug.cgi?id=1208121) has been addressed in upstream
