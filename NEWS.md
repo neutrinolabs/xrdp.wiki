@@ -107,6 +107,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
+* A new shared library libsesman.so contains shared code for sesman and related executables (#2601)
 * The default setting for `--with-socketdir` is now `/var/run/xrdp` rather than `/tmp/.xrdp`. The new setting works for installations where `/tmp` is polyinstantiated ( see #1482 for more details)
 * A new directory owned by `root` is created for the default sesman Unix Domain Socket. The location is controlled by `--with-sesmanruntimedir` which defaults to `/var/run/xrdp-sesman`.
 * Passing `--disable-static` to `configure` prevents unused static libraries being installed by `make install`.
