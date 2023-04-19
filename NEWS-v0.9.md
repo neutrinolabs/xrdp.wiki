@@ -11,6 +11,7 @@
 * Empty passwords are no longer automatically passed though to sesman for authentication (#2509)
 * Don't try to listen on the scard socket if it isn't there (#2507)
 * The directory where PAM configuration files is installed can now be set with --with-pamconfdir (#2552 #2557 #2566)
+* Sesman can now be configured to ignore alternate shells passed from the client (#2634)
 
 ## Bug fixes
 * Minor documentation fixes (#2508 #2582)
