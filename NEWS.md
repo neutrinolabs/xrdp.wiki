@@ -51,7 +51,9 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * The FUSE mount path can now be qualified with the display name or display string (#2528)
 * Debian: use startup command from /usr/share/xsession if DISPLAY_SESSION is set (#2522)
 * The directory where PAM configuration files is installed can now be set with `--with-pamconfdir` (#2552 #2557)
-* X server failures are now reported as a separate error from window manager. This avoids some of the 'blue screen' failure of the past (#2592)
+* Some classes of 'blue screen' failures have been addressed:-
+   * X server failures are now reported as a separate error from window manager (#2592)
+   * sesman failures are reported immediately (#2640)
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
