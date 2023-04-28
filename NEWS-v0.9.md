@@ -19,6 +19,7 @@
 * Fix some noise when MP3/AAC are in use and some logging improvements (#2519 #2537 #2554)
 * Fix potential NULL dereferences in chansrv (#2574)
 * An erroneous free in the smartcard handling code has been removed (#2611)
+* An unnecessary 'check.h' include was removed which prevented compilation on Arch systems (#2650)
 
 ## Internal changes
 * cppcheck version used for CI bumped to 2.10 (#2521)
