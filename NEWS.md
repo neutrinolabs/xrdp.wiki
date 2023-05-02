@@ -54,6 +54,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Some classes of 'blue screen' failures have been addressed:-
    * X server failures are now reported as a separate error from window manager (#2592)
    * sesman failures are reported immediately (#2640)
+* Allow longer UserWindowManager strings (#2651)
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
