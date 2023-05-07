@@ -6,11 +6,12 @@
 * Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future v1.0 release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
 
 ## Security fixes 
+No security fixes in this release.
 
 ## New features
-* Empty passwords are no longer automatically passed though to sesman for authentication (#2509)
+* Empty passwords are no longer automatically passed through to sesman for authentication (#2509)
 * Don't try to listen on the scard socket if it isn't there (#2507)
-* The directory where PAM configuration files is installed can now be set with --with-pamconfdir (#2552 #2557 #2566)
+* The directory where PAM configuration files are installed can now be set with --with-pamconfdir (#2552 #2557 #2566)
 * Sesman can now be configured to ignore alternate shells passed from the client (#2634)
 * Allow longer UserWindowManager strings (#2653)
 
