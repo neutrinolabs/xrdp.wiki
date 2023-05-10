@@ -84,6 +84,9 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Fix potential NULL dereferences in chansrv (#2573)
 * An erroneous free in the smartcard handling code has been removed (#2607)
 * An unnecessary 'check.h' include was removed which prevented compilation on Arch systems (#2649)
+* No user session created with xrdp and pam_systemd_home account module (#1684)
+* Homedir gets not correctly created at first login (#350)
+* pam_setcred never returns xrdp-sesman is hung (#1323)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163).
@@ -104,7 +107,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * FreeBSD CI now runs a 'make check' (#2490)
 * FreeBSD CI now runs on FreeBSD 12.4 (#2621)
 * Some logging improvements on audio redirection (#2537)
-* Extra executables : waitforx (#2492 #2591 #2586)
+* Extra executables : waitforx (#2492 #2591 #2586) xrdp-sesexec (#2644)
 * The poll() system call now replaces select() for monitoring file descriptors (#2497 #2568)
 * Some extra convenience functions were added for handling lists of strings (#2576)
 * `g_malloc`, `g_free`, `g_memset`, `g_memcpy`, and `g_memmove` are now macros. These should not be used in new code (#2609)
@@ -120,7 +123,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Minimum supported autoconf version is now 2.69 (#2408)
 * Add xrdp-sesman.system to distributed files (#2466 #2467)
 * A developer-only utility to exercise the auth module selected at configure time has been provided (#2453)
-* Extra executables have been added to this release (waitforx) in pkglibexecdir
+* Extra executables have been added to this release in pkglibexecdir
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
