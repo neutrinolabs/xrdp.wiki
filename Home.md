@@ -53,7 +53,7 @@ Project Architecture
 * [Architecture](/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
 * [The socketdir directory](/neutrinolabs/xrdp/wiki/The-socketdir-directory)
 * [Logging](/neutrinolabs/xrdp/wiki/Logging)
-* [Session Management architecture](/neutrinolabs/xrdp/wiki/SessionManagementArchitecrure)
+* [Session Management architecture](/neutrinolabs/xrdp/wiki/SessionManagementArchitecture)
 
 
 Future direction of the project
