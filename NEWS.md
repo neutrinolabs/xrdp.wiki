@@ -111,6 +111,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * The poll() system call now replaces select() for monitoring file descriptors (#2497 #2568)
 * Some extra convenience functions were added for handling lists of strings (#2576)
 * `g_malloc`, `g_free`, `g_memset`, `g_memcpy`, and `g_memmove` are now macros. These should not be used in new code (#2609)
+* config_ac.h is now used consistently (#2667)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
