@@ -55,6 +55,9 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
    * X server failures are now reported as a separate error from window manager (#2592)
    * sesman failures are reported immediately (#2640)
 * Allow longer UserWindowManager strings (#2651)
+* Some changes have been made to made it easier to implement AppArmor support in the future (#2265):-
+   * `g_file_open()` has been replaced with `g_file_open_ro()` and `g_file_open_rw()` calls
+   * the starting of the X server with no-new-privileges can now be disabled by the administrator
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
@@ -112,6 +115,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Some extra convenience functions were added for handling lists of strings (#2576)
 * `g_malloc`, `g_free`, `g_memset`, `g_memcpy`, and `g_memmove` are now macros. These should not be used in new code (#2609)
 * config_ac.h is now used consistently (#2667)
+* as mentioned above, `g_file_open()` has been replaced with `g_file_open_ro()` and `g_file_open_rw()` calls
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
