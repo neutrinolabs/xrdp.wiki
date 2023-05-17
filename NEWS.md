@@ -129,6 +129,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Add xrdp-sesman.system to distributed files (#2466 #2467)
 * A developer-only utility to exercise the auth module selected at configure time has been provided (#2453)
 * Extra executables have been added to this release in pkglibexecdir
+* The default systemd unit files have been changed to no longer fork (#2672)
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
