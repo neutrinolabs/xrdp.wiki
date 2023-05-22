@@ -1,4 +1,9 @@
 -----------------------
+# Release notes for xrdp v0.9.22.1 (2023/05/23)
+
+This release is just a re-generation of source code tarball since v0.9.22 tarball was incorrect.
+
+-----------------------
 
 # Release notes for xrdp v0.9.22 (2023/05/07)
 
