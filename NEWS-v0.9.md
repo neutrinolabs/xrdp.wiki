@@ -5,7 +5,7 @@ This release is just a re-packing of source code tarball since v0.9.22 tarball i
 
 See [v0.9.22 release note](https://github.com/neutrinolabs/xrdp/releases/tag/v0.9.22) for functional changes since v0.9.22.1 is what v0.9.22 should be.
 
-Thanks to [@morgancoxuk](https://github.com/morgancoxuk) for reporting the breakage.
+Thanks to [@morgancoxuk](https://github.com/morgancoxuk) for reporting and testing!
 
 ## References
 * https://github.com/neutrinolabs/xrdp/issues/2687
