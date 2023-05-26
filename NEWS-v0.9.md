@@ -9,6 +9,7 @@
 ## New features
 
 ## Internal changes
+* Introduce release tarball generation script (#2703)
 
 ## Known issues
 
