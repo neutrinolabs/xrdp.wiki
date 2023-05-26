@@ -1,3 +1,17 @@
+# Release notes for xrdp v0.9.23 (2023/??/??)
+
+## General announcements
+
+## Security fixes 
+
+## Bug fixes
+
+## New features
+
+## Internal changes
+
+## Known issues
+
 -----------------------
 # Release notes for xrdp v0.9.22.1 (2023/05/23)
 
