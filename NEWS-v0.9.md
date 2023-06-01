@@ -5,6 +5,7 @@
 ## Security fixes 
 
 ## Bug fixes
+* Environment variables set by PAM modules are no longer restricted to around 250 characters (#2712)
 
 ## New features
 
