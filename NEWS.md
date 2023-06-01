@@ -91,6 +91,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Homedir gets not correctly created at first login (#350)
 * pam_setcred never returns xrdp-sesman is hung (#1323)
 * chansrv should no longer hang occasionally in developer builds on session exit (#2145)
+* Environment variables set by PM modules are no longer restricted to around 250 characters (#2711)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163).
