@@ -195,3 +195,26 @@ Braces
         default:
             printf("bad cmd\n");
     }
+
+Pointers to functions
+---------------------
+
+When invoking a function via a variable containing a pointer to the function, it is preferred to use a pointer-to-function type rather than a *function designator* as defined in the C standard, i.e:-
+
+☞
+
+    static int
+    sum(int a, int b)
+    {
+        return a + b;
+    }
+    . . .
+    {
+        int (*my_func)(int, int); // Declare pointer-to-function variable
+        int total;
+
+        my_func = sum;
+
+        total = my_func(1, 2); // Invocation via function pointer
+        total = (*my_func)(1, 2); // Invocation via function designator
+    }
