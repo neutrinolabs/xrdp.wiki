@@ -118,6 +118,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * `g_malloc`, `g_free`, `g_memset`, `g_memcpy`, and `g_memmove` are now macros. These should not be used in new code (#2609)
 * config_ac.h is now used consistently (#2667)
 * as mentioned above, `g_file_open()` has been replaced with `g_file_open_ro()` and `g_file_open_rw()` calls
+* The separate fifo packages in the common directory and chansrv have now been merged (#2686)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
