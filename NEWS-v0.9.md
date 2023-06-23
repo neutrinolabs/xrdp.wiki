@@ -11,6 +11,7 @@
 
 ## Internal changes
 * Introduce release tarball generation script (#2703)
+* cppcheck version used for CI bumped to 2.11 (#2738)
 
 ## Known issues
 
