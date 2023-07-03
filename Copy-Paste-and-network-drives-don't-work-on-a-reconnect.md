@@ -33,6 +33,9 @@ There are a couple of problems with this:-
    ```
    [WARN ] xrdp_mm_chansrv_connect: connect failed trying again...
    ```
+4) A process `xrdp -chansrv` is running as the current user.
+
+Another possibility is that your `xrdp-chansrv` process has crashed. If you have an `xrdp-chansrv` process running as the current user marked as a zombie, please raise an issue for xrdp versions later than v0.9.12.
 
 # Circumstances
 This most obvious circumstance is where you simply connect to a session before logging another client out. For example, you may be in the office one day, and the next day when you try to connect from home, the office connection is still active.
