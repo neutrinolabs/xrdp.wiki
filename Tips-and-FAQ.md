@@ -20,7 +20,7 @@ Issue [#2491](/neutrinolabs/xrdp/issues/2491) is looking into either possible wo
 Currently, if your use-case requires the same user to have multiple graphical sessions on one machine you will need to use a distro which does not use systemd.
 
 ## Why don't my clipboard and shared drives work when I reconnect
-Here's a [detailed description](../Copy-Paste-and-network-drives-don't-work-on-a-reconnect) of this problem.
+Here's a [detailed description](Copy-Paste-and-network-drives-don't-work-on-a-reconnect) of this problem.
 
 # Backends
 
