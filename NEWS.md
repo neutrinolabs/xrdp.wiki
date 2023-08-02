@@ -58,6 +58,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Some changes have been made to made it easier to implement AppArmor support in the future (#2265):-
    * `g_file_open()` has been replaced with `g_file_open_ro()` and `g_file_open_rw()` calls
    * the starting of the X server with no-new-privileges can now be disabled by the administrator
+* On systemd-based systems, system call filtering is used to restrict the system calls that the xrdp process can make (#2697 #2719)
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
