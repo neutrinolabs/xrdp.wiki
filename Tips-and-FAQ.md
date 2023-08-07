@@ -22,6 +22,52 @@ Currently, if your use-case requires the same user to have multiple graphical se
 ## Why don't my clipboard and shared drives work when I reconnect?
 Here's a [detailed description](Copy-Paste-and-network-drives-don't-work-on-a-reconnect) of this problem.
 
+# Network
+## Is it safe to set up xrdp to listen on the Internet?
+Short answer; no
+
+Long answer; The [RDP protocol](#what-is-rdp) has a long history of being hacked by brute force or credential stuffing. You shouldn't expose any kind of RDP server to an unsafe network.
+
+If you want to connect to xrdp over the Internet, consider setting up a VPN. For a small system, [Wireguard](https://www.wireguard.com/) is a good option. This will allow you to export other services securely as well.
+
+# How can I prevent connections being dropped by my corporate firewall?
+
+If you're running through a corporate firewall, you may notice that when you minimise an xrdp session and leave it for some minutes, the connection gets dropped.
+
+The reason for this is that when an xrdp session is minimised, the RDP client asks the server not to send any display updates. This can result in no traffic at all being sent from the xrdp server to the client. Some corporate firewalls will drop connections if they see no traffic.
+
+Connection drops are either explicit (firewall sends a TCP RST to both sides) or silent (firewall drops the connection). Silent connection drops can be bad news, as current versions of xrdp don't realise the client has gone. Consequently they can struggle when the client reconnects - see issue [#1188](/neutrinolabs/xrdp/issues/1188).
+
+There is at present no direct solution within xrdp for this, but there are two workarounds:-
+1) Windows client only. Set `HKEY_LOCAL_MACHINE\Software\Microsoft\Terminal Server Client\RemoteDesktop_SuppressWhenMinimized` to 2 on a Windows client. This will prevent display updates being suppressed. It can however result in a lot more traffic being passed through the corporate firewall.
+2) (Linux xrdp server) Set up a short TCP keepalive. 
+   TCP keepalive is a TCP feature which can be used to send a small amount of data data on idle TCP connections. The main purpose of this is to detect dead connections. By default, data is not sent until at least 2 hours have elapsed with no data being sent. It is however possible to set this default to a much smaller value. This can prevent corporate firewalls from dropping idle connections.
+
+   Procedure is as follows:-
+   1) enable `tcp_keepalive` in `/etc/xrdp/xrdp.ini`
+   2) restart xrdp
+   3) Use these commands to set the system keepalive timer to 5 minutes
+
+      ```
+      echo 300 | sudo tee /proc/sys/net/ipv4/tcp_keepalive_time   ;# Set keepalive timer to 5 minutes
+      echo 10 | sudo tee /proc/sys/net/ipv4/tcp_keepalive_intvl   ;# 10 seconds between probes
+      echo 3 | sudo tee /proc/sys/net/ipv4/tcp_keepalive_probes   ;# 3 probes max
+      ```
+
+    Despite the names above, these settings apply to both IPv4 and IPv6.
+
+    If 5 minutes is too long a time, change the value which is written to `tcp_keepalive_time`. 
+
+    If this works for you, you may wish to make these values permanent. The best way to do this will vary from system to system. As an example, on Debian/Ubuntu/CentOS/Rocky/AlmaLinux, create a file `/etc/sysctl.d/10-tcp-keepalive.conf` with the following contents:-
+
+    ```
+    net.ipv4.tcp_keepalive_time = 300
+    net.ipv4.tcp_keepalive_intvl = 10
+    net.ipv4.tcp_keepalive_probes = 3
+    ```
+
+    If your system does not have `/etc/sysctl.d/`, consult the system documentation for the best way to set kernel variables at system startup time.
+
 # Backends
 
 ## How to choose backend xorgxrdp vs xvnc
