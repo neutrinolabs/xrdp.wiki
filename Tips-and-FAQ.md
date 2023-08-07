@@ -41,7 +41,7 @@ Connection drops are either explicit (firewall sends a TCP RST to both sides) or
 There is at present no direct solution within xrdp for this, but there are two workarounds:-
 1) Windows client only. Set `HKEY_LOCAL_MACHINE\Software\Microsoft\Terminal Server Client\RemoteDesktop_SuppressWhenMinimized` to 2 on a Windows client. This will prevent display updates being suppressed. It can however result in a lot more traffic being passed through the corporate firewall.
 2) (Linux xrdp server) Set up a short TCP keepalive. 
-   TCP keepalive is a TCP feature which can be used to send a small amount of data data on idle TCP connections. The main purpose of this is to detect dead connections. By default, data is not sent until at least 2 hours have elapsed with no data being sent. It is however possible to set this default to a much smaller value. This can prevent corporate firewalls from dropping idle connections.
+   TCP keepalive is a TCP feature which can be used to send a small amount of data on idle TCP connections. The main purpose of this is to detect dead connections. By default, data is not sent until at least 2 hours have elapsed with no data being sent. It is however possible to set this default to a much smaller value. This can prevent corporate firewalls from dropping idle connections.
 
    Procedure is as follows:-
    1) enable `tcp_keepalive` in `/etc/xrdp/xrdp.ini`
