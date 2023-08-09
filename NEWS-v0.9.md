@@ -6,6 +6,7 @@
 
 ## Bug fixes
 * Environment variables set by PAM modules are no longer restricted to around 250 characters (#2712)
+* X11 clipboard clients now no longer hang when requesting a clipboard format which isn't available (#2767)
 
 ## New features
 
