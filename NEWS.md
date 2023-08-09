@@ -201,6 +201,7 @@ These security issues are reported by [Team BT5 (BoB 11th)](https://github.com/T
 * Some file names could not be copied from the client to the server over the clipboard. This is now fixed (#1992, #1995)
 * A config value has been added which allows copy-pasting of files to work with Nautilus for GNOME 3 versions >= 3.29.92 (#1994, #1996)
 * Clipboard now works properly when files can't be read (#1997 #2001)
+* X11 clipboard clients now no longer hang when requesting a clipboard format which isn't available (#2766)
 * (xorgxrdp v0.2.18) The screen is fully refreshed after initialising shared memory which should fix black screen problems like #1964
 * An incorrect initialisation reported by @qarmin has been fixed (#1909)
 * Some minor memory leaks have been fixed (#2014 #2028)
