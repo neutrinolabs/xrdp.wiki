@@ -4,7 +4,7 @@
 * Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future v1.0 release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
 
 ## Security fixes 
-* CVE-2023-40184 (Reported by [@gafusss](https://github.com/gafusss))
+* [CVE-2023-40184: Improper handling of session establishment errors allows bypassing OS-level session restrictions](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-f489-557v-47jq) (Reported by [@gafusss](https://github.com/gafusss))
 
 ## Bug fixes
 * Environment variables set by PAM modules are no longer restricted to around 250 characters (#2712)
