@@ -4,7 +4,7 @@
 * Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future v1.0 release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
 
 ## Security fixes 
-* CVE-2023-40184 (Reported by @gafusss)
+* CVE-2023-40184 (Reported by [@gafusss](https://github.com/gafusss))
 
 ## Bug fixes
 * Environment variables set by PAM modules are no longer restricted to around 250 characters (#2712)
@@ -28,7 +28,7 @@ This release is just a re-packing of source code tarball since v0.9.22 tarball i
 
 See [v0.9.22 release note](https://github.com/neutrinolabs/xrdp/releases/tag/v0.9.22) for functional changes since v0.9.22.1 is what v0.9.22 should be.
 
-Thanks to [@morgancoxuk](https://github.com/morgancoxuk) and [bsmojver](https://github.com/bsmojver) for reporting and testing!
+Thanks to [@morgancoxuk](https://github.com/morgancoxuk) and [@bsmojver](https://github.com/bsmojver) for reporting and testing!
 
 ## References
 * https://github.com/neutrinolabs/xrdp/issues/2687
