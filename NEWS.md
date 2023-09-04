@@ -60,6 +60,7 @@ The following issue was reported by [@gafusss](https://github.com/gafusss)
    * `g_file_open()` has been replaced with `g_file_open_ro()` and `g_file_open_rw()` calls
    * the starting of the X server with no-new-privileges can now be disabled by the administrator
 * On systemd-based systems, system call filtering is used to restrict the system calls that the xrdp process can make (#2697 #2719)
+* GNOME and KDE keyrings should now be supported out-of-the-box on Debian and Arch (#2776)
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
@@ -105,6 +106,7 @@ The following issue was reported by [@gafusss](https://github.com/gafusss)
 * The fields in `struct trans` and `struct xrdp_client_info` used for storing client addressing information have been simplified (#2251)
 * A couple of string utility functions have been added to parse character strings like the one used for the session allocation policy (#2251)
 * cppcheck version used for CI bumped to 2.11 (#2520 #2737)
+* cppcheck install script no longer installs z3 for cppcheck >= 2.8 (#2782)
 * The physical desktop size information sent from the client is now recorded in more situations (#2310)
 * Simple maintenance improvements (#2354)
 * An opaque type is now used for the auth_info handle used by the sesman auth module (#2362)
