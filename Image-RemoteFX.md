@@ -7,6 +7,12 @@ As Windows 11 client doesn't send (Video) RemoteFX capability anymore. Image Rem
 
 * https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-rdprfx/62495a4a-a495-46ea-b459-5cde04c44549
 
+## Difference
+Difference between Remote FX video mode and image mode.
+
+* If the encoder is initialized with OperationalMode set to video mode, then it MUST send the encode header message sequence at the start of the stream. The encode header message sequence is then followed by an arbitrary number of encode data message sequences.
+*  If the encoder is initialized with OperationalMode set to image mode, then it MUST send the encode header message sequence before every encode data message sequence.
+
 ## Establishing connections
 
 * https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-rdprfx/43ff29fa-ced3-45db-89bd-ded537b3a655
