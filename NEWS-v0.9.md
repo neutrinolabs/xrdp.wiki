@@ -1,6 +1,6 @@
 # Release notes for xrdp v0.9.23.1 (2023/09/??)
 
-This is a security fix release for CVE-2023-42822. 
+This is a security fix release for CVE-2023-42822. This update is recommended for all xrdp users.
 
 ## Security fixes 
 
