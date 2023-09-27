@@ -61,6 +61,7 @@ The following issue was reported by [@gafusss](https://github.com/gafusss)
    * the starting of the X server with no-new-privileges can now be disabled by the administrator
 * On systemd-based systems, system call filtering is used to restrict the system calls that the xrdp process can make (#2697 #2719)
 * GNOME and KDE keyrings should now be supported out-of-the-box on Debian and Arch (#2776)
+* Implement vsock support for FreeBSD #2798 
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
