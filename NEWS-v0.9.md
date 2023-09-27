@@ -1,11 +1,13 @@
-# Release notes for xrdp v0.9.?? (2023/??/??)
+# Release notes for xrdp v0.9.23.1 (2023/09/??)
 
-## General announcements
-* Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future v1.0 release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
+This is a security fix release for CVE-2023-42822. 
 
 ## Security fixes 
 
+* [CVE-2023-42822: Unchecked access to font glyph info](https://www.cve.org/CVERecord?id=CVE-2023-42822)
+
 ## Bug fixes
+No bug fixes other than above security fix in this release. 
 
 ## New features
 No new features in this release.
@@ -13,10 +15,8 @@ No new features in this release.
 ## Internal changes
 * cppcheck install script no longer installs z3 for cppcheck >= 2.8 (#2782)
 
-## Known issues
-* On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
-* xrdp's login dialog is not relocated at the center of the new resolution after on-the-fly resolution change happens (#1867)
 -----------------------
+
 # Release notes for xrdp v0.9.23 (2023/08/31)
 
 ## General announcements
