@@ -28,10 +28,12 @@ This update provides following important security fixes reported by [Team BT5 (B
 * [CVE-2022-23482](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-23482)
 * [CVE-2022-23484](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-23484)
 * [CVE-2022-23493](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-23493)
-* [CVE-2023-42822](https://www.cve.org/CVERecord?id=CVE-2023-42822)
 
 The following issue was reported by [@gafusss](https://github.com/gafusss)
 * [CVE-2023-40184](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-40184)
+
+Other secuirty fixes:-
+* [CVE-2023-42822: Unchecked access to font glyph info](https://www.cve.org/CVERecord?id=CVE-2023-42822)
 
 ## New features
 * Add Ulalaca that enables remote access to macOS's native screen (developed by [team unstablers](https://unstabler.pl/))
