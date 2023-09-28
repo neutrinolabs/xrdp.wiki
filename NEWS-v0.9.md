@@ -15,7 +15,9 @@ No new features in this release.
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
 * xrdp's login dialog is not relocated at the center of the new resolution after on-the-fly resolution change happens (#1867)
 
------------------------# Release notes for xrdp v0.9.23.1 (2023/09/27)
+-----------------------
+
+# Release notes for xrdp v0.9.23.1 (2023/09/27)
 
 This is a security fix release for CVE-2023-42822. This update is recommended for all xrdp users.
 
