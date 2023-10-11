@@ -7,6 +7,7 @@
 
 ## Bug fixes
 * Checking group membership should now work better on systems using directory services (#2806 #2817)
+* Pasting more than 32K characters of text to the clipboard now succeeds (#1839 #2824)
 
 ## New features
 No new features in this release.
