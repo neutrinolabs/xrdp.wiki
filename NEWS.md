@@ -111,7 +111,7 @@ Other secuirty fixes:-
 * FreeBSD version for CI bumped to 12-3 (#2226)
 * The fields in `struct trans` and `struct xrdp_client_info` used for storing client addressing information have been simplified (#2251)
 * A couple of string utility functions have been added to parse character strings like the one used for the session allocation policy (#2251)
-* cppcheck version used for CI bumped to 2.11 (#2520 #2737)
+* cppcheck version used for CI bumped to 2.12.1 (#2520 #2737 #2785). Note that #2785 greatly increases cppcheck scan times.
 * cppcheck install script no longer installs z3 for cppcheck >= 2.8 (#2782)
 * The physical desktop size information sent from the client is now recorded in more situations (#2310)
 * Simple maintenance improvements (#2354)
