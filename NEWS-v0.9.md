@@ -13,6 +13,7 @@
 No new features in this release.
 
 ## Internal changes
+* cppcheck version used for CI bumped to 2.12.1 (#2830). Note that this greatly increases cppcheck scan times.
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
