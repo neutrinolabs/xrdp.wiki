@@ -101,6 +101,7 @@ Other secuirty fixes:-
 * Environment variables set by PAM modules are no longer restricted to around 250 characters (#2711)
 * Checking group membership should now work better on systems using directory services (#2806 #2815)
 * Pasting more than 32K characters of text to the clipboard now succeeds (#1839 #2810)
+* An incompatibility with FreeRDP 2.11.2 in the drive redirector has been fixed (#2834 #2838)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163).
