@@ -102,6 +102,7 @@ Other secuirty fixes:-
 * Checking group membership should now work better on systems using directory services (#2806 #2815)
 * Pasting more than 32K characters of text to the clipboard now succeeds (#1839 #2810)
 * An incompatibility with FreeRDP 2.11.2 in the drive redirector has been fixed (#2834 #2838)
+* Unicode bugs have been fixed (#942 #2603)
 
 ## Internal changes
 * SCP (Sesman Control Protocol) has been refactored from separate V0 and V1 protocols to a simplified V2 protocol running on top of a new library 'libipm' (#2163).
@@ -131,6 +132,7 @@ Other secuirty fixes:-
 * config_ac.h is now used consistently (#2667)
 * as mentioned above, `g_file_open()` has been replaced with `g_file_open_ro()` and `g_file_open_rw()` calls
 * The separate fifo packages in the common directory and chansrv have now been merged (#2686)
+* Unicode conversions are now provided by explicit functions rather than relying on C library `mbstowcs()`/`wcstombs()` functions (#2794)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
