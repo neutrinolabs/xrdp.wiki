@@ -66,6 +66,13 @@ make
 sudo make install
 ```
 
+### Wrong include path like below occurs when run make on xorgxrdp
+```
+/opt/X11/include/xorg/misc.h:74:10: fatal error: 'X11/Xosdefs.h' file not found
+#include <X11/Xosdefs.h>
+```
+I just copied X11(/opt/X11/include/X11) folder into xorg(/opt/X11/include/xorg/X11).
+
 ## Ok, whats next?
 
 - The remaining work is to be able to start X with the xrdpxorg module. This is the actual stopper.
