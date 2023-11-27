@@ -65,6 +65,7 @@ Other secuirty fixes:-
 * On systemd-based systems, system call filtering is used to restrict the system calls that the xrdp process can make (#2697 #2719)
 * GNOME and KDE keyrings should now be supported out-of-the-box on Debian and Arch (#2776)
 * Implement vsock support for FreeBSD #2798 
+* Side buttons on some mice are now supported by NeutrinoRDP (#2864). Thanks to new contributor @naruhito for this patch.
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
