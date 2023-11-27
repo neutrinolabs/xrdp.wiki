@@ -11,7 +11,7 @@
 * An incompatibility with FreeRDP 2.11.2 in the drive redirector has been fixed (#2834 #2839)
 
 ## New features
-No new features in this release.
+* Side buttons on some mice are now supported by NeutrinoRDP (#2860). Thanks to new contributor @naruhito for this patch.
 
 ## Internal changes
 * cppcheck version used for CI bumped to 2.12.1 (#2830). Note that this greatly increases cppcheck scan times.
