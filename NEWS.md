@@ -66,6 +66,7 @@ Other secuirty fixes:-
 * GNOME and KDE keyrings should now be supported out-of-the-box on Debian and Arch (#2776)
 * Implement vsock support for FreeBSD #2798 
 * Side buttons on some mice are now supported by NeutrinoRDP (#2864). Thanks to new contributor @naruhito for this patch.
+* Support for the Elbrus E2K architecture (#2872). Thanks to new contributor @r-a-sattarov for this patch.
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
