@@ -14,7 +14,7 @@
 * Side buttons on some mice are now supported by NeutrinoRDP (#2860). Thanks to new contributor @naruhito for this patch.
 
 ## Internal changes
-* cppcheck version used for CI bumped to 2.12.1 (#2830). Note that this greatly increases cppcheck scan times.
+* cppcheck version used for CI bumped to 2.13.0 (#2830/#2887). Note that this greatly increases cppcheck scan times.
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
