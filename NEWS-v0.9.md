@@ -1,9 +1,14 @@
-# Release notes for xrdp v0.9.x (2023/xx/xx)
+# Release notes for xrdp v0.9.24 (2023/12/30)
 * Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future v1.0 release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
 
 ## General announcements
 
-## Security fixes 
+We have created a fund on [Open Collective](https://opencollective.com/xrdp-project). Support us if you like xrdp!
+
+Direct donations to each developer via GitHub Sponsors are also welcomed. 
+
+## Security fixes
+Nothing this time.
 
 ## Bug fixes
 * Checking group membership should now work better on systems using directory services (#2806 #2817)
