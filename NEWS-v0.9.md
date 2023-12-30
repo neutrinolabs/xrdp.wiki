@@ -8,7 +8,7 @@ We have created a fund on [Open Collective](https://opencollective.com/xrdp-proj
 Direct donations to each developer via GitHub Sponsors are also welcomed. 
 
 ## Security fixes
-Nothing this time.
+No new security fixes in this release.
 
 ## Bug fixes
 * Checking group membership should now work better on systems using directory services (#2806 #2817)
