@@ -124,7 +124,7 @@ Other security fixes:-
 * GUIDs created for new sessions are now compliant with RFC4122 random UUIDs (#2420)
 * Some 'magic numbers' have been replaced with constants (#2421)
 * FreeBSD CI now runs a 'make check' (#2490)
-* FreeBSD CI now runs on FreeBSD 12.4 (#2621)
+* FreeBSD CI now runs on FreeBSD 13.2 (#2621 #2896)
 * Some logging improvements on audio redirection (#2537)
 * Extra executables : waitforx (#2492 #2591 #2586) xrdp-sesexec (#2644)
 * The poll() system call now replaces select() for monitoring file descriptors (#2497 #2568)
