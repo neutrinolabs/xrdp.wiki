@@ -112,7 +112,6 @@ Other security fixes:-
 * SCP connections are now only supported on top of Unix Domain Sockets (#2207 #2235 #2247)
 * Monitor processing logic, which was in two places, has now been unified (#1895 #2301)
 * Simplifications to transport connect logic (#2204)
-* FreeBSD version for CI bumped to 12-3 (#2226)
 * The fields in `struct trans` and `struct xrdp_client_info` used for storing client addressing information have been simplified (#2251)
 * A couple of string utility functions have been added to parse character strings like the one used for the session allocation policy (#2251)
 * cppcheck version used for CI bumped to 2.13.0 (#2520 #2737 #2785 #2886). Note that #2785 greatly increases cppcheck scan times.
