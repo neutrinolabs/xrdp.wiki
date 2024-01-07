@@ -18,6 +18,7 @@ TBD
 
 ## Internal changes
 * FreeBSD CI version bumped to 13.2 from 12.4 (#2897)
+* Some test timeouts have been increased for slow CI machines (#2903)
 
 ## Known issues
 * On-the-fly resolution change requires the Microsoft Store version of Remote Desktop client but sometimes crashes on connect (#1869)
