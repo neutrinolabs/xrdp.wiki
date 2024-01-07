@@ -135,6 +135,7 @@ Other security fixes:-
 * as mentioned above, `g_file_open()` has been replaced with `g_file_open_ro()` and `g_file_open_rw()` calls
 * The separate fifo packages in the common directory and chansrv have now been merged (#2686)
 * Unicode conversions are now provided by explicit functions rather than relying on C library `mbstowcs()`/`wcstombs()` functions (#2794)
+* Some test timeouts have been increased for slow CI machines (#2901)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
