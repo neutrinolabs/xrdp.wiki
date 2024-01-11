@@ -128,6 +128,7 @@ Other security fixes:-
 * Extra executables : waitforx (#2492 #2591 #2586) xrdp-sesexec (#2644)
 * The poll() system call now replaces select() for monitoring file descriptors (#2497 #2568)
 * sigaction() now replaces signal() for increased portability (#2813)
+* Other portability changes (#2909)
 * Some extra convenience functions were added for handling lists of strings (#2576)
 * `g_malloc`, `g_free`, `g_memset`, `g_memcpy`, and `g_memmove` are now macros. These should not be used in new code (#2609)
 * config_ac.h is now used consistently (#2667)
