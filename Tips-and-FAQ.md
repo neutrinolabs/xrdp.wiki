@@ -19,6 +19,37 @@ Issue [#2491](/neutrinolabs/xrdp/issues/2491) is looking into either possible wo
 
 Currently, if your use-case requires the same user to have multiple graphical sessions on one machine you will need to use a distro which does not use systemd.
 
+## Why can't I perform some privileged GUI actions?
+You may also see prompts to enter a privileged password when using xrdp which you don't see on the machine console.
+
+Most, if not all, Linux desktops use a sub-system called *polkit* to authorize operations. polkit treats remote users differently from local users, and this is likely the root cause of the differences you are experiencing between local GUI sessions and xrdp sessions.
+
+Linux is used in many different environments, and so some things which are reasonable to do when sat in front of a machine may not be permitted by default when logged in remotely. As an example, consider a non-privileged user. Shutting down the system may be reasonable for this user when sitting in front of the machine, but shouldn't be permitted on a multi-user system by default as this would inconvenience other users. By default, polkit doesn't allow this.
+
+A good description of polkit can be found on the Arch Linux wiki (as with so many other things):-
+
+https://wiki.archlinux.org/title/Polkit
+
+### Configuring polkit
+To the best of our knowledge no-one has produced an easy-to-use interface to configure polkit. It all needs to be done by the user using text files.
+
+Bear in mind that there are two flavours of polkit in current use:-
+- polkit version 0.105 ([official docs](https://www.freedesktop.org/software/polkit/docs/0.105/))
+- later versions of polkit ([official docs](https://www.freedesktop.org/software/polkit/docs/latest/))
+
+Find out which version your distribution uses. The links above contain more information on your version.
+
+### Configuring polkit to work over xrdp as if the user was local
+This is a commonly requested feature. Before going down this root however, be aware that doing this is dangerous. If an unauthorized user gains access to your machine over xrdp, they will effectively have total access to it. 
+
+A test tool has been produced by one of the xrdp developers which generates the required actions to accomplish this.
+
+https://github.com/matt335672/pk-local
+
+**This tool is not intended for production environments**. By using it in a test environment however, you can work out a subset of the polkit actions you need to configure which are compatible with you use case(s) and your security posture.
+
+Before using the tool, take the trouble to understand what it is doing, and be mindful of the warnings it generates.
+
 ## Why don't my clipboard and shared drives work when I reconnect?
 Here's a [detailed description](Copy-Paste-and-network-drives-don't-work-on-a-reconnect) of this problem.
 
