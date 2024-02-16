@@ -67,6 +67,7 @@ Other security fixes:-
 * Implement vsock support for FreeBSD #2798 
 * Side buttons on some mice are now supported by NeutrinoRDP (#2864). Thanks to new contributor @naruhito for this patch.
 * Support for the Elbrus E2K architecture (#2872). Thanks to new contributor @r-a-sattarov for this patch.
+* Just log Image RemoteFX codec (#2946)
 
 ## Bug fixes
 * A missing directive to link libxrdpapi with libcommon has been added (#2185)
