@@ -11,7 +11,7 @@ Direct donations to each developer via GitHub Sponsors are also welcomed.
 No new security fixes in this release.
 
 ## Bug fixes
-TBD
+* Backport touchpad inertial scrolling (#2364, #2424, #2948). 
 
 ## New features
 TBD
