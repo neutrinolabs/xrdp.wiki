@@ -36,6 +36,7 @@ Other security fixes:-
 * [CVE-2023-42822: Unchecked access to font glyph info](https://www.cve.org/CVERecord?id=CVE-2023-42822)
 
 ## New features
+* Added GFX support with multi-monitor support (including monitor hot plug/unplug) (#2256 #2338 #2595 #2879 #2891 #2911 #2929 #2933 #2942)
 * Add Ulalaca that enables remote access to macOS's native screen (developed by [team unstablers](https://unstabler.pl/))
    * Ulalaca is still heavy in development, not suitable for production use yet
    * `sessionbroker` and `sessionprojector` are also required, see also [README](https://github.com/unstabler/ulalaca)
@@ -137,6 +138,8 @@ Other security fixes:-
 * The separate fifo packages in the common directory and chansrv have now been merged (#2686)
 * Unicode conversions are now provided by explicit functions rather than relying on C library `mbstowcs()`/`wcstombs()` functions (#2794)
 * Some test timeouts have been increased for slow CI machines (#2901)
+* `g_obj_wait()` can now take a zero timeout (#2904)
+* POSIX shared memory is now used to communicate with `xorgxrdp` rather than System-V shared memory (#2709 #2786 #2889)
 
 ## Changes for packagers or developers
 * The libscp.so shared library is replaced with libipm.so
