@@ -12,6 +12,7 @@ None
 
 ## New features
 * If the client announces support for the RemoteFX codec it is logged (#2946)
+* `utmp` support (if required on your system) can now be compiled in with `--enable-utmp` (#2745). `wtmp` and `lastlog` support are available via PAM on Linux systems.
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
@@ -22,6 +23,8 @@ None
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
 * xrdp's login dialog is not relocated at the center of the new resolution after on-the-fly resolution change happens (#1867)
+* If using `lastlog` support via `pam_lastlog`, be aware that reconnections do not update the `lastlog` file, as these connections do not result in new sessions being opened.
 
 ## Changes for packagers or developers
 * If moving from v0.9.x, read the '[Significant changes for packagers or developers section](https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#significant-changes-for-packagers-or-developers)' for the v0.10 branch.
+* On Linux, compile with `--enable-utmp` for `utmp` support. If `wtmp` and `lastlog` support are required, check `/etc/pam.d/xrdp-sesman` is configured appropriately when packaging.
