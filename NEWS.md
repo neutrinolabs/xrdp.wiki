@@ -1,4 +1,4 @@
-# Release notes for xrdp v1.0.0 (2024/??/??)
+# Release notes for xrdp v??.??.?? (2024/??/??)
 
 This version of xrdp is based on the start of the v0.10 branch, documented here:-
 
