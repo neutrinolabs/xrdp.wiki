@@ -26,7 +26,9 @@ None
 
 -----------------------
 
-# Branch v0.10 (Created 2024-02-08)
+# Branch v0.10
+
+This branch was forked from development on 2024-02-08 in preparation for testing and release of v0.10.1.
 
 The changes in this section are relative to version v0.9.19 of xrdp
 
