@@ -1,6 +1,6 @@
 # Release notes for xrdp v0.10.1 (2024/mm/dd)
 
-This section notes changes since the [v0.10 branch](#branch-v010) was created.
+This section notes changes since the [v0.10 branch](#branch-v010) was created. 
 
 ## General announcements
 The biggest news of this release is that [Graphic Pipeline Extension](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/da5c75f9-cd99-450c-98c4-014a496942b0) also called GFX in short has been supported. xrdp v0.10 with GFX achieves more frame rates and less bandwidth compared to v0.9. There is a significant performance improvement especially if the client is Windows 11's mstsc.exe or Microsoft Remote Desktop for Mac. GFX H.264/AVC 444 mode and hardware-accelerated encoding are not supported in this version yet.
@@ -8,6 +8,19 @@ The biggest news of this release is that [Graphic Pipeline Extension](https://le
 GFX implementation in xrdp is sponsored by an enterprise sponsor. We very much appreciate the sponsorship. It helped us to accelerate xrdp development and land GFX earlier!
 
 Please consider sponsoring or making a donation to the project if you like xrdp. We accept financial contributions via [Open Collective](https://opencollective.com/xrdp-project). Direct donations to each developer via GitHub Sponsors are also welcomed.
+
+## Highlights
+This section describes the most user-visible new or changed features in xrdp since v0.9.19. See [Branch v0.10](#branch-v010) for all changes relative to v0.9.19.
+
+* Added GFX support with multi-monitor support (including monitor hot plug/unplug) (#2256 #2338 #2595 #2879 #2891 #2911 #2929 #2933)
+* Touchpad inertial scrolling (#2364, #2424). Thanks to new contributor @seflerZ
+* New look of login screen (#2366)
+* Scaled login screen on higher DPI monitors (#2341, #2427, #2435)
+   * This feature works automatically when monitor DPI information is sent by the client (i.e. a full-screen session)
+   * Native platform tools are now provided to manipulate .fv1 format font files.
+* The format of the date and time in the log file has been changed to ISO 8601 with milliseconds (#2386 #2541)
+* xrdp-sesman now supports a `--reload` switch to allow for the configuration to be changed when sessions are active (#2416)
+
 
 ## Security fixes
 None
@@ -34,7 +47,7 @@ None
 
 This branch was forked from development on 2024-02-08 in preparation for testing and release of v0.10.1.
 
-The changes in this section are relative to version v0.9.19 of xrdp
+The changes in this section are relative to version v0.9.19 of xrdp.
 
 ## General announcements
 * The [x11rdp](/neutrinolabs/x11rdp) X server is no longer supported. Users will need to move to xorgxrdp (#2489)
@@ -118,7 +131,7 @@ Other security fixes:-
 * Passwords are no longer left on the heap in sesman (#1599 #2438)
 * Set permissions on pcsc socket dir to owner only (#2454 #2459)
 * The Kerberos authentication module has been reworked and tested (#2453)
-* Minor documentation fixes : #2481 #2581
+* Minor documentation fixes (#2481 #2581)
 * The correct message is now generated when the session limit is reached (#642)
 * sesman now returns better information to xrdp when session creation fails (#909, #1921)
 * MaxLoginRetry limit for sesman now works (#1739)
