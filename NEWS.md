@@ -16,6 +16,7 @@ None
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
+* GFX: Fix disconnect on resize of busy windows (#2962)
 
 ## Internal changes
 None
