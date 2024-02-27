@@ -17,10 +17,10 @@ None
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
 * GFX: Fix disconnect on resize of busy windows (#2962)
-*  Fall back to IPv4 if IPv6 capable but don't have an IPv6 address set (#2967)
+* Fall back to IPv4 if IPv6 capable but don't have an IPv6 address set (#2967)
 
 ## Internal changes
-None
+* Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
