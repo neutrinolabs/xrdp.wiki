@@ -30,9 +30,14 @@ None
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2951)
+* GFX: Fix disconnect on resize of busy windows (#2962 #2957)
+* Fall back to IPv4 if IPv6 capable but don't have an IPv6 address set (#2967 #2957)
+* Remove tcutils channel from xrdp.ini (#2970 #2957)
 
 ## Internal changes
-None
+* Adjust log level not too verbose (#2954 #2972 #2957)
+* Migrate GitHub actions to Node 20 (#2955 #2957)
+* Bump copyright year and make easier to bump (#2956 #2957)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
