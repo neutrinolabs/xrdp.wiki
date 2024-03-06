@@ -22,6 +22,7 @@ None
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
 * Adjust some log levels that are too verbose (#2954)
+* Remove duplicate DEBUG output (#2976) 
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
