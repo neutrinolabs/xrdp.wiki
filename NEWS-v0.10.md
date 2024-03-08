@@ -1,4 +1,4 @@
-# Release notes for xrdp v0.10.1 (2024/mm/dd)
+# Release notes for xrdp v0.10.0 (2024/mm/dd)
 
 This section notes changes since the [v0.10 branch](#branch-v010) was created. 
 
@@ -38,6 +38,8 @@ None
 * Adjust log level not too verbose (#2954 #2972 #2957)
 * Migrate GitHub actions to Node 20 (#2955 #2957)
 * Bump copyright year and make easier to bump (#2956 #2957)
+* Remove duplicate DEBUG output (#2976 #2977)
+* Add script to make release tarball (#2983)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
