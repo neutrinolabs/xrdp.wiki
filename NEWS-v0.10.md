@@ -1,4 +1,4 @@
-# Release notes for xrdp v0.10.0 (2024/mm/dd)
+# Release notes for xrdp v0.10.0 (2024/03/dd)
 
 This section notes changes since the [v0.10 branch](#branch-v010) was created. 
 
