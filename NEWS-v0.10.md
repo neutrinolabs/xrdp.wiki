@@ -26,7 +26,7 @@ This section describes the most user-visible new or changed features in xrdp sin
 None
 
 ## New features
-* If the client announces support for the RemoteFX codec it is logged (back-port of #2946)
+* If the client announces support for the Image RemoteFX codec it is logged (back-port of #2946)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2951)
