@@ -2,6 +2,8 @@
 
 This release fixes a bug that occurred in v0.9.25 where scrolling did not work in the Xvnc backend.
 
+Thanks to @bsmojver reporting the issue and testing!
+
 ## General announcements
 
 _This is the last v0.9.x version which is released regularly. v0.9.x will be maintained for a while but less actively. New releases will happen only when severe security vulnerabilities or critical bugs are found._
