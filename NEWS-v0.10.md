@@ -33,6 +33,7 @@ None
 * GFX: Fix disconnect on resize of busy windows (#2962 #2957)
 * Fall back to IPv4 if IPv6 capable but don't have an IPv6 address set (#2967 #2957)
 * Remove tcutils channel from xrdp.ini (#2970 #2957)
+* Don't generate a corefile when generating SIGSEGV during unit testing (#2987)
 
 ## Internal changes
 * Adjust log level not too verbose (#2954 #2972 #2957)
