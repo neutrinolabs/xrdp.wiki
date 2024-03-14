@@ -18,6 +18,7 @@ None
 * Fix some monitor hotplug issues (#2942)
 * GFX: Fix disconnect on resize of busy windows (#2962)
 * Fall back to IPv4 if IPv6 capable but don't have an IPv6 address set (#2967)
+* Don't generate a corefile when generating SIGSEGV during unit testing (#2999)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
