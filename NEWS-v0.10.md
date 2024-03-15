@@ -34,6 +34,7 @@ None
 * Fall back to IPv4 if IPv6 capable but don't have an IPv6 address set (#2967 #2957)
 * Remove tcutils channel from xrdp.ini (#2970 #2957)
 * Don't generate a corefile when generating SIGSEGV during unit testing (#2987)
+* If the drdynvc static channel isn't available, disable GFX gracefully (#3003)
 
 ## Internal changes
 * Adjust log level not too verbose (#2954 #2972 #2957)
