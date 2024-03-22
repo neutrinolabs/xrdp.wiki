@@ -20,6 +20,8 @@ None
 * Fall back to IPv4 if IPv6 capable but don't have an IPv6 address set (#2967)
 * Don't generate a corefile when generating SIGSEGV during unit testing (#2999)
 * If the drdynvc static channel isn't available, disable GFX gracefully (#2990)
+* A buffer misconfiguration which affects performance on high bandwidth, high latency links has been addressed (#2910)
+* A permissions fix for the socketdir update in #2731 has been issued (#3011)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
