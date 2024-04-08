@@ -55,6 +55,7 @@ Project Architecture
 * [The socketdir directory](/neutrinolabs/xrdp/wiki/The-socketdir-directory)
 * [Logging](/neutrinolabs/xrdp/wiki/Logging)
 * [Session Management architecture](/neutrinolabs/xrdp/wiki/SessionManagementArchitecture)
+* [Keyboard mappings](/neutrinolabs/xrdp/wiki/Keyboard-mappings)
 
 
 Future direction of the project
