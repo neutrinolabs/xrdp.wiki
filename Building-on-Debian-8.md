@@ -1,10 +1,6 @@
 # Introduction
-These are steps for building xrdp 0.9.4 and xorgxrdp 0.2.4, on debian 8 (jessie) systems. 
-
-This process is confirmed to be working on 09.10.2017 on Ubuntu-Gnome 16.4.1.  
-And also with versions `XRDP_VER=0.9.14` and `XORG_XRDP_VER=0.2.4` on Ubuntu 16.04.7.  
-There are still caveats with ubuntu due to systemd integration.  
-
+These are steps for building xrdp 0.9.x and xorgxrdp 0.9.x, on debian 8 and later.
+ 
 xrdp can use one of these backends: 
 * `xorgxrdp`: use the existing `Xorg` installation and add a module `xorgxrdp` for providing modules for RDP suppport
 * `X11rdp`: a dedicated X server compiled from sources for `xrdp`
@@ -15,20 +11,6 @@ This configuration only activates the `Xorg` backend, so when connecting with a 
 
 You must install at least one of these backends!
 
-# Dependencies
-
-Install xrdp's dependencies:
-```bash
-sudo apt-get install git autoconf libtool pkg-config gcc g++ make  libssl-dev libpam0g-dev \
-             libjpeg-dev libx11-dev libxfixes-dev libxrandr-dev  flex bison libxml2-dev \
-             intltool xsltproc xutils-dev python-libxml2 g++ xutils libfuse-dev \
-             libmp3lame-dev nasm libpixman-1-dev xserver-xorg-dev
-```
-
-Note for Ubuntu 16.04: if your system is using `-hwe-16.04` suffixed packages  
-(for example `linux-generic-hwe-16.04` and `xserver-xorg-core-hwe-16.04`),  
-then the `-dev` packages also need to be `-hwe-16.04` suffixed  
-(i.e. make sure `xserver-xorg-dev` is not installed and `xserver-xorg-dev-hwe-16.04` is installed instead).
 
 # Build & Install xrdp
 
@@ -40,15 +22,24 @@ XRDP_SRC_DIR="${PWD}"/xrdp
 wget https://github.com/neutrinolabs/xrdp/releases/download/v0.9.4/xrdp-0.9.4.tar.gz
 tar xvzf xrdp-0.9.4.tar.gz
 mv xrdp-0.9.4 "${XRDP_SRC_DIR}"  # renaming to make the other steps clearer
+cd "${XRDP_SRC_DIR}"
 ```
 Alternatively, clone the git repository if you need the devel branch: `git clone git@github.com:neutrinolabs/xrdp.git`.
+
+# Install dependencies
+
+The following command uses the CI script built into xrdp to install all the dependencies used by xrdp:-
+```bash
+sudo ./scripts/install_xrdp_build_dependencies_with_apt.sh max
+```
+
+This script is only regularly tested on Github's latest x86_64 CI version of Ubuntu, but should work on other systems. If it doesn't feel free to raise an issue and we can discuss it.
 
 ## Build
 
 Note: adapt the `configure` line bellow to activate your needed features:
 
 ```bash
-cd "${XRDP_SRC_DIR}"
 ./bootstrap
 ./configure --enable-fuse --enable-mp3lame --enable-pixman
 make
