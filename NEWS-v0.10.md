@@ -35,6 +35,8 @@ None
 * Remove tcutils channel from xrdp.ini (#2970 #2957)
 * Don't generate a corefile when generating SIGSEGV during unit testing (#2987)
 * If the drdynvc static channel isn't available, disable GFX gracefully (#3003)
+* A buffer misconfiguration which affects performance on high bandwidth, high latency links has been addressed (cherry-pick of #2910)
+* A permissions fix for the socketdir update in #2731 has been issued (cherry-pick of #3011)
 
 ## Internal changes
 * Adjust log level not too verbose (#2954 #2972 #2957)
@@ -42,6 +44,8 @@ None
 * Bump copyright year and make easier to bump (#2956 #2957)
 * Remove duplicate DEBUG output (#2976 #2977)
 * Add script to make release tarball (#2983)
+* Syscall filter for xrdp updated (cherry-pick of #3017)
+* GFX memory usage for large screens is greatly improved (cherry-pick of #3013)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
