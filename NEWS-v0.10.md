@@ -46,6 +46,7 @@ None
 * Add script to make release tarball (#2983)
 * Syscall filter for xrdp updated (cherry-pick of #3017)
 * GFX memory usage for large screens is greatly improved (cherry-pick of #3013)
+* librfxcodec SSE2 performance improvements (#3032)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
