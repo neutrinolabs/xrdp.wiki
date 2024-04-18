@@ -28,6 +28,7 @@ None
 * Adjust some log levels that are too verbose (#2954)
 * Remove duplicate DEBUG output (#2976)
 * GFX memory usage for large screens is greatly improved (cherry-pick of #3013)
+* librfxcodec SSE2 performance improvements (#3031)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
