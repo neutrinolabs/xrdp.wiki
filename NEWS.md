@@ -29,6 +29,7 @@ None
 * Remove duplicate DEBUG output (#2976)
 * GFX memory usage for large screens is greatly improved (cherry-pick of #3013)
 * librfxcodec SSE2 performance improvements (#3031)
+* Compiler option `-Wmissing-prototypes` is now enabled for gcc and clang (#2829)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
