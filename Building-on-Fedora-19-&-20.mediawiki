@@ -44,7 +44,7 @@ make install
 * copy PAM configuration
 
 ```
-cp instfiles/pam.d/xrdp-sesman.other /etc/pam.d/xrdp-sesman
+cp instfiles/pam.d/xrdp-sesman.redhat /etc/pam.d/xrdp-sesman
 ```
 
 * this is X11rdp build step
