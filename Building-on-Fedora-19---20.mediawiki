@@ -7,7 +7,7 @@ These are steps for building xrdp on Fedora 19 or 20, 32 or 64 bit x86.
    yum update
    reboot
 
-   yum install git patch gcc make autoconf libtool automake pkgconfig openssl-devel gettext file
+   yum install git patch gcc make autoconf libtool automake pkgconfig openssl-devel gettext file nasm
    yum install pam-devel libX11-devel libXfixes-devel libXrandr-devel libjpeg-devel fuse-devel
    yum install flex bison gcc-c++ libxslt perl-libxml-perl xorg-x11-font-utils
 
