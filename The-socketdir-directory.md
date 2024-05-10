@@ -3,17 +3,38 @@ The _socketdir_ contains file sockets used to link user session components toget
 
 At compile time, the directive `--with-socketdir=` can be used to set the socketdir to a suitable location for the system.
 
-This page applies to v0.9.x of xrdp. The socketdir layout has changed for v0.10.x.
+This page applies to v0.10.x of xrdp. If you're using v0.9.x, consult earlier versions of this page.
 
-# Contents
-The directory is currently a flat directory containing names qualified by the local X display number for the session. At the time of writing, the following sockets can be found in this directory:-
+# Contents and permissions
+
+The directory is owned by `root:root` with permissions of 755.
+
+The `xrdp-sesman` daemon manages all top-level contents of the directory.
+
+At the time of writing, the following entities can be found in this directory.
+
+The symbol `$UID` means a numeric user-ID and the symbol `$SockdirGroup` is the setting of `SessionSockdirGroup` within `sesman.ini`.
+
+| File   |  Permissions | Owner:group | More info  |
+|:--     | :--          | :--      | :--      |
+| `sesman.socket` | 666 | `root:root` | Used to contact `sesman` |
+| `.sesman.socket.lock` | 600 | `root:root` | Lock file for `sesman.socket` |
+| `<uid>` | 2750 | `$uid`:`$SockdirGroup` | Per-user sesson sockets (one per user) |
+
+The setgid bit is set on the per-user directories. This allows the sockets created within these directories to have a group ownership of `$SockdirGroup` rather than the primary group of the user - see [#3011](neutrinolabs/xrdp#3011) for details.
+
+The group ownership of `$SockdirGroup` is intended to let the xrdp process access these directories. This process does not run as `$uid`.
+
+Within each of the per-user directories, the following socket files can be found.
+
+Sockets are owned by `$uid`:`$SockdirGroup` with a permissions mask of 660.
 
 | File   |  Created by? | Used by? | More info  |
 |:--     | :--          | :--      | :--      |
 | `xrdpapi_$DISPLAY`                 | chansrv   | session applications | [see below](#xrdpapi_display) |
 | `xrdp_chansrv_socket_$DISPLAY`     | chansrv   | XRDP process         | [see below](#xrdp_chansrv_socket_display) |
-| `xrdp_chansrv_audio_in_socket_$DISPLAY`  | chansrv   | session pulseaudio server | [see below](#xrdp_chansrv_audio_)  |
-| `xrdp_chansrv_audio_out_socket_$DISPLAY` | chansrv   | session pulseaudio server | [see below](#xrdp_chansrv_audio_)  |
+| `xrdp_chansrv_audio_in_socket_$DISPLAY`  | chansrv   | session pulseaudio/pipewire server | [see below](#xrdp_chansrv_audio_)  |
+| `xrdp_chansrv_audio_out_socket_$DISPLAY` | chansrv   | session pulseaudio/pipewire server | [see below](#xrdp_chansrv_audio_)  |
 | `xrdp_display_$DISPLAY`            | xorgxrdp module  | XRDP process         | [see below](#xrdp_display_display) |
 | `xrdp_disconnect_display_$DISPLAY` | xorgxrdp module  | session applications | [see below](#xrdp_disconnect_display_display) |
 
@@ -38,16 +59,3 @@ This socket is connected to by the XRDP process. It carries RDP data between XRD
 ## xrdp_disconnect_display_$DISPLAY
 This socket is only present for Xorg-based sessions.
 This socket can be used to disconnect a session. It is used by `xrdp-dis(1)`.
-
-# Directory permissions
-In order to create the sockets, the directory needs to be writeable by:-
-* The user session component chansrv (see `xrdp-chansrv(8)`)
-* The Xorg X server for Xorg-based sessions only.
-
-The directory (and the sockets) need to be readable and readable by:-
-* The XRDP process
-* Other session applications
-
-On a normal install, these conditions are satisfied by:-
-* Running XRDP as root so that any socket in the directory can be accessed.
-* Setting the permissions on the sockdir to 01777. The presence of the sticky bit restricts socket access to the UID creating the sockets.
