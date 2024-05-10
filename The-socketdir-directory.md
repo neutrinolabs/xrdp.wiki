@@ -3,6 +3,8 @@ The _socketdir_ contains file sockets used to link user session components toget
 
 At compile time, the directive `--with-socketdir=` can be used to set the socketdir to a suitable location for the system.
 
+This page applies to v0.9.x of xrdp. The socketdir layout has changed for v0.10.x.
+
 # Contents
 The directory is currently a flat directory containing names qualified by the local X display number for the session. At the time of writing, the following sockets can be found in this directory:-
 
