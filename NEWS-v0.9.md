@@ -1,7 +1,5 @@
 # Release notes for xrdp v0.9.26 (2024/MM/DD)
 
-
-
 ## General announcements
 
 _This is the last v0.9.x version which is released regularly. v0.9.x will be maintained for a while but less actively. New releases will happen only when severe security vulnerabilities or critical bugs are found._
@@ -9,8 +7,16 @@ _This is the last v0.9.x version which is released regularly. v0.9.x will be mai
 We have created a fund on [Open Collective](https://opencollective.com/xrdp-project). Support us if you like xrdp!  Direct donations to each developer via GitHub Sponsors are also welcomed. 
 
 ## Bug fixes
-* 
+* Fall back to IPv4 if IPv6 capable but don't have an IPv6 address set (#2958, back-port of #2967)
+* Remove tcutils channel from xrdp.ini (#2958, back-port of #2970)
+* Remove duplicate DEBUG output (#2958, back-port of #2976)
+* Fix drive redirection regression caused by #2032 (#TBD, back-port of #3082)
 
+## Internal changes
+* Bump copyright year and make easier to bump (#2958, back-port of #2956)
+* Migrate github actions to Node 20 (#2958, back-port of #2955)
+
+-----------------------
 
 # Release notes for xrdp v0.9.25.1 (2024/03/13)
 
