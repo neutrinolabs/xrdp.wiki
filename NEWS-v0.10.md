@@ -1,3 +1,16 @@
+# Release notes for xrdp v0.10.1 (2024/MM/DD)
+
+## General announcements
+
+## Security fixes
+## New features
+## Bug fixes
+## Internal changes
+## Changes for users
+## Changes for packagers or developers
+
+-----------------------
+
 # Release notes for xrdp v0.10.0 (2024/05/10)
 
 This section notes changes since the [v0.10 branch](#branch-v010) was created. 
@@ -20,7 +33,6 @@ This section describes the most user-visible new or changed features in xrdp sin
    * Native platform tools are now provided to manipulate .fv1 format font files.
 * The format of the date and time in the log file has been changed to ISO 8601 with milliseconds (#2386 #2541)
 * xrdp-sesman now supports a `--reload` switch to allow for the configuration to be changed when sessions are active (#2416)
-
 
 ## Security fixes
 None
