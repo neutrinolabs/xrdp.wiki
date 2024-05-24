@@ -5,7 +5,7 @@ This version of xrdp is based on the start of the v0.10 branch, documented here:
 https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 
 # General announcements
-None
+- The suffixes of the keyboard mapping files in `/etc/xrdp` have changed from `.ini` to `.toml`. The files are now TOML-compatible. They contain updated mappings which should be easier to read and debug. Users with custom mapping files will need to use the `xrdp-genkeymap` utility to generate new files. This changed was introduced in #3039.
 
 ## Security fixes
 None
@@ -14,6 +14,8 @@ None
 * If the client announces support for the RemoteFX codec it is logged (#2946)
 * `utmp` support (if required on your system) can now be compiled in with `--enable-utmp` (#2745). `wtmp` and `lastlog` support are available via PAM on Linux systems.
 * Unicode character input via ibus is now supported (#3058) - thanks to @seflerZ for contributing this feature.
+* Media keys in VNC sessions are now supported (#3022) - thanks to @sasha0552 for contributing this feature.
+* Keyboard mapping files now map RDP scancodes directly to KeySyms and characters (#3039). Previously X11 base keycodes were used in this file. Removing the dependency on X11 base means we can use evdev keycodes on suitable systems (currently Linux and FreeBSD), and also fixes keyboard mapping problems where the system generating the keymap(s) used a different keycode set than the runtime platform.
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
@@ -33,6 +35,7 @@ None
 * librfxcodec SSE2 performance improvements (#3031)
 * Compiler option `-Wmissing-prototypes` is now enabled for gcc and clang (#2829)
 
+
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
 * xrdp's login dialog is not relocated at the center of the new resolution after on-the-fly resolution change happens (#1867)
@@ -41,3 +44,4 @@ None
 ## Changes for packagers or developers
 * If moving from v0.9.x, read the '[Significant changes for packagers or developers section](https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#significant-changes-for-packagers-or-developers)' for the v0.10 branch.
 * On Linux, compile with `--enable-utmp` for `utmp` support. If `wtmp` and `lastlog` support are required, check `/etc/pam.d/xrdp-sesman` is configured appropriately when packaging.
+* The libxkbfile-dev package (or equivalent) is now required to build xrdp (see #3039)
