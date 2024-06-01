@@ -15,6 +15,7 @@ We have created a fund on [Open Collective](https://opencollective.com/xrdp-proj
 ## Internal changes
 * Bump copyright year and make easier to bump (#2958, back-port of #2956)
 * Migrate github actions to Node 20 (#2958, back-port of #2955)
+* FreeBSD CI bumped to 13.3 (#3104)
 
 -----------------------
 
