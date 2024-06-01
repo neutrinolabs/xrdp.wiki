@@ -6,6 +6,7 @@
 ## New features
 ## Bug fixes
 ## Internal changes
+* FreeBSD CI bumped to 13.3 (#3104)
 ## Changes for users
 ## Changes for packagers or developers
 
