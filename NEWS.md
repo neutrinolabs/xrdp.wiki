@@ -13,7 +13,7 @@ None
 ## New features
 * If the client announces support for the RemoteFX codec it is logged (#2946)
 * `utmp` support (if required on your system) can now be compiled in with `--enable-utmp` (#2745). `wtmp` and `lastlog` support are available via PAM on Linux systems.
-* Unicode character input via ibus is now supported (#3058) - thanks to @seflerZ for contributing this feature.
+* Unicode character input via ibus is now supported (#3058 #3090) - thanks to @seflerZ for contributing this feature.
 * Media keys in VNC sessions are now supported (#3022) - thanks to @sasha0552 for contributing this feature.
 * Keyboard mapping files now map RDP scancodes directly to KeySyms and characters (#3039). Previously X11 base keycodes were used in this file. Removing the dependency on X11 base means we can use evdev keycodes on suitable systems (currently Linux and FreeBSD), and also fixes keyboard mapping problems where the system generating the keymap(s) used a different keycode set than the runtime platform.
 
