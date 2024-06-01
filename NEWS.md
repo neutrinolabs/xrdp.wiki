@@ -34,6 +34,7 @@ None
 * GFX memory usage for large screens is greatly improved (cherry-pick of #3013)
 * librfxcodec SSE2 performance improvements (#3031)
 * Compiler option `-Wmissing-prototypes` is now enabled for gcc and clang (#2829)
+* FreeBSD CI bumped to 13.3 (#3104)
 
 
 ## Known issues
