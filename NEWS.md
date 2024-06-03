@@ -26,6 +26,7 @@ None
 * A buffer misconfiguration which affects performance on high bandwidth, high latency links has been addressed (#2910)
 * A permissions fix for the socketdir update in #2731 has been issued (#3011)
 * A regression in the code for creating the chansrv FUSE directory has been fixed (#3067)
+* A problem in session list processing which could result in incorrect display assignments has been fixed (#3103)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
