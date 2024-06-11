@@ -12,7 +12,7 @@ Operating systems:
 
 Please keep in mind that the xrdp project doesn't offer each Linux distribution's xrdp package. We xrdp project are not responsible for such packages maintained by each package maintainer.
 
-# Tier 2: Not fully supported but it may be work
+# Tier 2: Not fully supported but it may be working
 
 Tier 2 platforms are architectures for non-mainstream hardware platforms, which are considered legacy systems unlikely to see broad future use, or which have quite a different design of the operating system. Some features might be broken due to a lack of OS-specific system calls or library support.
 
