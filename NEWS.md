@@ -28,6 +28,7 @@ None
 * A regression in the code for creating the chansrv FUSE directory has been fixed (#3067)
 * A problem in session list processing which could result in incorrect display assignments has been fixed (#3103)
 * A problem in GFX resizing which could lead to a SEGV in xrdp has been fixed (#3107)
+* Aproblem with the US Dvorak keyboard layout has been resolved (#3081 #3112)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
