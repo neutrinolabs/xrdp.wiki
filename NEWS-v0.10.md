@@ -5,6 +5,11 @@
 ## Security fixes
 ## New features
 ## Bug fixes
+* Fix drive redirection issues (#3067 #3082)
+* Fix a systemd dependency ("network-online.target") (#3086)
+* Fix session list processing (#3095 #3103)
+* Fix a couple of problems with GFX resizing (#3105 #3107)
+* Fix an issue with dvorak keyboard (#3081 #3112)
 ## Internal changes
 * FreeBSD CI bumped to 13.3 (#3104)
 ## Changes for users
