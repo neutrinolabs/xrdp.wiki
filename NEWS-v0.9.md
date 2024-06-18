@@ -10,12 +10,12 @@ We have created a fund on [Open Collective](https://opencollective.com/xrdp-proj
 * Fall back to IPv4 if IPv6 capable but don't have an IPv6 address set (#2958, back-port of #2967)
 * Remove tcutils channel from xrdp.ini (#2958, back-port of #2970)
 * Remove duplicate DEBUG output (#2958, back-port of #2976)
-* Fix drive redirection regression caused by #2032 (#TBD, back-port of #3082)
+* Fix drive redirection regression caused by #2032 (#3087, back-port of #3082)
 
 ## Internal changes
 * Bump copyright year and make easier to bump (#2958, back-port of #2956)
 * Migrate github actions to Node 20 (#2958, back-port of #2955)
-* FreeBSD CI bumped to 13.3 (#3104)
+* FreeBSD CI bumped to 13.3 (#3087, back-port of #3104)
 
 -----------------------
 
