@@ -11,6 +11,7 @@ We have created a fund on [Open Collective](https://opencollective.com/xrdp-proj
 * Remove tcutils channel from xrdp.ini (#2958, back-port of #2970)
 * Remove duplicate DEBUG output (#2958, back-port of #2976)
 * Fix drive redirection regression caused by #2032 (#3087, back-port of #3082)
+* A regression bug when pasting image to LibreOffice has been fixed [Sponsored by Krämer Pferdesport GmbH & Co KG] (#3124, back-port of #3120)
 
 ## Internal changes
 * Bump copyright year and make easier to bump (#2958, back-port of #2956)
