@@ -3,18 +3,22 @@
 ## General announcements
 
 ## Security fixes
+
 ## New features
+
 ## Bug fixes
-* Fix drive redirection issues (#3067 #3082)
+* A regression in the code for creating the chansrv FUSE directory has been fixed (#3067 #3082)
 * Fix a systemd dependency ("network-online.target") (#3086)
-* Fix session list processing (#3095 #3103)
-* Fix a couple of problems with GFX resizing (#3105 #3107)
-* Fix an issue with dvorak keyboard (#3081 #3112)
-* Fix bug when pasting image to LibreOffice [Sponsored by Krämer Pferdesport GmbH & Co KG] (#3102 #3120)
+* A problem in session list processing which could result in incorrect display assignments has been fixed (#3095 #3103)
+* A problem in GFX resizing which could lead to a SEGV in xrdp has been fixed (#3105 #3107)
+* A problem with the US Dvorak keyboard layout has been resolved (#3081 #3112)
+* A regression bug when pasting image to LibreOffice has been fixed [Sponsored by Krämer Pferdesport GmbH & Co KG] (#3102 #3120)
 
 ## Internal changes
 * FreeBSD CI bumped to 13.3 (#3104)
+
 ## Changes for users
+
 ## Changes for packagers or developers
 
 -----------------------
