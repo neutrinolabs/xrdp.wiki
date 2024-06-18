@@ -10,6 +10,8 @@
 * Fix session list processing (#3095 #3103)
 * Fix a couple of problems with GFX resizing (#3105 #3107)
 * Fix an issue with dvorak keyboard (#3081 #3112)
+* Fix bug when pasting image to LibreOffice [Sponsored by Krämer Pferdesport GmbH & Co KG] (#3102 #3120)
+
 ## Internal changes
 * FreeBSD CI bumped to 13.3 (#3104)
 ## Changes for users
