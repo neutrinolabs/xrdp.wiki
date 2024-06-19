@@ -31,6 +31,7 @@ None
 * A problem in GFX resizing which could lead to a SEGV in xrdp has been fixed (#3107)
 * A problem with the US Dvorak keyboard layout has been resolved (#3081 #3112)
 * Fix a regression when the server tries to negotiate GFX when max_bpp is not high enough (#3118 #3121)
+* Fix a GFX multi-monitor screen placing issue on minimise/maximize (#3075 #3111)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
