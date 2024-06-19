@@ -29,7 +29,8 @@ None
 * Fix a systemd dependency ("network-online.target") #3086 
 * A problem in session list processing which could result in incorrect display assignments has been fixed (#3103)
 * A problem in GFX resizing which could lead to a SEGV in xrdp has been fixed (#3107)
-* Aproblem with the US Dvorak keyboard layout has been resolved (#3081 #3112)
+* A problem with the US Dvorak keyboard layout has been resolved (#3081 #3112)
+* Fix a regression when the server tries to negotiate GFX when max_bpp is not high enough (#3118 #3121)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
