@@ -4,7 +4,7 @@
 
 _xrdp v0.9.x is approaching the end-of-life. It will be maintained for a while but less actively. New releases will happen only when severe security vulnerabilities or critical bugs are found._
 
-We have created a fund on [Open Collective](https://opencollective.com/xrdp-project). Support us if you like xrdp!  Direct donations to each developer via GitHub Sponsors are also welcomed. 
+We have created a fund on [Open Collective](https://opencollective.com/xrdp-project). Support us if you like xrdp!  Direct donations to each developer via GitHub Sponsors are also welcomed.
 
 ## Bug fixes
 * Fall back to IPv4 if IPv6 capable but don't have an IPv6 address set (#2958, back-port of #2967)
@@ -30,7 +30,7 @@ Thanks to @bsmojver reporting the issue and testing!
 
 _This is the last v0.9.x version which is released regularly. v0.9.x will be maintained for a while but less actively. New releases will happen only when severe security vulnerabilities or critical bugs are found._
 
-We have created a fund on [Open Collective](https://opencollective.com/xrdp-project). Support us if you like xrdp!  Direct donations to each developer via GitHub Sponsors are also welcomed. 
+We have created a fund on [Open Collective](https://opencollective.com/xrdp-project). Support us if you like xrdp!  Direct donations to each developer via GitHub Sponsors are also welcomed.
 
 ## Bug fixes
 *  Mouse wheel scrolling in Xvnc session no longer works in 0.9.25 (#2993 #2994)
@@ -44,13 +44,13 @@ We have created a fund on [Open Collective](https://opencollective.com/xrdp-proj
 
 _This is the last v0.9.x version which is released regularly. v0.9.x will be maintained for a while but less actively. New releases will happen only when severe security vulnerabilities or critical bugs are found._
 
-We have created a fund on [Open Collective](https://opencollective.com/xrdp-project). Support us if you like xrdp!  Direct donations to each developer via GitHub Sponsors are also welcomed. 
+We have created a fund on [Open Collective](https://opencollective.com/xrdp-project). Support us if you like xrdp!  Direct donations to each developer via GitHub Sponsors are also welcomed.
 
 ## Security fixes
 No new security fixes in this release.
 
 ## Bug fixes
-* Backport touchpad inertial scrolling (#2364  #2424 #2948). 
+* Backport touchpad inertial scrolling (#2364  #2424 #2948).
 
 ## New features
 * If the client announces support for the Image RemoteFX codec it is logged (back-port of #2946)
@@ -72,7 +72,7 @@ No new security fixes in this release.
 
 We have created a fund on [Open Collective](https://opencollective.com/xrdp-project). Support us if you like xrdp!
 
-Direct donations to each developer via GitHub Sponsors are also welcomed. 
+Direct donations to each developer via GitHub Sponsors are also welcomed.
 
 ## Security fixes
 No new security fixes in this release.
@@ -98,7 +98,7 @@ No new security fixes in this release.
 
 This is a security fix release for CVE-2023-42822. This update is recommended for all xrdp users.
 
-## Security fixes 
+## Security fixes
 
 * [CVE-2023-42822: Unchecked access to font glyph info](https://www.cve.org/CVERecord?id=CVE-2023-42822)
 
@@ -118,7 +118,7 @@ No new features in this release.
 ## General announcements
 * Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future v1.0 release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
 
-## Security fixes 
+## Security fixes
 * [CVE-2023-40184: Improper handling of session establishment errors allows bypassing OS-level session restrictions](https://www.cve.org/CVERecord?id=CVE-2023-40184) (Reported by [@gafusss](https://github.com/gafusss))
 
 ## Bug fixes
@@ -157,7 +157,7 @@ Thanks to [@morgancoxuk](https://github.com/morgancoxuk) and [@bsmojver](https:/
 ## General announcements
 * Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future v1.0 release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
 
-## Security fixes 
+## Security fixes
 No security fixes in this release.
 
 ## New features
@@ -204,7 +204,7 @@ This release only includes following fix for packagers. Packagers try to build x
 ## General announcements
 * Running xrdp and xrdp-sesman on separate hosts is still supported by this release, but is now deprecated. This is not secure. A future v1.0 release will replace the TCP socket used between these processes with a Unix Domain Socket, and then cross-host running will not be possible.
 
-## Security fixes 
+## Security fixes
 
 This update is recommended for all xrdp users and provides following important security fixes:
 
@@ -522,7 +522,7 @@ These changes are likely to impact operating system package builders and those b
 * Minor manpage fixes #1611
 
 ## Other changes
-* CI error fixes 
+* CI error fixes
 * Introduce cppcheck
 
 ## Known issues
