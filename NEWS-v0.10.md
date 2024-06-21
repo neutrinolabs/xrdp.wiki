@@ -14,6 +14,7 @@
 * A problem with the US Dvorak keyboard layout has been resolved (#3088, back-port of #3112)
 * A regression bug when pasting image to LibreOffice has been fixed [Sponsored by Krämer Pferdesport GmbH & Co KG] (#3102 #3120)
 * Fix a regression when the server tries to negotiate GFX when max_bpp is not high enough (#3118 #3122)
+* Fix a GFX multi-monitor screen placing issue on minimise/maximize (#3075 #3127)
 
 ## Internal changes
 * FreeBSD CI bumped to 13.3 (#3088, back-port of #3104)
