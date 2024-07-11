@@ -8,7 +8,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 - The suffixes of the keyboard mapping files in `/etc/xrdp` have changed from `.ini` to `.toml`. The files are now TOML-compatible. They contain updated mappings which should be easier to read and debug. Users with custom mapping files will need to use the `xrdp-genkeymap` utility to generate new files. This changed was introduced in #3039.
 
 ## Security fixes
-None
+- Unauthenticated RDP security scan finding / partial auth bypass (no CVE). Thanks to @txtdawg for reporting this.
 
 ## New features
 * If the client announces support for the RemoteFX codec it is logged (#2946)
