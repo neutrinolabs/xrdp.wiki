@@ -3,6 +3,7 @@
 ## General announcements
 
 ## Security fixes
+- Unauthenticated RDP security scan finding / partial auth bypass (no CVE). Thanks to @txtdawg for reporting this.
 
 ## New features
 
