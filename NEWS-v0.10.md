@@ -6,13 +6,14 @@
 - Unauthenticated RDP security scan finding / partial auth bypass (no CVE). Thanks to @txtdawg for reporting this.
 
 ## New features
+None
 
 ## Bug fixes
-* A regression in the code for creating the chansrv FUSE directory has been fixed (#3088, back-port of #3082)
-* Fix a systemd dependency ("network-online.target") (#3088, back-port of #3086)
-* A problem in session list processing which could result in incorrect display assignments has been fixed (#3088, back-port of #3103)
-* A problem in GFX resizing which could lead to a SEGV in xrdp has been fixed (#3088, back-port of #3107)
-* A problem with the US Dvorak keyboard layout has been resolved (#3088, back-port of #3112)
+* A regression in the code for creating the chansrv FUSE directory has been fixed (#3088, backport of #3082)
+* Fix a systemd dependency ("network-online.target") (#3088, backport of #3086)
+* A problem in session list processing which could result in incorrect display assignments has been fixed (#3088, backport of #3103)
+* A problem in GFX resizing which could lead to a SEGV in xrdp has been fixed (#3088, backport of #3107)
+* A problem with the US Dvorak keyboard layout has been resolved (#3088, backport of #3112)
 * A regression bug when pasting image to LibreOffice has been fixed [Sponsored by Krämer Pferdesport GmbH & Co KG] (#3102 #3120)
 * Fix a regression when the server tries to negotiate GFX when max_bpp is not high enough (#3118 #3122)
 * Fix a GFX multi-monitor screen placing issue on minimise/maximize (#3075 #3127)
