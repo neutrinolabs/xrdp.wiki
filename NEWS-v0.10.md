@@ -18,6 +18,7 @@ None
 * Fix a regression when the server tries to negotiate GFX when max_bpp is not high enough (#3118 #3122)
 * Fix a GFX multi-monitor screen placing issue on minimise/maximize (#3075 #3127)
 * Fix an issue some files are not included properly in release tarball (#3149 #3150)
+* Using 'I' in the session selection policy now works correctly (#3167 #3171)
 
 ## Internal changes
 * FreeBSD CI bumped to 13.3 (#3088, back-port of #3104)
