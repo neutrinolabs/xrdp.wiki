@@ -22,6 +22,7 @@ Please consider sponsoring or making a donation to the project if you like xrdp.
 * Fix an issue some files are not included properly in release tarball (#3149 #3150)
 * Using 'I' in the session selection policy now works correctly (#3167 #3171)
 * A potential name buffer overflow in the redirector has been fixed [no security implications] (#3175)
+* Screens wider than 4096 pixels should now be supported (#3083)
 
 ## Internal changes
 * FreeBSD CI bumped to 13.3 (#3088, back-port of #3104)
