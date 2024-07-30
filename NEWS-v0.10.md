@@ -2,11 +2,13 @@
 
 ## General announcements
 
+Please consider sponsoring or making a donation to the project if you like xrdp. We accept financial contributions via [Open Collective](https://opencollective.com/xrdp-project). Direct donations to each developer via GitHub Sponsors are also welcomed.
+
 ## Security fixes
 - Unauthenticated RDP security scan finding / partial auth bypass (no CVE). Thanks to @txtdawg for reporting this.
 
 ## New features
-None
+GFX-RFX lossy compression levels are now selectable depending on connection type on the client (#3183, back-port of #2973)
 
 ## Bug fixes
 * A regression in the code for creating the chansrv FUSE directory has been fixed (#3088, backport of #3082)
