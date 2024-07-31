@@ -36,6 +36,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Fix an issue some files are not included properly in release tarball (#3149 #3151)
 * Using 'I' in the session selection policy now works correctly (#3167 #3170)
 * A potential name buffer overflow in the redirector has been fixed [no security implications] (#3172)
+* An unnecessary licensing exchange during connection setup has been removed. This was causing problems for FIPS-compliant clients (#3132 #3143)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
