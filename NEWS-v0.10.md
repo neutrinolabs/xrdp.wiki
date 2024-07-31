@@ -1,4 +1,4 @@
-# Release notes for xrdp v0.10.1 (2024/07/DD)
+# Release notes for xrdp v0.10.1 (2024/07/31)
 
 ## General announcements
 
