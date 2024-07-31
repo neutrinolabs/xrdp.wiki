@@ -10,7 +10,7 @@ Please consider sponsoring or making a donation to the project if you like xrdp.
 * Unauthenticated RDP security scan finding / partial auth bypass (no CVE). Thanks to @txtdawg for reporting this.
 
 ## New features
-* GFX-RFX lossy compression levels are now selectable depending on connection type on the client (#3183, back-port of #2973)
+* GFX-RFX lossy compression levels are now selectable depending on connection type on the client (#3183, backport of #2973)
 
 ## Bug fixes
 * A regression in the code for creating the chansrv FUSE directory has been fixed (#3088, backport of #3082)
@@ -25,6 +25,7 @@ Please consider sponsoring or making a donation to the project if you like xrdp.
 * Using 'I' in the session selection policy now works correctly (#3167 #3171)
 * A potential name buffer overflow in the redirector has been fixed [no security implications] (#3175)
 * Screens wider than 4096 pixels should now be supported (#3083)
+* An unnecessary licensing exchange during connection setup has been removed. This was causing problems for FIPS-compliant clients (#3132  backport of #3143)
 
 ## Internal changes
 * FreeBSD CI bumped to 13.3 (#3088, back-port of #3104)
