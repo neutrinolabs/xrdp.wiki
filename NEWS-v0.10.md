@@ -28,7 +28,7 @@ Please consider sponsoring or making a donation to the project if you like xrdp.
 * An unnecessary licensing exchange during connection setup has been removed. This was causing problems for FIPS-compliant clients (#3132  backport of #3143)
 
 ## Internal changes
-* FreeBSD CI bumped to 13.3 (#3088, back-port of #3104)
+* FreeBSD CI bumped to 13.3 (#3088, backport of #3104)
 
 ## Changes for users
 * None since v0.10.0.
