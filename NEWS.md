@@ -57,4 +57,6 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * If moving from v0.9.x, read the '[Significant changes for packagers or developers section](https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#significant-changes-for-packagers-or-developers)' for the v0.10 branch.
 * On Linux, compile with `--enable-utmp` for `utmp` support. If `wtmp` and `lastlog` support are required, check `/etc/pam.d/xrdp-sesman` is configured appropriately when packaging.
 * The libxkbfile-dev package (or equivalent) is now required to build xrdp (see #3039)
-- The product now contains support for running the xrdp process as an unprivileged user (#2974). See also https://github.com/neutrinolabs/xrdp/wiki/Running-the-xrdp-process-as-non-root
+* The product now contains support for running the xrdp process as an unprivileged user (#2974). See also https://github.com/neutrinolabs/
+xrdp/wiki/Running-the-xrdp-process-as-non-root
+* `xrdp.ini` and `sesman.ini` are now dynamically substituted during the build process (it was not working as intended before) (#3187 #3189)
