@@ -21,7 +21,8 @@ None
 * If moving from v0.9.x, read the v0.10.0 release note.
 
 ## Changes for packagers or developers
-* None since v0.10.0.
+
+* `xrdp.ini` and `sesman.ini` are now dynamically substituted during the build process (it was not working as intended before) (#3187 #3188)
 * If moving from v0.9.x, read the v0.10.0 release note.
 
 -----------------------
