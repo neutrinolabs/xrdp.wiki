@@ -11,7 +11,7 @@ None
 None
 
 ## Bug fixes
-None
+- Redirector improvements. Removed some unnecessary limitations on filename lengths, and improved compatibility with FreeRDP (#3165 #3194). Special thanks to @tsz8899 for raising this and working with the team.
 
 ## Internal changes
 None
