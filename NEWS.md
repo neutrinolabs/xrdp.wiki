@@ -17,6 +17,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Media keys in VNC sessions are now supported (#3022) - thanks to @sasha0552 for contributing this feature.
 * Keyboard mapping files now map RDP scancodes directly to KeySyms and characters (#3039). Previously X11 base keycodes were used in this file. Removing the dependency on X11 base means we can use evdev keycodes on suitable systems (currently Linux and FreeBSD), and also fixes keyboard mapping problems where the system generating the keymap(s) used a different keycode set than the runtime platform.
 * GFX-RFX lossy compression levels are now selectable depending on connection type on the client (#2973)
+* The scancode to keycode mapping logic is now entirely located within xrdp, allowing 'evdev' or 'base' X11 keycode mappings to be used as required (#3138)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
@@ -38,6 +39,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * A potential name buffer overflow in the redirector has been fixed [no security implications] (#3172)
 * An unnecessary licensing exchange during connection setup has been removed. This was causing problems for FIPS-compliant clients (#3132 #3143)
 * Redirector improvements. Removed some unnecessary limitations on filename lengths, and improved compatibility with FreeRDP (#3165 #3173). Special thanks to @tsz8899 for raising this and working with the team.
+* Various bugs associated with not using evdev keycode mappings are fixed (#355, #621)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
