@@ -1,5 +1,5 @@
 # Scope
-This information applies to a version of xrdp in development (PR [#2974](/neutrinolabs/xrdp/pull/2974)). For information on v0.9.x and v0.10.x, see the previous version of this page.
+This information applies versions of xrdp v0.10.1. and later. For information on earlier versions, see the [this previous page version](/neutrinolabs/xrdp/wiki/Running-the-xrdp-process-as-non-root/ef1a6ba9c12e39d929970bd4cf124250a421c6a7)
 
 # Description
 A default build and install of xrdp will run the `xrdp-sesman(8)` and `xrdp(8)` daemons as root. `xrdp-sesman` needs to run as root, as it is responsible for user session management. However, it is possible for the `xrdp` process to be run as a non-privileged user.
