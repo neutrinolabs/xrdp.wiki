@@ -18,6 +18,9 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Keyboard mapping files now map RDP scancodes directly to KeySyms and characters (#3039). Previously X11 base keycodes were used in this file. Removing the dependency on X11 base means we can use evdev keycodes on suitable systems (currently Linux and FreeBSD), and also fixes keyboard mapping problems where the system generating the keymap(s) used a different keycode set than the runtime platform.
 * GFX-RFX lossy compression levels are now selectable depending on connection type on the client (#2973)
 * The scancode to keycode mapping logic is now entirely located within xrdp, allowing 'evdev' or 'base' X11 keycode mappings to be used as required (#3138)
+* (librfxcodec) Add neon acceleration support for progressive encoding (neutrinolabs/rfxcodec#68)
+* (librfxcodec) Removed some unnecessary shift operations (neutrinolabs/rfxcodec#69)
+
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
@@ -49,7 +52,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * librfxcodec SSE2 performance improvements (#3031)
 * Compiler option `-Wmissing-prototypes` is now enabled for gcc and clang (#2829)
 * FreeBSD CI bumped to 13.3 (#3104)
-
+* (librfxcodec) Remove use of __m128i_u (neutrinolabs/rfxcodec#69)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
