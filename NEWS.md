@@ -20,6 +20,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * The scancode to keycode mapping logic is now entirely located within xrdp, allowing 'evdev' or 'base' X11 keycode mappings to be used as required (#3138)
 * (librfxcodec) Add neon acceleration support for progressive encoding (neutrinolabs/rfxcodec#68)
 * (librfxcodec) Removed some unnecessary shift operations (neutrinolabs/rfxcodec#69)
+* A new config file `gfx.toml` has been introduced to configure detailed parameters for GFX (#3214)
 
 
 ## Bug fixes
