@@ -4,6 +4,8 @@
 
 Please consider sponsoring or making a donation to the project if you like xrdp. We accept financial contributions via [Open Collective](https://opencollective.com/xrdp-project). Direct donations to each developer via GitHub Sponsors are also welcomed.
 
+## Hilights
+
 ## Security fixes
 None
 
