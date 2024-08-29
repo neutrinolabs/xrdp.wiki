@@ -55,6 +55,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Compiler option `-Wmissing-prototypes` is now enabled for gcc and clang (#2829)
 * FreeBSD CI bumped to 13.3 (#3104)
 * (librfxcodec) Remove use of __m128i_u (neutrinolabs/rfxcodec#69)
+* Add coverrity scan (#3059)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
