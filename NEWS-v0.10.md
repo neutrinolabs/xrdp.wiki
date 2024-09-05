@@ -17,7 +17,7 @@ None
 * Fix misreported cache size (#3212)
 
 ## Internal changes
-None
+* CI version updates : cppcheck to v2.15.0 and astyle to 3.4.14 (#3232)
 
 ## Changes for users
 * None since v0.10.0.
