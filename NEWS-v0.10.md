@@ -16,6 +16,7 @@ None
 * Redirector improvements. Removed some unnecessary limitations on filename lengths, and improved compatibility with FreeRDP (#3165 #3194). Special thanks to @tsz8899 for raising this and working with the team.
 * Fix misreported cache size (#3212)
 * Clarified Policy setting in sesman.ini (#3235)
+* Fixed a regression in support for non-resizeable VNC sessions (#3239)
 
 ## Internal changes
 * CI version updates : cppcheck to v2.15.0 and astyle to 3.4.14 (#3232)
