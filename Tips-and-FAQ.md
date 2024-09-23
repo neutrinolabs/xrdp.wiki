@@ -105,7 +105,41 @@ There is at present no direct solution within xrdp for this, but there are two w
 
 Xvnc is the original backend. It supports most features, and is adequate for many use cases. In this mode, xrdp works as a bridge between the RFB(VNC) and RDP protocols. Xorg is an internal Xorg module implemented by `xorgxrdp`. Because it doesn't need data to be transferred from the Xvnc server over VNC, performance is almost always better, although a few users on high latency WAN links find Xvnc works better. Most new development targets this module first. Using this module does however introduce a dependency on the X server internal interfaces, so system upgrades which change this can occasionally require a new version of `xorgxrdp` to be provided. [matt335672]
 
-# Clipboard
+# Platforms
+# Raspberry PI
+## Why do I get a blue screen when trying to log in to xrdp?
+This affects most PI versions using `xorgxrdp` before v.0.10.2 (i.e. Debian 12, Ubuntu 24.04, Armbian 24.8.1 and earlier).
+
+By default, these platforms have two problems with xrdp:-
+1) The platforms try to use the [DRI acceleration](https://dri.freedesktop.org/wiki/) built into the kernel for xrdp sessions. Although this acceleration works well on the local console desktop, it turns out it doesn't work at all for remote sessions. To run xrdp on these platforms, you will need to disable DRI acceleration for xrdp sessions. This will not affect your local console at all.
+2) The configuration used by the PI tries to pull the graphics device for the local console into the xrdp configuration. 
+
+Both of these can be addressed by editing the file /etc/X11/xrdp/xorg.conf
+
+1) Find this line:-
+
+   ```
+   Option "DRMDevice" "/dev/dri/renderD128"
+   ```
+
+   Comment it out, and replace it with a line with no value:-
+
+   ```
+   #Option "DRMDevice" "/dev/dri/renderD128"
+   Option "DRMDevice" ""
+   ```
+
+2) Find the section starting with the line `Section "ServerFlags". Addd this line to the end of the section if it isn't already present:-
+
+   ```
+   Option "AutoAddGPU" "off"
+   ```
+
+References
+| Issue | Fixed in |
+| ----- | -------- |
+| 1     | [neutrinolabs/xorgxrdp#322](https://github.com/neutrinolabs/xorgxrdp/pull/322) |
+| 2     | [neutrinolabs/xorgxrdp#241](https://github.com/neutrinolabs/xorgxrdp/pull/241) |
 
 ## What types of data does clipboard transfer supported?
 
