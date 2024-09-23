@@ -106,8 +106,8 @@ There is at present no direct solution within xrdp for this, but there are two w
 Xvnc is the original backend. It supports most features, and is adequate for many use cases. In this mode, xrdp works as a bridge between the RFB(VNC) and RDP protocols. Xorg is an internal Xorg module implemented by `xorgxrdp`. Because it doesn't need data to be transferred from the Xvnc server over VNC, performance is almost always better, although a few users on high latency WAN links find Xvnc works better. Most new development targets this module first. Using this module does however introduce a dependency on the X server internal interfaces, so system upgrades which change this can occasionally require a new version of `xorgxrdp` to be provided. [matt335672]
 
 # Platforms
-# Raspberry PI
-## Why do I get a blue screen when trying to log in to xrdp?
+## Raspberry PI
+### Why do I get a blue screen when trying to log in to xrdp?
 This affects most PI versions using `xorgxrdp` before v.0.10.2 (i.e. Debian 12, Ubuntu 24.04, Armbian 24.8.1 and earlier).
 
 By default, these platforms have two problems with xrdp:-
