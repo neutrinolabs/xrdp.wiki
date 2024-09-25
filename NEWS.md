@@ -21,7 +21,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * (librfxcodec) Add neon acceleration support for progressive encoding (neutrinolabs/rfxcodec#68)
 * (librfxcodec) Removed some unnecessary shift operations (neutrinolabs/rfxcodec#69)
 * A new config file `gfx.toml` has been introduced to configure detailed parameters for GFX (#3214)
-
+* FUSE operations can now use direct I/O to bypass the block cache (#3255)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
