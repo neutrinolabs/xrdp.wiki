@@ -1,4 +1,4 @@
-# xrdp OpenSuse Build
+# xrdp OpenSUSE Build
 ## Required Packages for Building xrdp and xorgxrdp
 
 ```
