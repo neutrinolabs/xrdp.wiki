@@ -43,8 +43,7 @@ sudo make install
 
 # Start xrdp
 ```bash
-sudo systemctl enable xrdp
-sudo service xrdp start
+systemctl enable --now xrdp
 ```
 
 
