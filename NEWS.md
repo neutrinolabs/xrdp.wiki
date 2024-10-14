@@ -59,6 +59,8 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * CI version updates : cppcheck to v2.15.0 and astyle to 3.4.14 (#3037)
 * (librfxcodec) Remove use of __m128i_u (neutrinolabs/rfxcodec#69)
 * Add coverrity scan (#3059)
+* Remove xrdp_sec_in_mcs_data() function (#3263)
+
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
