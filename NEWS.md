@@ -22,6 +22,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * (librfxcodec) Removed some unnecessary shift operations (neutrinolabs/rfxcodec#69)
 * A new config file `gfx.toml` has been introduced to configure detailed parameters for GFX (#3214)
 * FUSE operations can now use direct I/O to bypass the block cache (#3255)
+* Supported clients can now skip channel join messages (#3261)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
