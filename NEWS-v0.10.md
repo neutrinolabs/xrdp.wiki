@@ -4,13 +4,14 @@
 
 Please consider sponsoring or making a donation to the project if you like xrdp. We accept financial contributions via [Open Collective](https://opencollective.com/xrdp-project). Direct donations to each developer via GitHub Sponsors are also welcomed.
 
-## Hilights
+## Highlights
 
 ## Security fixes
 None
 
 ## New features
 * FUSE operations can now use direct I/O to bypass the block cache (#3260)
+* Supported clients can now skip channel join messages (#3282)
 
 ## Bug fixes
 * Redirector improvements. Removed some unnecessary limitations on filename lengths, and improved compatibility with FreeRDP (#3165 #3194). Special thanks to @tsz8899 for raising this and working with the team.
