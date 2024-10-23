@@ -76,3 +76,4 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * The product now contains support for running the xrdp process as an unprivileged user (#2974). See also https://github.com/neutrinolabs/
 xrdp/wiki/Running-the-xrdp-process-as-non-root
 * `xrdp.ini` and `sesman.ini` are now dynamically substituted during the build process (it was not working as intended before) (#3187 #3189)
+* the libfuse version required is now > 3.1.0 (#3275)
