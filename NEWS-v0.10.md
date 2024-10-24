@@ -18,6 +18,7 @@ None
 * Fix misreported cache size (#3212)
 * Clarified Policy setting in sesman.ini (#3235)
 * Fixed a regression in support for non-resizeable VNC sessions (#3242)
+* A regression in chansrv functionality when used in standalone mode for VNC sessions has been fixed (#3283). This was introduced by the move to the v0.10.x sockets dir layout
 
 ## Internal changes
 * CI version updates : cppcheck to v2.15.0 and astyle to 3.4.14 (#3232)
