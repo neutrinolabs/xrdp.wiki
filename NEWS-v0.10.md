@@ -21,7 +21,7 @@ None
 * A regression in chansrv functionality when used in standalone mode for VNC sessions has been fixed (#3283). This was introduced by the move to the v0.10.x sockets dir layout
 
 ## Internal changes
-* CI version updates : cppcheck to v2.15.0 and astyle to 3.4.14 (#3232)
+* CI version updates : cppcheck to v2.15.0 and astyle to 3.4.14 (#3232 #3309)
 * Remove xrdp_sec_in_mcs_data() function (#3273)
 
 ## Changes for users
