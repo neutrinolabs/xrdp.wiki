@@ -38,16 +38,13 @@ Since Mac OS 10.10, the OpenSSL headers are not included with the Xcode command 
 ## Build xrdp
 Get the release tarball xrdp-0.9.19.tar.gz and unpack it.
 
-Intel versions of Mac utilize `/usr/local`, while Apple Silicon versions of Mac use `/opt/homebrew` as noted [here](https://docs.brew.sh/Installation).  If you are on an Apple Silicon Mac, use the following `configure` command instead of the one noted below:
-```bash
-./configure PKG_CONFIG_PATH=/opt/homebrew/opt/openssl/lib/pkgconfig
-```
+Intel versions of Mac utilize `/usr/local`, while Apple Silicon versions of Mac use `/opt/homebrew` as noted [here](https://docs.brew.sh/Installation). This should be returned by `brew --prefix`
 
 ```bash
 ./bootstrap
-./configure PKG_CONFIG_PATH=/usr/local/opt/openssl/lib/pkgconfig
-make
-sudo make install
+./configure PKG_CONFIG_PATH=$(brew --prefix)/opt/openssl/lib/pkgconfig CC=$(brew --prefix llvm)/bin/clang CXX=$(brew --prefix llvm)/bin/clang++ --host=arm-linux --with-cflags="-mfpu=neon"
+make LIBTOOL="glibtool"
+sudo make install LIBTOOL="glibtool"
 ```
 
 ## Build xorgxrdp
@@ -56,8 +53,10 @@ Get the release tarball xorgrdp-0.2.18.tar.gz and unpack it.
 On Big Sur and later, you may need to use the following `configure` command instead of the one noted below:
 
 ```bash
-./configure PKG_CONFIG_PATH=/opt/X11/lib/pkgconfig:/usr/local/lib/pkgconfig
+./configure PKG_CONFIG_PATH=/opt/X11/lib/pkgconfig:$(brew --prefix)/opt/openssl/lib/pkgconfig
 ```
+
+> Maybe you have to remove the line `PKG_CHECK_MODULES([XRDP], [xrdp >= 0.1])` in `configure.ac`
 
 ```bash
 ./bootstrap
@@ -72,7 +71,7 @@ sudo make install
 #include <X11/Xosdefs.h>
 ```
 I just copied X11(/opt/X11/include/X11) folder into xorg(/opt/X11/include/xorg/X11).
-
+`sudo cp -R /opt/X11/include/X11 /opt/X11/include/xorg/X11`
 ## Ok, whats next?
 
 - The remaining work is to be able to start X with the xrdpxorg module. This is the actual stopper.
