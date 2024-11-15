@@ -22,7 +22,7 @@ None
 * Fix AltGr on Spanish keyboard (#3313)
 
 ## Internal changes
-* CI version updates : cppcheck to v2.15.0 and astyle to 3.4.14 (#3232 #3309)
+* CI version updates : cppcheck to v2.15.0 and astyle to 3.4.14 (#3232 #3309 #3314)
 * Remove xrdp_sec_in_mcs_data() function (#3273)
 
 ## Changes for users
