@@ -50,6 +50,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Clarified Policy setting in sesman.ini (#3234)
 * Fixed a regression in support for non-resizeable VNC sessions (#3239)
 * A regression in chansrv functionality when used in standalone mode for VNC sessions has been fixed (#3243). This was introduced by the move to the v0.10.x sockets dir layout
+* A problem where waitforx was hanging on a network connection with some network configurations has been fixed (#3297)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
