@@ -24,6 +24,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * FUSE operations can now use direct I/O to bypass the block cache (#3255)
 * Supported clients can now skip channel join messages (#3261)
 * xorgxrdp version mismatches are now displayed to the user immediately rather than a 'blue screen' (#3197)
+* Support for Colemak keyboard (#2192 #3319)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
