@@ -6,7 +6,7 @@ Since v0.10.2, xrdp supports software H.264 encoding in graphics remoting. H.264
 
 Currently, only software encoders are supported. xrdp supports [x264](https://www.videolan.org/developers/x264.html) and [OpenH264](https://github.com/cisco/openh264) as H.264 encoders. 
 
-According to the results of quick testing by developers, x264 provides a smoother experience than OpenH264. Therefore, we recommend using x264 if both encoders are available.
+According to the results of quick testing by developers, x264 provides a smoother experience than OpenH264 in the context of usage within xrdp. Therefore, we recommend using x264 if both encoders are available.
 
 ## Prerequisites
 
