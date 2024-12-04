@@ -1,17 +1,56 @@
 # About xrdp's H.264/AVC support
 
-Since v0.10.2, xrdp supports software H.264 encoding in graphics remoting. H.264, also known as AVC (Advanced Video Coding), is a widely used video compression standard for high-definition video which is already available in Windows-to-Windows 
+Since v0.10.2, xrdp has supported H.264 encoding in graphics remoting, a feature already supported in Windows-to-Windows remote desktop connections. H.264, also known as AVC (Advanced Video Coding), is a widely used video compression standard for high-definition video. 
+
+xrdp with H.264 encoding provides a much smoother and more responsive experience compared to the previous versions when using graphics-intensive applications.
 
 ## Supported Encoders
 
 Currently, only software encoders are supported. xrdp supports [x264](https://www.videolan.org/developers/x264.html) and [OpenH264](https://github.com/cisco/openh264) as H.264 encoders. 
 
-According to the results of quick testing by developers, x264 provides a smoother experience than OpenH264 in the context of usage within xrdp. Therefore, we recommend using x264 if both encoders are available.
+According to developers' quick testing results, x264 provides a smoother experience than OpenH264 in the context of usage within xrdp. Therefore, we recommend using x264 if both encoders are available.
 
 ## Prerequisites
 
-### For distro package maintainers
+Please check if xrdp has been compiled with H.264 enabled. 
 
-### For system administrators or users
+H.264 is available if you can see the string either `--enable-x264` or `--enable-openh264` in the result of `xrdp --version`.
+
+```
+$ xrdp --version
+xrdp 0.10.2
+  A Remote Desktop Protocol Server.
+  Copyright (C) 2004-2024 Jay Sorg, Neutrino Labs, and all contributors.
+  See https://github.com/neutrinolabs/xrdp for more information.
+
+  Configure options:
+      --enable-imlib2
+      --enable-jpeg
+      --enable-painter
+      --enable-pam-config=freebsd
+      --enable-pixman
+      --enable-rfxcodec
+      --enable-strict-locations
+      --enable-x264
+      --enable-openh264
+```
+
+## Advanced Settings
+
+H.264 encoding is a part of [GFX](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/da5c75f9-cd99-450c-98c4-014a496942b0) extensions, so advanced settings can be configured in `gfx.toml`. As the filename indicates, this configuration file is in [TOML format](https://toml.io/), version v1.0.0.
+
+### codec
+
+```toml
+[codec]
+order = [ "H.264", "RFX" ]
+
+# Specify a preferred H.264 encoder, "x264" or "OpenH264".
+# This parameter takes effect only when more than one encoder is
+# enabled at compile time. If only one encoder is enabled, the encoder
+# will be used regardless the value of this parameter.
+h264_encoder = "x264"
+```
+
 
 ## Known Issues
