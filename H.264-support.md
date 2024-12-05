@@ -10,6 +10,8 @@ Currently, only software encoders are supported. xrdp supports [x264](https://ww
 
 According to developers' quick testing results, x264 provides a smoother experience than OpenH264 in the context of usage within xrdp. Therefore, we recommend using x264 if both encoders are available.
 
+## Supported Clients
+
 ## Prerequisites
 
 Please check if xrdp has been compiled with H.264 enabled. 
@@ -36,6 +38,7 @@ xrdp 0.10.2
 ```
 
 ### For package maintainers
+
 We recommend adding both `--enable-x264` and `--enable-openh264` to configure options if both encoders are available in the package repository. Then users can choose which encoder they prefer to use, either x264 or OpenH264.
 
 ## Advanced Settings
