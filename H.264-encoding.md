@@ -1,4 +1,4 @@
-
+# xrdp introduces support for H.264 encoding
 
 Since v0.10.2, xrdp has supported H.264 encoding in graphics remoting, a feature already available in Windows-to-Windows remote desktop connections. H.264, also known as AVC (Advanced Video Coding), is a widely used video compression standard for high-definition video. 
 
