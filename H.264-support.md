@@ -35,6 +35,9 @@ xrdp 0.10.2
       --enable-openh264
 ```
 
+### For package maintainers
+We recommend adding both `--enable-x264` and `--enable-openh264` to configure options if both encoders are available in the package repository. Then users can choose which encoder they prefer to use, either x264 or OpenH264.
+
 ## Advanced Settings
 
 H.264 encoding is a part of [GFX](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/da5c75f9-cd99-450c-98c4-014a496942b0) extensions, so advanced settings can be configured in `gfx.toml`. As the filename indicates, this configuration file is in [TOML format](https://toml.io/), version v1.0.0.
@@ -91,8 +94,7 @@ Currently, xrdp does not support connection type autodetection. If autodetection
 
 ### OpenH264
 
-
-**OpenH264** section defines encoding parameters that will be passed to OpenH264. Only the parameters listed in the following example can be configured. See `x264 --fullhelp` for a detailed explanation of the parameters.
+**OpenH264** section defines encoding parameters that will be passed to OpenH264. Only the parameters listed in the following example can be configured. 
 
 
 ```toml
@@ -107,5 +109,13 @@ MaxFrameRate = 60.0
 # inherits default
 [OpenH264.wan]
 ```
+The explanation for each parameter is as follows.
+
+* **EnableFrameSkip** - allows the encoder to skip frames in order to keep the bitrate within the limits if it is about to exceed the maximum bitrate set by MaxBitrate.
+* **MaxBitrate** - sets an upper limit on the bitrate in unit of bps. 
+* **TargetBitrate** - sets the desired average bitrate (in unit of bps) the encoder will attempt to achieve during the entire encoding process.
+* **MaxFrameRate** - sets the maximum frame rate that the encoder will process per second.
+
+You can define six separate parameter sets for each network connection type selected on the client side as well as x264. See **x264** section above for details.
 
 ## Known Issues
