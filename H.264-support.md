@@ -49,15 +49,13 @@ H.264 encoding is a part of [GFX](https://learn.microsoft.com/en-us/openspecs/wi
 ```toml
 [codec]
 order = [ "H.264", "RFX" ]
-
-# Specify a preferred H.264 encoder, "x264" or "OpenH264".
-# This parameter takes effect only when more than one encoder is
-# enabled at compile time. If only one encoder is enabled, the encoder
-# will be used regardless the value of this parameter.
 h264_encoder = "x264"
 ```
 
-**order** defines the priority of codecs. It is an array that contains `H.264`, `RFX`, or both.  xrdp negotiates available codecs with clients, the first codec that the client supports will be used.
+**order** defines the priority of codecs. It is an array that contains **H.264**, **RFX**, or both.  xrdp negotiates available codecs with clients, the first codec that the client supports will be used.
 
+**h264_encoder** specifies a preferred H.264 encoder, either **x264** or **OpenH264**. This parameter takes effect only when more than one encoder is enabled at compile time. If only one encoder is enabled at compile time, that encoder will be used, regardless of the value of this parameter. If the parameter is blank or invalid, it will default to x264.
+
+### x264
 
 ## Known Issues
