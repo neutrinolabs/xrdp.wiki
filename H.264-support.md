@@ -1,6 +1,6 @@
 # About xrdp's H.264/AVC support
 
-Since v0.10.2, xrdp has supported H.264 encoding in graphics remoting, a feature already supported in Windows-to-Windows remote desktop connections. H.264, also known as AVC (Advanced Video Coding), is a widely used video compression standard for high-definition video. 
+Since v0.10.2, xrdp has supported H.264 encoding in graphics remoting, a feature already available in Windows-to-Windows remote desktop connections. H.264, also known as AVC (Advanced Video Coding), is a widely used video compression standard for high-definition video. 
 
 xrdp with H.264 encoding provides a much smoother and more responsive experience compared to the previous versions when using graphics-intensive applications.
 
@@ -39,6 +39,11 @@ xrdp 0.10.2
 
 H.264 encoding is a part of [GFX](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/da5c75f9-cd99-450c-98c4-014a496942b0) extensions, so advanced settings can be configured in `gfx.toml`. As the filename indicates, this configuration file is in [TOML format](https://toml.io/), version v1.0.0.
 
+`gfx.toml` consists of the following sections:
+- codec
+- x264
+- OpenH264
+
 ### codec
 
 ```toml
@@ -51,6 +56,8 @@ order = [ "H.264", "RFX" ]
 # will be used regardless the value of this parameter.
 h264_encoder = "x264"
 ```
+
+**order** defines the priority of codecs. It is an array that contains `H.264`, `RFX`, or both.  xrdp negotiates available codecs with clients, the first codec that the client supports will be used.
 
 
 ## Known Issues
