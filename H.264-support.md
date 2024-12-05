@@ -85,6 +85,8 @@ List of available connection types:
 - broadband_low
 - modem
 
+Currently, xrdp does not support connection type autodetection. If autodetection is selected on the client side, it will be treated as if LAN is selected.
+
 ### OpenH264
 
 ## Known Issues
