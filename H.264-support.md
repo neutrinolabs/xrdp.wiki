@@ -58,4 +58,33 @@ h264_encoder = "x264"
 
 ### x264
 
+**x264** section defines encoding parameters that will be passed to x264. Only the parameters listed in the following example can be configured. See `x264 --fullhelp` for a detailed explanation of the parameters.
+
+```toml
+[x264.default]
+# NOTE: x264 specifies bitrate in unit of kbps.
+preset = "ultrafast"
+tune = "zerolatency"
+profile = "main"     # profile is forced to baseline if preset == ultrafast
+vbv_max_bitrate = 0
+vbv_buffer_size = 0
+fps_num = 60
+fps_den = 1
+[x264.lan]
+# inherits default
+[x264.wan]
+```
+
+You can define six separate parameter sets for each network connection type selected on the client side. First, define the default parameter set in `[x264.default]`. Each connection type will inherit the parameter set defined by default, unless explicitly overridden.
+
+List of available connection types:
+- lan
+- wan
+- broadband_high
+- satellite
+- broadband_low
+- modem
+
+### OpenH264
+
 ## Known Issues
