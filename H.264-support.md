@@ -46,6 +46,8 @@ H.264 encoding is a part of [GFX](https://learn.microsoft.com/en-us/openspecs/wi
 
 ### codec
 
+**codec** section defines priority of codecs and preferred H.264 encoder. 
+
 ```toml
 [codec]
 order = [ "H.264", "RFX" ]
@@ -88,5 +90,22 @@ List of available connection types:
 Currently, xrdp does not support connection type autodetection. If autodetection is selected on the client side, it will be treated as if LAN is selected.
 
 ### OpenH264
+
+
+**OpenH264** section defines encoding parameters that will be passed to OpenH264. Only the parameters listed in the following example can be configured. See `x264 --fullhelp` for a detailed explanation of the parameters.
+
+
+```toml
+[OpenH264.default]
+# NOTE: OpenH264 specifies bitrate in unit of bps, not kbps.
+EnableFrameSkip = false
+TargetBitrate = 20_000_000
+MaxBitrate =    0          # unspecified
+MaxFrameRate = 60.0
+
+[OpenH264.lan]
+# inherits default
+[OpenH264.wan]
+```
 
 ## Known Issues
