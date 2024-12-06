@@ -12,6 +12,9 @@ According to developers' quick testing results, x264 provides a smoother experie
 
 ## Supported Clients
 
+- mstsc.exe, bundled with Windows 10/11
+
+
 ## Prerequisites
 
 Please check if xrdp has been compiled with H.264 enabled. 
