@@ -6,6 +6,12 @@ Please consider sponsoring or making a donation to the project if you like xrdp.
 
 ## Highlights
 
+### H.264 encoding
+
+We’re very excited to announce that xrdp has supported H.264 encoding in graphics remoting since v0.10.2. xrdp with H.264 encoding reduces the amount of data transmitted over the network and provides a much smoother and more responsive experience compared to previous versions when using graphics-intensive applications.
+
+See [[H.264 encoding]] page on the wiki for details and also check the [[Known Issues|H.264 encoding#Known-Issues]] section.
+
 ## Security fixes
 None
 
