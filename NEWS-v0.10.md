@@ -2,6 +2,8 @@
 
 ## General announcements
 
+[Power Up Privacy](https://powerupprivacy.com/) and @CyberTrust sponsored H.264 encoding (mentioned later).  We greatly appreciate the sponsorship. 
+
 Please consider sponsoring or making a donation to the project if you like xrdp. We accept financial contributions via [Open Collective](https://opencollective.com/xrdp-project). Direct donations to each developer via GitHub Sponsors are also welcomed.
 
 ## Highlights
@@ -35,7 +37,7 @@ None
 
 ## Changes for users
 
-* Some new configuration parameters for H.264 has been added to `xrdp.ini`. Make sure to merge the new `xrdp.ini` with old one when updating from v0.10.1 to v0.10.2.
+* Some new configuration parameters for H.264 has been added to `xrdp.ini` (#3317). Make sure to merge the new `xrdp.ini` with old one when updating from v0.10.1 to v0.10.2.
 * If moving from v0.9.x, read the v0.10.0 release note.
 
 ## Changes for packagers or developers
