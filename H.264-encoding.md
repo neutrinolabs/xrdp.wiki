@@ -129,3 +129,5 @@ The explanation for each parameter is as follows.
 You can define six separate parameter sets for each network connection type selected on the client side as well as x264. See **x264** section above for details.
 
 ## Known Issues
+
+- The client bundled with Windows (mstsc.exe) cannot display H.264 encoded screen if a single screen exceeds 4096 pixels or the height exceeds 2304 pixels. This limitation does not apply to the total screen size in the case of a multi-screen setup, but only the screens that exceed the size will not be displayed.
