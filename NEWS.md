@@ -25,6 +25,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Supported clients can now skip channel join messages (#3261)
 * xorgxrdp version mismatches are now displayed to the user immediately rather than a 'blue screen' (#3197)
 * Support for Colemak keyboard (#2192 #3319)
+* The statvfs system call is now supported on the FUSE filesystem (#3304)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
@@ -52,6 +53,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Fixed a regression in support for non-resizeable VNC sessions (#3239)
 * A regression in chansrv functionality when used in standalone mode for VNC sessions has been fixed (#3243). This was introduced by the move to the v0.10.x sockets dir layout
 * A problem where waitforx was hanging on a network connection with some network configurations has been fixed (#3297 #3336)
+* The KDE Dolphin file manager can now save files to a mapped drive (#3300)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
