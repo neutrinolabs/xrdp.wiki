@@ -12,6 +12,8 @@ We’re very excited to announce that xrdp has supported H.264 encoding in graph
 
 See [[H.264 encoding]] page on the wiki for details and also check the [[Known Issues|H.264 encoding#Known-Issues]] section.
 
+### Unprivileged xrdp daemon
+
 ## Security fixes
 None
 
@@ -32,12 +34,13 @@ None
 * Remove xrdp_sec_in_mcs_data() function (#3273)
 
 ## Changes for users
-* None since v0.10.0.
+
 * If moving from v0.9.x, read the v0.10.0 release note.
 
 ## Changes for packagers or developers
 
 * `xrdp.ini` and `sesman.ini` are now dynamically substituted during the build process (it was not working as intended before) (#3187 #3188)
+* Running xrdp daemon as unprivileged user is now supported officially but it is optional. It requires some adjustment for permissions of directory/files. We recommend to provide migration document to users if you enable unprivileged daemon by default. 
 * If moving from v0.9.x, read the v0.10.0 release note.
 
 -----------------------
