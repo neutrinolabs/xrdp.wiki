@@ -35,6 +35,7 @@ None
 
 ## Changes for users
 
+* Some new configuration parameters for H.264 has been added to `xrdp.ini`. Make sure to merge the new `xrdp.ini` with old one when updating from v0.10.1 to v0.10.2.
 * If moving from v0.9.x, read the v0.10.0 release note.
 
 ## Changes for packagers or developers
