@@ -12,13 +12,13 @@ Please consider sponsoring or making a donation to the project if you like xrdp.
 
 We’re very excited to announce that xrdp has supported H.264 encoding in graphics remoting since v0.10.2. xrdp with H.264 encoding reduces the amount of data transmitted over the network and provides a much smoother and more responsive experience compared to previous versions when using graphics-intensive applications.
 
-See [[H.264 encoding]] page on the wiki for details and also check the [[Known Issues|H.264 encoding#Known-Issues]] section.
+For details, see the [[H.264 encoding]] page on the wiki and also check the [[Known Issues|H.264 encoding#Known-Issues]] section.
 
 ### Unprivileged xrdp daemon
 
 Since v0.10.2, xrdp officially supports running `xrdp` daemon as an unprivileged user. `xrdp-sesman` daemon still needs to be run as a privileged user because it handles user authentication and session management.
 
-Running `xrdp` daemon as an unprivileged user requires some adjustment, such as user/group and files/directory permissions. We have bundled a script named `xrdp-chkpriv` with xrdp to check if it is ready to run `xrdp` as an unprivileged user. The script is typically installed into `/usr/share/xrdp/xrdp-chkpriv`. See also `xrdp.ini` for more information on configuration.
+Running `xrdp` daemon as an unprivileged user requires some adjustment, such as user/group and files/directory permissions. We have bundled a script named `xrdp-chkpriv` with xrdp to check if it is ready to run `xrdp` as an unprivileged user. The script is typically installed into `/usr/share/xrdp/xrdp-chkpriv`. See also `xrdp.ini` for more configuration information.
 
 ## Security fixes
 None
@@ -26,6 +26,7 @@ None
 ## New features
 * FUSE operations can now use direct I/O to bypass the block cache (#3260)
 * Supported clients can now skip channel join messages (#3282)
+* Frame capture interval (frame rate) can now be configured separately via xrdp for H.264 and RFX (neutrinolabs/xorgxrdp#347 #3317)
 
 ## Bug fixes
 * Redirector improvements. Removed some unnecessary limitations on filename lengths, and improved compatibility with FreeRDP (#3165 #3194). Special thanks to @tsz8899 for raising this and working with the team.
