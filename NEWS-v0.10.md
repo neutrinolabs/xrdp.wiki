@@ -27,6 +27,7 @@ None
 * FUSE operations can now use direct I/O to bypass the block cache (#3260)
 * Supported clients can now skip channel join messages (#3282)
 * Frame capture interval (frame rate) can now be configured separately via xrdp for H.264 and RFX (neutrinolabs/xorgxrdp#347 #3317)
+* The statvfs system call is now supported on the FUSE filesystem (#3304)
 
 ## Bug fixes
 * Redirector improvements. Removed some unnecessary limitations on filename lengths, and improved compatibility with FreeRDP (#3165 #3194). Special thanks to @tsz8899 for raising this and working with the team.
@@ -35,6 +36,7 @@ None
 * Fixed a regression in support for non-resizeable VNC sessions (#3242)
 * A regression in chansrv functionality when used in standalone mode for VNC sessions has been fixed (#3283). This was introduced by the move to the v0.10.x sockets dir layout
 * Fix AltGr on Spanish keyboard (#3313)
+* The KDE Dolphin file manager can now save files to a mapped drive (#3300)
 
 ## Internal changes
 * CI version updates : cppcheck to v2.15.0 and astyle to 3.4.14 (#3232 #3309 #3314)
