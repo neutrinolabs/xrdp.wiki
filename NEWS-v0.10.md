@@ -28,6 +28,7 @@ None
 * Supported clients can now skip channel join messages (#3282)
 * Frame capture interval (frame rate) can now be configured separately via xrdp for H.264 and RFX (neutrinolabs/xorgxrdp#347 #3317)
 * The statvfs system call is now supported on the FUSE filesystem (#3304)
+* A path can now be specified for the chansrv log file (#3344)
 
 ## Bug fixes
 * Redirector improvements. Removed some unnecessary limitations on filename lengths, and improved compatibility with FreeRDP (#3165 #3194). Special thanks to @tsz8899 for raising this and working with the team.
@@ -52,6 +53,7 @@ None
 * `xrdp.ini` and `sesman.ini` are now dynamically substituted during the build process (it was not working as intended before) (#3187 #3188)
 * Running xrdp daemon as an unprivileged user is now supported officially. It is optional but consider creating a user/group for `xrdp` daemon in the post-install script or an appropriate location.
 * If moving from v0.9.x, read the v0.10.0 release note.
+* the libfuse version required is now > 3.1.0 (#3284)
 
 -----------------------
 
