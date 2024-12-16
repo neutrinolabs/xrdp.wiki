@@ -15,9 +15,10 @@ According to developers' quick testing results, x264 provides a smoother experie
 The clients listed here are those that the developers used for testing. Other clients not mentioned in this list may also support H.264. Please refer to each client's documents for details. 
 
 - mstsc.exe, bundled with Windows 10/11
-- FreeRDP
+- [FreeRDP](https://github.com/FreeRDP/FreeRDP)
     - other FreeRDP-based open-source RDP clients
-
+- [Windows App (previously named Microsoft Remote Desktop)](https://apps.apple.com/jp/app/windows-app/id1295203466) for Mac
+    - Android/iOS version doesn't support H.264
 
 ## Prerequisites
 
