@@ -18,7 +18,7 @@ For details, see the [[H.264 encoding]] page on the wiki and also check the [[Kn
 
 Since v0.10.2, xrdp officially supports running `xrdp` daemon as an unprivileged user. `xrdp-sesman` daemon still needs to be run as a privileged user because it handles user authentication and session management.
 
-Running `xrdp` daemon as an unprivileged user requires some adjustment, such as user/group and files/directory permissions. We have bundled a script named `xrdp-chkpriv` with xrdp to check if it is ready to run `xrdp` as an unprivileged user. The script is typically installed into `/usr/share/xrdp/xrdp-chkpriv`. See also `xrdp.ini` for more configuration information.
+Running `xrdp` daemon as an unprivileged user requires some adjustment, such as user/group and files/directory permissions. We have bundled a script named `xrdp-chkpriv` with xrdp to check if it is ready to run `xrdp` as an unprivileged user. The script is typically installed into `/usr/share/xrdp/xrdp-chkpriv`. See also the man page of `xrdp.ini` for more configuration information.
 
 ## Security fixes
 None
