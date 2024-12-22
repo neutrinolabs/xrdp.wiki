@@ -47,16 +47,17 @@ xrdp 0.10.2
 
 ### For package maintainers
 
-We recommend adding both `--enable-x264` and `--enable-openh264` to configure options if both encoders are available in the package repository. Then users can choose which encoder they prefer to use, either x264 or OpenH264.
+We recommend adding both `--enable-x264` and `--enable-openh264` to configure options if both encoders are available in the package repository. Then users can choose which encoder they prefer, either x264 or OpenH264.
 
 ## Advanced Settings
 
-H.264 encoding is a part of [GFX](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/da5c75f9-cd99-450c-98c4-014a496942b0) extensions, so advanced settings can be configured in `gfx.toml`. As the filename indicates, this configuration file is in [TOML format](https://toml.io/), version v1.0.0.
+H.264 encoding is a part of [GFX](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-rdpegfx/da5c75f9-cd99-450c-98c4-014a496942b0) extensions, so advanced settings can be configured in `gfx.toml`. See also the man page of `gfx.toml`.  As the filename indicates, this configuration file is in [TOML format](https://toml.io/), version v1.0.0. 
 
 `gfx.toml` consists of the following sections:
 - codec
 - x264
 - OpenH264
+
 
 ### codec
 
