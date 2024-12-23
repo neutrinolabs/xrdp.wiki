@@ -4,7 +4,7 @@
 
 [Power Up Privacy](https://powerupprivacy.com/) and @CyberTrust sponsored H.264 encoding (mentioned later).  We greatly appreciate the sponsorship. 
 
-Please consider sponsoring or making a donation to the project if you like xrdp. We accept financial contributions via [Open Collective](https://opencollective.com/xrdp-project). Direct donations to each developer via GitHub Sponsors are also welcomed.
+If you like xrdp, please consider sponsoring or donating to the project. We accept financial contributions through [Open Collective](https://opencollective.com/xrdp-project), and direct donations to individual developers via GitHub Sponsors are also welcome.
 
 ## Highlights
 
@@ -18,7 +18,7 @@ For details, see the [[H.264 encoding]] page on the wiki and also check the [[Kn
 
 Since v0.10.2, xrdp officially supports running `xrdp` daemon as an unprivileged user. `xrdp-sesman` daemon still needs to be run as a privileged user because it handles user authentication and session management.
 
-Running `xrdp` daemon as an unprivileged user requires some adjustment, such as user/group and files/directory permissions. We have bundled a script named `xrdp-chkpriv` with xrdp to check if it is ready to run `xrdp` as an unprivileged user. The script is typically installed into `/usr/share/xrdp/xrdp-chkpriv`. See also the man page of `xrdp.ini` for more configuration information.
+Running `xrdp` daemon as an unprivileged user requires some adjustments, such as user/group and files/directory permissions. We have bundled a script named `xrdp-chkpriv` with xrdp to check if it is ready to run `xrdp` as an unprivileged user. The script is typically installed into `/usr/share/xrdp/xrdp-chkpriv`. See also the man page of `xrdp.ini` for more configuration information.
 
 ## Security fixes
 None
@@ -46,13 +46,13 @@ None
 
 ## Changes for users
 
-* Some new configuration parameters for H.264 has been added to `xrdp.ini` (#3317). Make sure to merge the new `xrdp.ini` with old one when updating from v0.10.1 to v0.10.2.
+* `xrdp.ini` has some new configuration parameters for H. 264 (#3317). When updating from v0.10.1 to v0.10.2, make sure to merge the new `xrdp.ini` with the old one.
 * If moving from v0.9.x, read the v0.10.0 release note.
 
 ## Changes for packagers or developers
 
 * `xrdp.ini` and `sesman.ini` are now dynamically substituted during the build process (it was not working as intended before) (#3187 #3188)
-* Running xrdp daemon as an unprivileged user is now supported officially. It is optional but consider creating a user/group for `xrdp` daemon in the post-install script or an appropriate location.
+* Running xrdp daemon as an unprivileged user is now officially supported. It is optional but consider creating a user/group for `xrdp` daemon in the post-install script or an appropriate location.
 * The libfuse version required is now > 3.1.0 (#3284)
 * If moving from v0.9.x, read the v0.10.0 release note.
 
