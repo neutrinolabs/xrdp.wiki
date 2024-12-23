@@ -53,8 +53,9 @@ None
 
 * `xrdp.ini` and `sesman.ini` are now dynamically substituted during the build process (it was not working as intended before) (#3187 #3188)
 * Running xrdp daemon as an unprivileged user is now supported officially. It is optional but consider creating a user/group for `xrdp` daemon in the post-install script or an appropriate location.
+* The libfuse version required is now > 3.1.0 (#3284)
 * If moving from v0.9.x, read the v0.10.0 release note.
-* the libfuse version required is now > 3.1.0 (#3284)
+
 
 -----------------------
 
