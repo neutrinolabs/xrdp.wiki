@@ -57,7 +57,6 @@ None
 * The libfuse version required is now > 3.1.0 (#3284)
 * If moving from v0.9.x, read the v0.10.0 release note.
 
-
 -----------------------
 
 # Release notes for xrdp v0.10.1 (2024/07/31)
