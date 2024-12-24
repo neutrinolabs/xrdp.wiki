@@ -27,6 +27,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Support for Colemak keyboard (#2192 #3319)
 * The statvfs system call is now supported on the FUSE filesystem (#3304)
 * A path can now be specified for the chansrv log file (#3345)
+* Add Czech keyboard (#3348 #3359)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
