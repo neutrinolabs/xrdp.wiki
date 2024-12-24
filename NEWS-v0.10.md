@@ -29,6 +29,7 @@ None
 * Frame capture interval (frame rate) can now be configured separately via xrdp for H.264 and RFX (neutrinolabs/xorgxrdp#347 #3317)
 * The statvfs system call is now supported on the FUSE filesystem (#3304)
 * A path can now be specified for the chansrv log file (#3344)
+* Add Czech keyboard (#3348 #3358)
 
 ## Bug fixes
 * Redirector improvements. Removed some unnecessary limitations on filename lengths, and improved compatibility with FreeRDP (#3165 #3194). Special thanks to @tsz8899 for raising this and working with the team.
