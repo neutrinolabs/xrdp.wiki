@@ -27,6 +27,7 @@ Configuring the xrdp server:
 Codecs:
 * RemoteFX codec 
 * TurboJPEG codec (using NeutrinoRDP client only)
+* [H.264 codec](/neutrinolabs/xrdp/wiki/H.264-encoding) (since v0.10.2)
 
 ## Known issues
 * [Known issues with RDP clients](/neutrinolabs/xrdp/wiki/RDP-clients-support-issues)
