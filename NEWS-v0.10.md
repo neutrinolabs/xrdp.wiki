@@ -1,3 +1,27 @@
+# Release notes for xrdp v0.10.3 (2025/MM/DD)
+
+## General announcements
+
+If you like xrdp, please consider sponsoring or donating to the project. We accept financial contributions through [Open Collective](https://opencollective.com/xrdp-project), and direct donations to individual developers via GitHub Sponsors are also welcome.
+
+## Security fixes
+None
+
+## New features
+None
+
+## Bug fixes
+None
+
+## Internal changes
+None
+
+## Changes for users
+
+## Changes for packagers or developers
+
+-----------------------
+
 # Release notes for xrdp v0.10.2 (2024/12/24)
 
 ## General announcements
