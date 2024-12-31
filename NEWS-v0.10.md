@@ -8,7 +8,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 None
 
 ## New features
-None
+* The number of threads assigned to the x264 encoder can now be configured (#3366 #3367)
 
 ## Bug fixes
 None
