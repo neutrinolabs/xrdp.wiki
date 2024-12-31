@@ -19,6 +19,7 @@ None
 ## Changes for users
 
 ## Changes for packagers or developers
+* The config file subdirectory (`xrdp` part of `/etc/xrdp`) can now be configured (#3369)
 
 -----------------------
 
