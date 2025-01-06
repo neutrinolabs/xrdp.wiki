@@ -58,6 +58,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * A problem where waitforx was hanging on a network connection with some network configurations has been fixed (#3297 #3336)
 * The KDE Dolphin file manager can now save files to a mapped drive (#3300)
 * pam_limits.so is now included explicitly for Debian and derivatives (#3343)
+* Fix potential memory leaks (#3363 #3378)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
