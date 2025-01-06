@@ -11,7 +11,7 @@ None
 * The number of threads assigned to the x264 encoder can now be configured (#3366 #3367)
 
 ## Bug fixes
-None
+* Fix potential memory leaks (#3380)
 
 ## Internal changes
 None
