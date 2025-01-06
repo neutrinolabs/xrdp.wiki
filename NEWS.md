@@ -72,6 +72,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * (librfxcodec) Remove use of __m128i_u (neutrinolabs/rfxcodec#69)
 * Add coverrity scan (#3059)
 * Remove xrdp_sec_in_mcs_data() function (#3263)
+* os_calls functions time1() and time2() have been removed (fixing a potential Y2038 issue) and time3() has been replaced with a standards-compliant `g_get_elapsed_ms()`.
 
 
 ## Known issues
