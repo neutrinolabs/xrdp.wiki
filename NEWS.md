@@ -29,6 +29,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * A path can now be specified for the chansrv log file (#3345)
 * Add Czech keyboard (#3348 #3359)
 * The number of threads assigned to the x264 encoder can now be configured (#3366 #3368)
+* The colon in a share name passed from the client can be replaced with another character (#3382)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
