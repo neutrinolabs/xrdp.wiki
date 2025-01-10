@@ -9,6 +9,7 @@ None
 
 ## New features
 * The number of threads assigned to the x264 encoder can now be configured (#3366 #3367)
+* The colon in a share name passed from the client can be replaced with another character (#3389)
 
 ## Bug fixes
 * Fix potential memory leaks (#3380 #3388)
