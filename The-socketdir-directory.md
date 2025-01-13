@@ -18,8 +18,11 @@ The symbol `$UID` means a numeric user-ID and the symbol `$SockdirGroup` is the 
 | File   |  Permissions | Owner:group | More info  |
 |:--     | :--          | :--      | :--      |
 | `sesman.socket` | 666 | `root:root` | Used to contact `sesman` |
+| `sesman.socket.r/` | 700 | `root:root` | Recovery directory for `sesman.socket` |
 | `.sesman.socket.lock` | 600 | `root:root` | Lock file for `sesman.socket` |
 | `<uid>` | 2750 | `$uid`:`$SockdirGroup` | Per-user sesson sockets (one per user) |
+
+The recovery directory is not present in all v0.10.x versions. It contains sockets created by `sesexec` processes which allow a restarted sesman to discover existing user sessions.
 
 The setgid bit is set on the per-user directories. This allows the sockets created within these directories to have a group ownership of `$SockdirGroup` rather than the primary group of the user - see [#3011](neutrinolabs/xrdp#3011) for details.
 
