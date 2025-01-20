@@ -13,6 +13,7 @@ None
 
 ## Bug fixes
 * Fix potential memory leaks (#3380 #3388)
+* Documentation fixes (#3403)
 
 ## Internal changes
 None
