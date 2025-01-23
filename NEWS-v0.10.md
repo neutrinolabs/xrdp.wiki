@@ -4,12 +4,17 @@
 
 If you like xrdp, please consider sponsoring or donating to the project. We accept financial contributions through [Open Collective](https://opencollective.com/xrdp-project), and direct donations to individual developers via GitHub Sponsors are also welcome.
 
+Experimental support for utmp/wtmp file is provided in this release. If you use this, be aware that these files are only updated when an xrdp session is created or destroyed. Disconnections and reconnections to the same session are not tracked. In particular:-
+* the FROM address for a client (as shown by the `w` command) reflects the IP address of the client at the time of creation, and not the address of the currently connected client.
+* Sessions started by the `xrdp-sesrun` command do not have a FROM address.
+
 ## Security fixes
 None
 
 ## New features
 * The number of threads assigned to the x264 encoder can now be configured (#3366 #3367)
 * The colon in a share name passed from the client can be replaced with another character (#3389)
+* Experimental support for utmp/wtmp is backported from devel. Thanks to @mlewissmith for this contribution.
 
 ## Bug fixes
 * Fix potential memory leaks (#3380 #3388)
@@ -82,6 +87,7 @@ None
 * `xrdp.ini` and `sesman.ini` are now dynamically substituted during the build process (it was not working as intended before) (#3187 #3188)
 * Running xrdp daemon as an unprivileged user is now officially supported. It is optional but consider creating a user/group for `xrdp` daemon in the post-install script or an appropriate location.
 * The libfuse version required is now > 3.1.0 (#3284)
+* The `--enable-utmp` needs to be added to enable UTMP support.
 * If moving from v0.9.x, read the v0.10.0 release note.
 
 -----------------------
