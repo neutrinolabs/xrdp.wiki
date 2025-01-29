@@ -65,6 +65,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * pam_limits.so is now included explicitly for Debian and derivatives (#3343)
 * Fix potential memory leaks (#3363 #3378 #3387)
 * Documentation fixes (#3402)
+* Various Coverity warnings have been addressed (#3394 #3410)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
