@@ -19,6 +19,7 @@ None
 ## Bug fixes
 * Fix potential memory leaks (#3380 #3388)
 * Documentation fixes (#3403)
+* * Various Coverity warnings have been addressed (#3411)
 
 ## Internal changes
 None
