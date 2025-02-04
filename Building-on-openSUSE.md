@@ -2,7 +2,7 @@
 ## Required Packages for Building xrdp and xorgxrdp
 
 ```
-sudo zypper install git autoconf automake libtool make gcc gcc-c++ libX11-devel libXfixes-devel libxkbfile-devel libXrandr-devel fuse-devel patch flex bison libxslt-tools  openssl-devel pam-devel nasm xorg-x11-server-sdk libmp3lame-devel  libXfont2-devel
+sudo zypper install git autoconf automake libtool make gcc gcc-c++ libX11-devel libXfixes-devel libxkbfile-devel libXrandr-devel fuse3-devel patch flex bison libxslt-tools  openssl-devel pam-devel nasm xorg-x11-server-sdk libmp3lame-devel  libXfont2-devel
 ```
 ## Get the sources
 ```
