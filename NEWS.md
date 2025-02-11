@@ -74,7 +74,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * GFX memory usage for large screens is greatly improved (cherry-pick of #3013)
 * librfxcodec SSE2 performance improvements (#3031)
 * Compiler option `-Wmissing-prototypes` is now enabled for gcc and clang (#2829)
-* FreeBSD CI bumped to 13.3 (#3104)
+* FreeBSD CI bumped to 14.2 (#3104 #3428)
 * CI version updates : cppcheck to v2.16.0 and astyle to 3.4.14 (#3037 #3291 #3312)
 * (librfxcodec) Remove use of __m128i_u (neutrinolabs/rfxcodec#69)
 * Add coverrity scan (#3059)
