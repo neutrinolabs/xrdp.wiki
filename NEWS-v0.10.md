@@ -20,7 +20,9 @@ None
 ## Bug fixes
 * Fix potential memory leaks (#3380 #3388)
 * Documentation fixes (#3403)
-* * Various Coverity warnings have been addressed (#3411)
+* Various Coverity warnings have been addressed (#3411)
+* xrdp now copes with a mis-installed openh264 encoder (#3405 #3432)
+
 
 ## Internal changes
 None
