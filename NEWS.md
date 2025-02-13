@@ -67,6 +67,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Fix potential memory leaks (#3363 #3378 #3387)
 * Documentation fixes (#3402)
 * Various Coverity warnings have been addressed (#3394 #3410 #3421)
+* xrdp now copes with a mis-installed openh264 encoder (#3405 #3413)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
