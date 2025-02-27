@@ -77,7 +77,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * librfxcodec SSE2 performance improvements (#3031)
 * Compiler option `-Wmissing-prototypes` is now enabled for gcc and clang (#2829)
 * FreeBSD CI bumped to 14.2 (#3104 #3428)
-* CI version updates : cppcheck to v2.16.0 and astyle to 3.4.14 (#3037 #3291 #3312)
+* CI version updates : cppcheck to v2.17.1 and astyle to 3.4.14 (#3037 #3291 #3312 #3439)
 * (librfxcodec) Remove use of __m128i_u (neutrinolabs/rfxcodec#69)
 * Add coverrity scan (#3059)
 * Remove xrdp_sec_in_mcs_data() function (#3263)
