@@ -35,6 +35,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Add Hungarian keyboard (#3424 #3429)
 * The number of threads assigned to the x264 encoder can now be configured (#3366 #3368)
 * The colon in a share name passed from the client can be replaced with another character (#3382)
+* Add an option to allow XAUTHORITY to be moved away from $HOME (#3393)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
