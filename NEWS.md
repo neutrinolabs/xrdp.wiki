@@ -70,6 +70,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Various Coverity warnings have been addressed (#3394 #3410 #3421)
 * xrdp now copes with a mis-installed openh264 encoder (#3405 #3413)
 * FreeBSD: xrdp now avoids creating sessions with the same display number as forwarded X session over ssh (#3381 #3390)
+* sesman can now be restarted without losing information about sessions (#800 #3346)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
