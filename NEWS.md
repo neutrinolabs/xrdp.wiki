@@ -36,6 +36,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * The number of threads assigned to the x264 encoder can now be configured (#3366 #3368)
 * The colon in a share name passed from the client can be replaced with another character (#3382)
 * Add an option to allow XAUTHORITY to be moved away from $HOME (#3393)
+* users in the TerminalServerAdmins group now have additional administrative privileges via xrdp-sesadmin (#3351)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
