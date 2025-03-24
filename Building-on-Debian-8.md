@@ -1,9 +1,8 @@
 # Introduction
-These are steps for building xrdp 0.9.x and xorgxrdp 0.9.x, on debian 8 and later.
+These are steps for building xrdp 0.10.x and xorgxrdp 0.10.x, on debian 8 and later.
  
 xrdp can use one of these backends: 
 * `xorgxrdp`: use the existing `Xorg` installation and add a module `xorgxrdp` for providing modules for RDP suppport
-* `X11rdp`: a dedicated X server compiled from sources for `xrdp`
 * `Xvnc`: a VNC server with X11 support
 
 The preferred backend is `xorgxrdp`.  
@@ -57,7 +56,7 @@ sudo ln -s /usr/local/sbin/xrdp{,-sesman} /usr/sbin
 # Build & Install xorgxrdp
 
 ## Get the sources 
-Check https://github.com/neutrinolabs/xorgxrdp/releases/latest to find the latest version
+Check https://github.com/neutrinolabs/xorgxrdp/releases/latest to find the version of `xorgxrdp` which works with your version of `xrdp`.
 ```bash
 XORG_XRDP_SRC_DIR="${PWD}"/xorgxrdp
 wget https://github.com/neutrinolabs/xorgxrdp/releases/download/v0.2.4/xorgxrdp-0.2.4.tar.gz
@@ -77,20 +76,12 @@ sudo make install
 ```
 
 # Configure xrdp
- - Generate certificate `/etc/xrdp/{cert,key}.pem` if you don't want to use the self-signed certificat
- - Edit `/etc/xrdp/xrdp.ini` and `/etc/xrdp/sesman.ini` to match your needs
+ - Generate certificate `/etc/xrdp/{cert,key}.pem` if you don't want to use the self-signed certificate
+ - Edit `/etc/xrdp/xrdp.ini` and `/etc/xrdp/sesman.ini` to match your needs. In particular:-
+   - for `xorgxrdp` installations, in `/etc/xrdp/sesman.ini`, replace `param=Xorg` with `param=/usr/lib/xorg/Xorg`. The comments in the file will tell you what to do.
 
 # Start xrdp
 ```bash
 sudo systemctl enable xrdp
 sudo service xrdp start
-```
-
-# Compilation of X11rdp
-If you don't want to use the xorgxrdp module, you can still build a local Xserver dedicated to xrdp: X11rdp.
-
-```bash
-cd "${XRDP_SRC_DIR}"/xorg/X11R7.6"
-./buildx.sh /opt/X11rdp
-sudo ln -s /opt/X11rdp/bin/X11rdp /usr/bin
 ```
