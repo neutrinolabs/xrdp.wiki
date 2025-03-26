@@ -16,6 +16,7 @@ None
 * The colon in a share name passed from the client can be replaced with another character (#3389)
 * Experimental support for utmp/wtmp is backported from devel. Thanks to @mlewissmith for this contribution.
 * Add Hungarian keyboard (#3424 #3430)
+* Improved keyboard fallback logic for xorgxrdp results in better support for some keyboard variants (e.g. Brazil ABNT2) #3478
 
 ## Bug fixes
 * Fix potential memory leaks (#3380 #3388)
