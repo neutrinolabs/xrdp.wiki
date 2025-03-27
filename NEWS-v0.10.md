@@ -17,12 +17,14 @@ None
 * Experimental support for utmp/wtmp is backported from devel. Thanks to @mlewissmith for this contribution.
 * Add Hungarian keyboard (#3424 #3430)
 * Improved keyboard fallback logic for xorgxrdp results in better support for some keyboard variants (e.g. Brazil ABNT2) #3478
+* A new session type (Xvnc over Unix Domain Socket) has been added. Although intended primarily for Enterprise FIPS installations which use the Xvnc backend, this can be used with TigerVNC on any platform to improve security (#3453)
 
 ## Bug fixes
 * Fix potential memory leaks (#3380 #3388)
 * Documentation fixes (#3403)
 * Various Coverity warnings have been addressed (#3411 #3423)
 * xrdp now copes with a mis-installed openh264 encoder (#3405 #3432)
+* Bug #2518 which affects FIPS-compliant Enterprise installations can be addressed by using the new 'Xvnc over UDS' session type (#3453)
 
 
 ## Internal changes
@@ -32,6 +34,7 @@ None
 
 ## Changes for packagers or developers
 * The config file subdirectory (`xrdp` part of `/etc/xrdp`) can now be configured (#3369)
+* Packagers using TigerVNC to provide the Xvnc backend may wish to configure the 'Xvnc over UDS' session type as a default by using a `code=1` line in xrdp.ini. Instructions are provided in the released xrdp.ini file.
 
 -----------------------
 
