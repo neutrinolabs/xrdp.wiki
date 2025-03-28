@@ -25,6 +25,7 @@ None
 * Various Coverity warnings have been addressed (#3411 #3423)
 * xrdp now copes with a mis-installed openh264 encoder (#3405 #3432)
 * Bug #2518 which affects FIPS-compliant Enterprise installations can be addressed by using the new 'Xvnc over UDS' session type (#3453)
+* FreeBSD: xrdp now avoids creating sessions with the same display number as forwarded X session over ssh (#3381 #3456)
 
 
 ## Internal changes
