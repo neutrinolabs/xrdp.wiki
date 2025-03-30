@@ -32,6 +32,7 @@ None
 * FreeBSD CI bumped to 14.2 (#3427)
 
 ## Changes for users
+None
 
 ## Changes for packagers or developers
 * The config file subdirectory (`xrdp` part of `/etc/xrdp`) can now be configured (#3369)
