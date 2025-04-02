@@ -39,6 +39,8 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * users in the TerminalServerAdmins group now have additional administrative privileges via xrdp-sesadmin (#3351)
 * Improved keyboard fallback logic for xorgxrdp results in better support for some keyboard variants (e.g. Brazil ABNT2) #3476
 * A new session type (Xvnc over Unix Domain Socket) has been added. Although intended primarily for Enterprise FIPS installations which use the Xvnc backend, this can be used with TigerVNC on any platform to improve security (#3452)
+* A new `StartupWaitTime` parameter has been added. This allows sesman to detect when a session fails to start correctly, and inform the user (#3483)
+* The VNC back-end interface now understands RFB versions 3.7 and 3.8, in addition to version 3.3 (#3460)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
@@ -75,6 +77,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * xrdp now copes with a mis-installed openh264 encoder (#3405 #3413)
 * FreeBSD: xrdp now avoids creating sessions with the same display number as forwarded X session over ssh (#3381 #3390)
 * sesman can now be restarted without losing information about sessions (#800 #3346)
+* A race condition at chansrv startup which can result in chansrv not being killed has been addressed (#3481)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
@@ -86,9 +89,10 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * FreeBSD CI bumped to 14.2 (#3104 #3428)
 * CI version updates : cppcheck to v2.17.1 and astyle to 3.4.14 (#3037 #3291 #3312 #3439)
 * (librfxcodec) Remove use of __m128i_u (neutrinolabs/rfxcodec#69)
-* Add coverrity scan (#3059)
+* Add coverity scan (#3059)
 * Remove xrdp_sec_in_mcs_data() function (#3263)
 * os_calls functions time1() and time2() have been removed (fixing a potential Y2038 issue) and time3() has been replaced with a standards-compliant `g_get_elapsed_ms()`.
+* The BSD `strlcpy()` function is now used internally (#3477)
 
 
 ## Known issues
