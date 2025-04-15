@@ -39,7 +39,7 @@ This script is only regularly tested on Github's latest x86_64 CI version of Ubu
 
 ## Build
 
-Note: adapt the `configure` line bellow to activate your needed features:
+Note: adapt the `configure` line below to activate your needed features:
 
 ```bash
 ./bootstrap
