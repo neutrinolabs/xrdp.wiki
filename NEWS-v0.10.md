@@ -15,7 +15,7 @@ None
 None
 
 ## Bug fixes
-None
+* systemd detection has been improved on Debian-based systems (#3497 #3502)
 
 ## Internal changes
 None
