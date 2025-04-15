@@ -43,7 +43,11 @@ Note: adapt the `configure` line bellow to activate your needed features:
 
 ```bash
 ./bootstrap
-./configure --enable-ibus --enable-ipv6 --enable-jpeg --enable-fuse --enable-mp3lame --enable-fdkaac --enable-opus --enable-rfxcodec --enable-painter --enable-pixman --enable-utmp -with-imlib2 --with-freetype2 --enable-tests --enable-x264 --enable-openh264
+./configure --with-systemdsystemunitdir=/usr/lib/systemd/system \
+    --enable-ibus --enable-ipv6 --enable-jpeg --enable-fuse --enable-mp3lame \
+    --enable-fdkaac --enable-opus --enable-rfxcodec --enable-painter \
+    --enable-pixman --enable-utmp -with-imlib2 --with-freetype2 \
+    --enable-tests --enable-x264 --enable-openh264
 make
 ```
 
