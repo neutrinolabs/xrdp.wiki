@@ -1,0 +1,1 @@
+This page has [moved](/neutrinolabs/xrdp/wiki/Building-on-Debian--(or-Ubuntu,-etc))
