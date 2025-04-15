@@ -1,5 +1,5 @@
 # Introduction
-These are steps for building xrdp 0.10.x and xorgxrdp 0.10.x, on debian 8 and later, including Ubuntu.
+These are steps for building xrdp 0.10.x and xorgxrdp 0.10.x, on Debian and derivatives, including Ubuntu.
  
 xrdp can use one of these backends: 
 * `xorgxrdp`: use the existing `Xorg` installation and add a module `xorgxrdp` for providing modules for RDP suppport
