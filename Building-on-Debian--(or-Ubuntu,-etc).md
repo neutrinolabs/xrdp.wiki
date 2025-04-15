@@ -51,6 +51,8 @@ Note: adapt the `configure` line bellow to activate your needed features:
 make
 ```
 
+If you are building on a Debian-based distro which does not use systemd (e.g. Devuan), please omit the `--with-systemdsystemunitdir=` option.
+
 ## Install the xrdp server on your system 
 
 If you have xrdp installed from a debian/ubuntu package, remove it first with `sudo apt purge xrdp`.
