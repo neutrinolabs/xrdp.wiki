@@ -39,7 +39,7 @@ Codecs:
 * [Debian/Ubuntu](/neutrinolabs/xrdp/wiki/Building-on-Debian-8)
 * [Fedora](/neutrinolabs/xrdp/wiki/Building-on-Fedora-19---20)
 * [OpenSUSE](/neutrinolabs/xrdp/wiki/Building-on-openSUSE)   
-* [Mac OS](/neutrinolabs/xrdp/wiki/Building-on-OSX)
+* [Mac OS](/neutrinolabs/xrdp/wiki/Building-on-OSX-(not-official))
 
 ## Developer information
 
