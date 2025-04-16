@@ -1,1 +1,1 @@
-c
+See [this page](/neutrinolabs/xrdp/wiki/Building-on-OSX-(not-official).md)
