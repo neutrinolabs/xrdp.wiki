@@ -57,7 +57,6 @@ If you are building on a Debian-based distro which does not use systemd (e.g. De
 
 If you have xrdp installed from a debian/ubuntu package, remove it first with `sudo apt purge xrdp`.
 ```bash
-cd "${XRDP_SRC_DIR}"
 sudo make install
 sudo ln -s /usr/local/sbin/xrdp{,-sesman} /usr/sbin
 ```
