@@ -73,7 +73,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * pam_limits.so is now included explicitly for Debian and derivatives (#3343)
 * Fix potential memory leaks (#3363 #3378 #3387)
 * Documentation fixes (#3402)
-* Various Coverity warnings have been addressed (#3394 #3410 #3421)
+* Various Coverity warnings have been addressed (#3394 #3410 #3421 #3505)
 * xrdp now copes with a mis-installed openh264 encoder (#3405 #3413)
 * FreeBSD: xrdp now avoids creating sessions with the same display number as forwarded X session over ssh (#3381 #3390)
 * sesman can now be restarted without losing information about sessions (#800 #3346)
