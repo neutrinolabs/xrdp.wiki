@@ -16,6 +16,7 @@ None
 
 ## Bug fixes
 * systemd detection has been improved on Debian-based systems (#3497 #3502)
+* xrdp sessions fail with Quest/OneIdentity Safeguard for Privileged Sessions (#3498 #3507)
 
 ## Internal changes
 None
