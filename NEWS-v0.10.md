@@ -18,6 +18,7 @@ None
 * systemd detection has been improved on Debian-based systems (#3497 #3502)
 * xrdp sessions fail with Quest/OneIdentity Safeguard for Privileged Sessions (#3498 #3507)
 * A race condition at chansrv startup which can result in chansrv not being killed has been addressed (#3482)
+* Various Coverity warnings have been addressed (#3508)
 
 ## Internal changes
 None
