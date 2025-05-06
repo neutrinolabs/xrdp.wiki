@@ -13,6 +13,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 
 ## Security fixes
 - Unauthenticated RDP security scan finding / partial auth bypass (no CVE). Thanks to @txtdawg for reporting this.
+- If the machine is configured in FIPS mode, classic RDP security will not be negotiated (#3455)
 
 ## New features
 * If the client announces support for the RemoteFX codec it is logged (#2946)
