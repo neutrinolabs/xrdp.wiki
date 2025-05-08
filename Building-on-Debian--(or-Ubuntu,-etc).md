@@ -26,7 +26,7 @@ tar xvzf xrdp-0.10.3.tar.gz
 mv xrdp-0.10.3 "${XRDP_SRC_DIR}"  ; # renaming to make the other steps clearer
 cd "${XRDP_SRC_DIR}"
 ```
-Alternatively, clone the git repository if you need the devel branch: `git clone git@github.com:neutrinolabs/xrdp.git`.
+Alternatively, clone the git repository if you need the devel branch: `git clone https://github.com/neutrinolabs/xrdp.git`.
 
 # Install dependencies
 
@@ -139,7 +139,7 @@ wget https://github.com/neutrinolabs/xorgxrdp/releases/download/v0.10.4/xorgxrdp
 tar xvzf xorgxrdp-0.10.4.tar.gz
 mv xorgxrdp-0.10.4 xorgxrdp  # renaming to make the other steps clearer
 ```
-Alternatively, clone the git repository if you need the devel branch: `git clone git@github.com:neutrinolabs/xorgxrdp.git`.
+Alternatively, clone the git repository if you need the devel branch: `git clone https://github.com/neutrinolabs/xorgxrdp.git`.
 
 ## Build & Install the sources:
 
