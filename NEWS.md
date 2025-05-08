@@ -9,7 +9,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 - Support for utmp/wtmp file is provided in this release. If you use this, be aware that these files are only updated when an xrdp session is created or destroyed. Disconnections and reconnections to the same session are not tracked. In particular:-
   * the FROM address for a client (as shown by the w command) reflects the IP address of the client at the time of creation, and not the address of the currently connected client.
   * Sessions started by the xrdp-sesrun command do not have a FROM address.
-
+- The `use_vsock` parameter in xrdp.ini is deprecated. Use 'port=vsock://' instead.
 
 ## Security fixes
 - Unauthenticated RDP security scan finding / partial auth bypass (no CVE). Thanks to @txtdawg for reporting this.
@@ -42,6 +42,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * A new session type (Xvnc over Unix Domain Socket) has been added. Although intended primarily for Enterprise FIPS installations which use the Xvnc backend, this can be used with TigerVNC on any platform to improve security (#3452)
 * A new `StartupWaitTime` parameter has been added. This allows sesman to detect when a session fails to start correctly, and inform the user (#3483)
 * The VNC back-end interface now understands RFB versions 3.7 and 3.8, in addition to version 3.3 (#3460)
+* When running as a Hyper-V VM, additional security features can be provided by setting the `vmconnect` parameter in xrdp.ini. Thanks to @gpotter2 for this great feature (#3514)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
