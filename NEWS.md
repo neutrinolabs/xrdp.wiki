@@ -5,7 +5,7 @@ This version of xrdp is based on the start of the v0.10 branch, documented here:
 https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 
 # General announcements
-- The suffixes of the keyboard mapping files in `/etc/xrdp` have changed from `.ini` to `.toml`. The files are now TOML-compatible. They contain updated mappings which should be easier to read and debug. Users with custom mapping files will need to use the `xrdp-genkeymap` utility to generate new files. This changed was introduced in #3039.
+- The suffixes of the `km-*` and `xrdp_keyboard` keyboard mapping files in `/etc/xrdp` have changed from `.ini` to `.toml`. The files are now TOML-compatible. They contain updated mappings which should be easier to read and debug. Users with custom `km-*` mapping files will need to use the `xrdp-genkeymap` utility to generate new files. This change was introduced in #3039 (`km-*.toml`) and #3512 (`xrdp_keyboard.toml`)
 - Support for utmp/wtmp file is provided in this release. If you use this, be aware that these files are only updated when an xrdp session is created or destroyed. Disconnections and reconnections to the same session are not tracked. In particular:-
   * the FROM address for a client (as shown by the w command) reflects the IP address of the client at the time of creation, and not the address of the currently connected client.
   * Sessions started by the xrdp-sesrun command do not have a FROM address.
