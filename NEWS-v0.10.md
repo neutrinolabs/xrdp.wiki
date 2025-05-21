@@ -14,6 +14,7 @@ None
 
 ## New features
 * When running as a Hyper-V VM, additional security features can be provided by setting the vmconnect parameter in xrdp.ini. Thanks to @gpotter2 for this great feature (#3524)
+* Add Latvian keyboards (#3511 #3519)
 
 ## Bug fixes
 * systemd detection has been improved on Debian-based systems (#3497 #3502)
