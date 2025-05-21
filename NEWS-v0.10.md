@@ -23,7 +23,7 @@ None
 * Various Coverity warnings have been addressed (#3508)
 
 ## Internal changes
-None
+* The embedded TOML-C99 library is updated to the latest version (#3530)
 
 ## Changes for users
 None
