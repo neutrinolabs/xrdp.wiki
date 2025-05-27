@@ -18,19 +18,30 @@ You must install at least one of these backends!
 
 ## Get the sources 
 
-Check https://github.com/neutrinolabs/xrdp/releases/latest to find the latest version
+Check https://github.com/neutrinolabs/xrdp/releases/latest to find the latest version. We use 0.10.3 as an example here.
 ```bash
+XRDP_VERSION=0.10.3
 XRDP_SRC_DIR="${PWD}"/xrdp
-wget https://github.com/neutrinolabs/xrdp/releases/download/v0.10.3/xrdp-0.10.3.tar.gz
-tar xvzf xrdp-0.10.3.tar.gz
-mv xrdp-0.10.3 "${XRDP_SRC_DIR}"  ; # renaming to make the other steps clearer
+wget https://github.com/neutrinolabs/xrdp/releases/download/v${XRDP_VERSION}/xrdp-${XRDP_VERSION}.tar.gz
+tar xvzf xrdp-${XRDP_VERSION}.tar.gz
+mv xrdp-${XRDP_VERSION} "${XRDP_SRC_DIR}"  ; # renaming to make the other steps clearer
 cd "${XRDP_SRC_DIR}"
 ```
 Alternatively, clone the git repository if you need the devel branch: `git clone https://github.com/neutrinolabs/xrdp.git`.
 
 # Install dependencies
 
-The following command uses the CI script built into xrdp to install all the dependencies used by xrdp:-
+We have a script which we use to install xrdp dependencies when we test xrdp using continuous integration (CI). Installing dependencies with this script is the easiest way to get all dependencies installed.
+
+If you did NOT clone the git repository to get the sources, you will need to fetch the script directory from Github. Do that with these commands:-
+
+```bash
+wget https://raw.githubusercontent.com/neutrinolabs/xrdp/refs/tags/v${XRDP_VERSION}/scripts/install_xrdp_build_dependencies_with_apt.sh
+chmod +x install_xrdp_build_dependencies_with_apt.sh
+sudo ./install_xrdp_build_dependencies_with_apt.sh
+```
+
+If you cloned the git repository to get the sources, the script is already present. Use this command to install the dependencies:-
 ```bash
 sudo ./scripts/install_xrdp_build_dependencies_with_apt.sh max
 ```
