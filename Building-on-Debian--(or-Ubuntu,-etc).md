@@ -38,7 +38,7 @@ If you did NOT clone the git repository to get the sources, you will need to fet
 ```bash
 wget https://raw.githubusercontent.com/neutrinolabs/xrdp/refs/tags/v${XRDP_VERSION}/scripts/install_xrdp_build_dependencies_with_apt.sh
 chmod +x install_xrdp_build_dependencies_with_apt.sh
-sudo ./install_xrdp_build_dependencies_with_apt.sh
+sudo ./install_xrdp_build_dependencies_with_apt.sh max
 ```
 
 If you cloned the git repository to get the sources, the script is already present. Use this command to install the dependencies:-
