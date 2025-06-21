@@ -21,6 +21,7 @@ None
 * xrdp sessions fail with Quest/OneIdentity Safeguard for Privileged Sessions (#3498 #3507)
 * A race condition at chansrv startup which can result in chansrv not being killed has been addressed (#3482)
 * Various Coverity warnings have been addressed (#3508)
+* A possible double-free on chansrv exit has been addressed (#3546)
 
 ## Internal changes
 * The embedded TOML-C99 library is updated to the latest version (#3530)
