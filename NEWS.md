@@ -83,6 +83,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * A race condition at chansrv startup which can result in chansrv not being killed has been addressed (#3481)
 * systemd detection has been improved on Debian-based systems (#3497 #3501 #3503)
 * xrdp sessions fail with Quest/OneIdentity Safeguard for Privileged Sessions (#3498 #3509)
+* A possible double-free on chansrv exit has been addressed (#3545)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
