@@ -46,6 +46,25 @@ Intel versions of Mac utilize `/usr/local`, while Apple Silicon versions of Mac 
 make LIBTOOL="glibtool"
 sudo make install LIBTOOL="glibtool"
 ```
+If getting an error:
+
+> make[3]: Nothing to be done for `install-exec-am'.
+>  mkdir -p '/etc/xrdp'
+>  /usr/bin/install -c -m 644 km-00000406.ini km-00000407.ini km-00000409.ini km-0000040a.ini km-0000040b.ini km-0000040c.ini km-00000410.ini km-00000411.ini km-00000412.ini km-00000414.ini km-00000415.ini km-00000416.ini km-00000419.ini km-0000041d.ini km-00000807.ini km-00000809.ini km-0000080a.ini km-0000080c.ini km-00000813.ini km-00000816.ini km-0000100c.ini km-00010409.ini km-19360409.ini '/etc/xrdp'
+> /Applications/Xcode.app/Contents/Developer/usr/bin/make  install-data-hook
+> if [ -f /etc/init.d/xrdp ]; then \
+>   sed -i 's|__BASE__|/usr/local|' /etc/init.d/xrdp; \
+>  fi
+> sed: 1: "/etc/init.d/xrdp": command i expects \ followed by text
+> make[4]: *** [install-data-hook] Error 1
+> make[3]: *** [install-data-am] Error 2
+> make[2]: *** [install-am] Error 2
+> make[1]: *** [install-recursive] Error 1
+> make: *** [install-recursive] Error 1
+
+Solved by editing the line `sed -i 's` to `sed -i ‘’ -e ’s` in /Users/user/Documents/xrdp-0.9.19/instfiles/makefile
+To do that, u need to copy makefile somewhere like desktop, edit it, and do logout-login, cause if u will try to replace it and do make again immediately after editing the file - the system will report you that the file is busy. So, u have to do logout-login, then replace the original file with a new one and do `sudo make install LIBTOOL="glibtool"` again.
+
 
 ## Build xorgxrdp
 Get the release tarball xorgrdp-0.2.18.tar.gz and unpack it.
@@ -64,6 +83,7 @@ On Big Sur and later, you may need to use the following `configure` command inst
 make
 sudo make install
 ```
+Also, if you replaced Makefile in xrdp glibtool making with logout-login, then before the stage `sudo make install` for xorgxrdp, maybe you had to do `make CFLAGS="-I/opt/X11/include -I/opt/X11/include/X11"` again, cause after logout-login all variables were lost.
 
 ### Wrong include path like below occurs when run make on xorgxrdp
 ```
@@ -84,6 +104,15 @@ I just copied X11(/opt/X11/include/X11) folder into xorg(/opt/X11/include/xorg/X
 ```
 
 If you get an empty output from the `which xrdp` command, you need to add `/usr/local/sbin` to your path.  You can do this from your BASH or ZSH profile by `export PATH=$PATH:/usr/local/sbin` to the bottom of your profile.  From there, `source` the profile or restart your terminal and verify you get the proper output from the `which xrdp` command.
+
+You can to do the folowing:
+Open up Terminal.
+Run the following command: `sudo nano /etc/paths`
+Enter your password, when prompted.
+Go to the bottom of the file, and add the path /usr/local/sbin
+Hit control-x to quit.
+Enter “Y” to save the modified buffer.
+To test it, in new terminal window, type: echo $PATH
 
 - a launchDaemon will be responsible to start the service (not needed for the moment)
 - can run `sudo /usr/local/sbin/xrdp` and connect via client.. but produces black screen why? (Perhaps no window manager?)
