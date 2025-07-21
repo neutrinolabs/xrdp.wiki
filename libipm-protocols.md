@@ -1,4 +1,6 @@
-# Introduction
+# Scope
+This page applies to xrdp v0.10.x
+# Description
 xrdp incorporates a simple transport module which is used for all network-related functionality in xrdp. The main type used by this module is 'struct trans' in [common/trans.h](https://github.com/neutrinolabs/xrdp/blob/devel/common/trans.h).
 
 sesman and associated executables use a library called 'libipm' for message passing. This library is layered on top of the 'struct trans' and provides support for simple, structured messages. A key part of libipm is support for passing file descriptors between different components of xrdp.
