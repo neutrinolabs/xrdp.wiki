@@ -58,7 +58,7 @@ Project Architecture
 * Session Management architecture ([release](/neutrinolabs/xrdp/wiki/SessionManagementArchitecture), [development](/neutrinolabs/xrdp/wiki/devel-Session-management-architecture))
 * SCP Sequence Diagrams ([release](/neutrinolabs/xrdp/wiki/SCP-Sequence-Diagrams), [development](/neutrinolabs/xrdp/wiki/devel-SCP-Sequence-Diagrams))
 * [Keyboard mappings](/neutrinolabs/xrdp/wiki/Keyboard-mappings)
-* libipm protocols ([release](/neutrinolabs/xrdp/wiki/libipm-protocols), [development](/neutrinolabs/xrdp/wiki/libipm-protocols))
+* libipm protocols ([release](/neutrinolabs/xrdp/wiki/libipm-protocols), [development](/neutrinolabs/xrdp/wiki/devel-libipm-protocols))
 
 
 Future direction of the project
