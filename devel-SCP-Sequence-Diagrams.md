@@ -182,7 +182,7 @@ This follows a create session call, and is used to get file descriptors for the 
 
 This call is only expected to be used by the xrdp process.
 
-Following this call, the SCP connection becomes an CCP connection (Connection Control Protocol). This protocol will be documented in the near future.
+Following this call, the SCP connection becomes an CCP connection (Connection Control Protocol).
 
 ```mermaid
 sequenceDiagram
