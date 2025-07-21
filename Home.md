@@ -53,10 +53,10 @@ Development environment and tools
 
 Project Architecture
 * [Architecture](/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
-* [The socketdir directory](/neutrinolabs/xrdp/wiki/The-socketdir-directory)
+* The socketdir directory ([release](/neutrinolabs/xrdp/wiki/The-socketdir-directory), [development](/neutrinolabs/xrdp/wiki/devel-The-socketdir-directory))
 * [Logging](/neutrinolabs/xrdp/wiki/Logging)
-* [Session Management architecture](/neutrinolabs/xrdp/wiki/SessionManagementArchitecture)
-* [SCP Sequence Diagrams](/neutrinolabs/xrdp/wiki/SCP-Sequence-Diagrams)
+* Session Management architecture ([release](/neutrinolabs/xrdp/wiki/SessionManagementArchitecture), [development](/neutrinolabs/xrdp/wiki/devel-SessionManagementArchitecture))
+* SCP Sequence Diagrams ([release](/neutrinolabs/xrdp/wiki/SCP-Sequence-Diagrams), [development](/neutrinolabs/xrdp/wiki/devel-SCP-Sequence-Diagrams))
 * [Keyboard mappings](/neutrinolabs/xrdp/wiki/Keyboard-mappings)
 
 
