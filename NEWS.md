@@ -44,6 +44,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * A new `StartupWaitTime` parameter has been added. This allows sesman to detect when a session fails to start correctly, and inform the user (#3483)
 * The VNC back-end interface now understands RFB versions 3.7 and 3.8, in addition to version 3.3 (#3460)
 * When running as a Hyper-V VM, additional security features can be provided by setting the `vmconnect` parameter in xrdp.ini. Thanks to @gpotter2 for this great feature (#3514)
+* Connecting to a session managed by sesman now closes other connections to that session (#3543 #3567)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
@@ -85,6 +86,8 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * xrdp sessions fail with Quest/OneIdentity Safeguard for Privileged Sessions (#3498 #3509)
 * A possible double-free on chansrv exit has been addressed (#3545)
 * A situation where the xrdp service could not be stopped with Remmina clients has been addressed (#3525 #3531)
+* Situations where copy-paste did not work following a reconnect are addressed (#1188)
+
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
