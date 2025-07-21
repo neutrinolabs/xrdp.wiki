@@ -1,3 +1,6 @@
+# Scope
+This page applies to development versions of xrdp.
+
 # Introduction
 xrdp incorporates a simple transport module which is used for all network-related functionality in xrdp. The main type used by this module is 'struct trans' in [common/trans.h](https://github.com/neutrinolabs/xrdp/blob/devel/common/trans.h).
 
