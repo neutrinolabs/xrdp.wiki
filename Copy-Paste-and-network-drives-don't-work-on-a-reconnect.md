@@ -1,3 +1,6 @@
+# Scope
+This problem exists for xrdp v0.10.x and earlier. Later versions of xrdp only allow one connection at once to an xrdp session.
+
 # Description
 The clipboard and shared drives are supported by a program called `chansrv`.
 
@@ -43,9 +46,7 @@ This most obvious circumstance is where you simply connect to a session before l
 It also happens when for some reason the `xrdp` process does not see the client finish (in technical terms, the TCP FIN is lost). In this case the `xrdp` process becomes orphaned, and will continue to run even though no client is connected to it.
 
 # Solution
-The solution is for the orphaned xrdp process to be killed by the xrdp session manager (`xrdp-sesman`) when a new connection is received.
-
-We're working towards this solution, but it can't be retro-fitted to existing xrdp versions.
+A solution to the problem was merged in #3567
 
 # Workarounds
 ## Use TCP keepalive
