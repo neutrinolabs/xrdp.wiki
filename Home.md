@@ -33,6 +33,7 @@ Codecs:
 * [Known issues with RDP clients](/neutrinolabs/xrdp/wiki/RDP-clients-support-issues)
 * [Known issues with xrdp 0.9.1](https://github.com/neutrinolabs/xrdp/wiki/Known-issues-with-xrdp-0.9.1)
 * [Clipboard and shared drives don't always work on a reconnect](Copy-Paste-and-network-drives-don't-work-on-a-reconnect)
+* [Microsoft RDP client and 5k screens](https://github.com/neutrinolabs/xrdp/wiki/H.264-encoding#known-issues)
 
 ## Building from sources
 * [CentOS](/neutrinolabs/xrdp/wiki/Building-on-CentOS-(or-Red-Hat-based-distributions))
