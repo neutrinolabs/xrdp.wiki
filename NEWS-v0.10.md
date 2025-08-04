@@ -16,7 +16,7 @@ None
 None
 
 ## Bug fixes
-None
+- Allow an empty X11 UTF8_STRING to be pasted to the clipboard (#3580 #3582)
 
 ## Internal changes
 None
