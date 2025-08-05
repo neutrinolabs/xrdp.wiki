@@ -88,6 +88,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * A situation where the xrdp service could not be stopped with Remmina clients has been addressed (#3525 #3531)
 * Situations where copy-paste did not work following a reconnect are addressed (#1188)
 * Allow an empty X11 UTF8_STRING to be pasted to the clipboard (#3580 #3581)
+* Fix a regression introduced in v0.10.x, where it became impossible to connect to a VNC server which did not support the ExtendedDesktopSize encoding (#3540 #3583)
 
 
 ## Internal changes
