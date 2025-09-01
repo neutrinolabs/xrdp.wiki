@@ -8,6 +8,11 @@ Debian have packaged the `xrdp` daemon to run without privilege for a long time 
 
 For compatibility, running the `xrdp` daemon without privilege is not yet enforced. It may be enforced in the future.
 
+## Alternative approaches
+For xrdp v0.10.5 and later, it is also possible to run xrdp as a non-privileged user from the service manager (e.g. systemd or OpenRC). This removes all privileges from the xrdp daemon, but imposes the following additional restrictions:-
+1) The service manager will need to make arrangements for the xrdp log file (normally `/var/log/xrdp.log`) to be writeable by the non-privileged user. options include setting the ownership of the log file, moving the log file, or replacing it entirely with syslog logging.
+2) It will no longer be possible for xrdp to listen on special socket types (e.g. the WSL `vsock` type), or to set some socket options on startup.
+
 # Preparation
 The procedure requires a suitable non-privileged user and group. The group should contain only the non-privileged user. Debian uses a user called `xrdp` and a group called `xrdp` for this. We will refer to the user and the group below as `xrdp` and `xrdp`, as the expectation is that other distros will follow Debian's lead. `xrdp:xrdp` is a notation for `<non-privileged user>:<non-privileged group>` together.
 
