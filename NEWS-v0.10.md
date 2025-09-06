@@ -19,6 +19,7 @@ None
 - Allow an empty X11 UTF8_STRING to be pasted to the clipboard (#3580 #3582)
 - Fix a regression introduced in v0.10.x, where it became impossible to connect to a VNC server which did not support the ExtendedDesktopSize encoding (#3540 #3584)
 - Fix a regression introduced in v0.10.x related to PAM groups handling (#3594)
+- Inconsistencies with [MS-RDPBCGR] have been addressed (#3608)
 
 ## Internal changes
 None
