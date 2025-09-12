@@ -46,7 +46,7 @@ Intel versions of Mac utilize `/usr/local`, while Apple Silicon versions of Mac 
 make LIBTOOL="glibtool"
 sudo make install LIBTOOL="glibtool"
 ```
-If getting an error:
+If getting an `sed` error:
 
 > make[3]: Nothing to be done for `install-exec-am'.
 >  mkdir -p '/etc/xrdp'
@@ -62,7 +62,7 @@ If getting an error:
 > make[1]: *** [install-recursive] Error 1
 > make: *** [install-recursive] Error 1
 
-Solved by editing the line `sed -i 's` to `sed -i ‘’ -e ’s` in /Users/user/Documents/xrdp-0.9.19/instfiles/makefile
+Solved by editing the line `sed -i 's` to `sed -i '' -e 's` in /Users/user/Documents/xrdp-0.9.19/instfiles/makefile
 To do that, u need to copy makefile somewhere like desktop, edit it, and do logout-login, cause if u will try to replace it and do make again immediately after editing the file - the system will report you that the file is busy. So, u have to do logout-login, then replace the original file with a new one and do `sudo make install LIBTOOL="glibtool"` again.
 
 
