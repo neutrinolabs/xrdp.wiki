@@ -51,6 +51,7 @@ Standards
 
 Development environment and tools
 * [Running cppcheck in development](/neutrinolabs/xrdp/wiki/Running-cppcheck-in-development)
+* [Using Wireshark with xrdp](/neutrinolabs/xrdp/wiki/Using-Wireshark-with-xrdp)
 
 Project Architecture
 * [Architecture](/neutrinolabs/xrdp/wiki/XRDP-Architecture-Overview)
