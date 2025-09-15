@@ -46,6 +46,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * When running as a Hyper-V VM, additional security features can be provided by setting the `vmconnect` parameter in xrdp.ini. Thanks to @gpotter2 for this great feature (#3514)
 * Connecting to a session managed by sesman now closes other connections to that session (#3543 #3567)
 * VNC module now supports forwarded resize requests (#3592)
+* TLS pre-master secrets can now be recorded for packet captures (#3616)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
