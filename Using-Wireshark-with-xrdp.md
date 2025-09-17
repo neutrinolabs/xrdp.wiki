@@ -25,8 +25,8 @@ The details of this vary between operating systems. A good summary can be found 
    e.g. use something like:
    ```
    mkdir /tmp/xrdp-pms
-   chown xrdp:wireshark /tmp/xrdp-pms
    chmod 2750 /tmp/xrdp-pms
+   sudo chown xrdp:wireshark /tmp/xrdp-pms
    ```
 5) Check your capture user can see into `/tmp/xrdp-pms`. When an RDP TLS negotiation has completed, the file `premaster.log` will be written here.
 6) Edit `/etc/xrdp/xrdp.ini` and set `tls_pms_log_file=/tmp/xrdp-pms/premaster.log`.
