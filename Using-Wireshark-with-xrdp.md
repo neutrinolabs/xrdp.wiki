@@ -21,6 +21,13 @@ The details of this vary between operating systems. A good summary can be found 
 4) Create a temporary directory `/tmp/xrdp-pms` with the following characteristics:
    - owned by the user running xrdp (normally `xrdp`),and the `wireshark` group.
    - permissions of 2750 (i.e. `u=rwx,g=rsx,o=`)
+
+   e.g. use something like:
+   ```
+   mkdir /tmp/xrdp-pms
+   chown xrdp:wireshark /tmp/xrdp-pms
+   chmod 2750 /tmp/xrdp-pms
+   ```
 5) Check your capture user can see into `/tmp/xrdp-pms`. When an RDP TLS negotiation has completed, the file `premaster.log` will be written here.
 6) Edit `/etc/xrdp/xrdp.ini` and set `tls_pms_log_file=/tmp/xrdp-pms/premaster.log`.
 7) Start a tshark RDP capture using an appropriate command line. An example might be:
