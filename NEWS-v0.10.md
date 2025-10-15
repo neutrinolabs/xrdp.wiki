@@ -15,6 +15,7 @@ None
 ## New features
 - It is now possible to start the xrdp daemon entirely unprivileged from the service manager (#3599 #3603). If you do this certain restrictions will apply. See https://github.com/neutrinolabs/xrdp/wiki/Running-the-xrdp-process-as-non-root for details.
 - TLS pre-master secrets can now be recorded for packet captures (#3617)
+- Add a `FuseRootReportMaxFree` to work around 'no free space' issues with some file managers (#3639)
 
 ## Bug fixes
 - Allow an empty X11 UTF8_STRING to be pasted to the clipboard (#3580 #3582)
