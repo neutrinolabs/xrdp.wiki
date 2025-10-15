@@ -47,6 +47,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Connecting to a session managed by sesman now closes other connections to that session (#3543 #3567)
 * VNC module now supports forwarded resize requests (#3592)
 * TLS pre-master secrets can now be recorded for packet captures (#3616)
+* Add a `FuseRootReportMaxFree` to work around 'no free space' issues with some file managers (#3632)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
