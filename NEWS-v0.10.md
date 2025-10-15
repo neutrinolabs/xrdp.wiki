@@ -21,6 +21,7 @@ None
 - Fix a regression introduced in v0.10.x, where it became impossible to connect to a VNC server which did not support the ExtendedDesktopSize encoding (#3540 #3584)
 - Fix a regression introduced in v0.10.x related to PAM groups handling (#3594)
 - Inconsistencies with [MS-RDPBCGR] have been addressed (#3608)
+- A reference to uninitialised data within the verify_user_pam_userpass.c module has been fixed (#3638)
 
 ## Internal changes
 None
