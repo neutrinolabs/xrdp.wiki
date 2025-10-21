@@ -94,6 +94,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Fix a regression introduced in v0.10.x, where it became impossible to connect to a VNC server which did not support the ExtendedDesktopSize encoding (#3540 #3583)
 * Inconsistencies with [MS-RDPBCGR] have been addressed (#3606 #3607)
 * A reference to uninitialised data within the verify_user_pam_userpass.c module has been fixed (#3637)
+* Prevent some possible crashes when the RFX encoder is resized (#3590 #3600)
 
 
 ## Internal changes
