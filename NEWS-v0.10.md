@@ -23,6 +23,7 @@ None
 - Fix a regression introduced in v0.10.x related to PAM groups handling (#3594)
 - Inconsistencies with [MS-RDPBCGR] have been addressed (#3608)
 - A reference to uninitialised data within the verify_user_pam_userpass.c module has been fixed (#3638)
+- Prevent some possible crashes when the RFX encoder is resized (#3590 #3644)
 
 ## Internal changes
 None
