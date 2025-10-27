@@ -48,6 +48,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * VNC module now supports forwarded resize requests (#3592)
 * TLS pre-master secrets can now be recorded for packet captures (#3616)
 * Add a `FuseRootReportMaxFree` to work around 'no free space' issues with some file managers (#3632)
+* Login screen now uses fastpath PDUs where available (#3613)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
