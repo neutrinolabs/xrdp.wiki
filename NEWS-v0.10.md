@@ -24,6 +24,8 @@ None
 - Inconsistencies with [MS-RDPBCGR] have been addressed (#3608)
 - A reference to uninitialised data within the verify_user_pam_userpass.c module has been fixed (#3638)
 - Prevent some possible crashes when the RFX encoder is resized (#3590 #3644)
+- Fixes a regression introduced by GFX development which prevented the JPEG encoder from working correctly (#3649)
+- Fixes a regression introduced by #2974 which resulted in the xrdp PID file being deleted unexpectedly (#3650)
 
 ## Internal changes
 None
