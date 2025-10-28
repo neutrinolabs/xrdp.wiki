@@ -1,4 +1,4 @@
-# Release notes for xrdp v??.??.?? (2024/??/??)
+# Release notes for xrdp v??.??.?? (2025/??/??)
 
 This version of xrdp is based on the start of the v0.10 branch, documented here:-
 
@@ -49,6 +49,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * TLS pre-master secrets can now be recorded for packet captures (#3616)
 * Add a `FuseRootReportMaxFree` to work around 'no free space' issues with some file managers (#3632)
 * Login screen now uses fastpath PDUs where available (#3613)
+* Alternate shell names can now be passed to startwm.sh in an environment variable for more system management control (#3624 #3642)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
@@ -96,8 +97,6 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Inconsistencies with [MS-RDPBCGR] have been addressed (#3606 #3607)
 * A reference to uninitialised data within the verify_user_pam_userpass.c module has been fixed (#3637)
 * Prevent some possible crashes when the RFX encoder is resized (#3590 #3600)
-* Alternate shell names can now be passed to startwm.sh in an environment variable for more system management control (#3634 #3642)
-
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
