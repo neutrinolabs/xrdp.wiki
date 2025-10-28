@@ -96,6 +96,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Inconsistencies with [MS-RDPBCGR] have been addressed (#3606 #3607)
 * A reference to uninitialised data within the verify_user_pam_userpass.c module has been fixed (#3637)
 * Prevent some possible crashes when the RFX encoder is resized (#3590 #3600)
+* Alternate shell names can now be passed to startwm.sh in an environment variable for more system management control (#3634 #3642)
 
 
 ## Internal changes
