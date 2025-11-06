@@ -113,7 +113,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * os_calls functions time1() and time2() have been removed (fixing a potential Y2038 issue) and time3() has been replaced with a standards-compliant `g_get_elapsed_ms()`.
 * The BSD `strlcpy()` function is now used internally (#3477)
 * The `struct xrdp_client_info` is now longer shared with `xorgxrdp`. A new structure `struct xup_client_info` is provided for this purpose (#3534)
-
+* The -Wextra flag is added to the compilation command for gcc / clang (#3660)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
