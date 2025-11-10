@@ -17,7 +17,7 @@ None
 - TLS pre-master secrets can now be recorded for packet captures (#3617)
 - Add a `FuseRootReportMaxFree` to work around 'no free space' issues with some file managers (#3639)
 - Alternate shell names can now be passed to startwm.sh in an environment variable for more system management control (#3624 #3651)
-
+- Updated Xorg paths in sesman.ini to include more recent distros (#3663)
 
 ## Bug fixes
 - Allow an empty X11 UTF8_STRING to be pasted to the clipboard (#3580 #3582)
