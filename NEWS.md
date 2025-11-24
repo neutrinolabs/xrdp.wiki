@@ -100,6 +100,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * A reference to uninitialised data within the verify_user_pam_userpass.c module has been fixed (#3637)
 * Prevent some possible crashes when the RFX encoder is resized (#3590 #3600)
 * Do not overwrite a VNC port set by the user when not using sesman (#3671)
+* Fix regression from 0.9.x when freerdp client uses /workarea (#3618 #3636)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
