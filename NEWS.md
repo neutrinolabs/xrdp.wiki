@@ -119,6 +119,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * The `struct xrdp_client_info` is now longer shared with `xorgxrdp`. A new structure `struct xup_client_info` is provided for this purpose (#3534)
 * The -Wextra flag is added to the compilation command for gcc / clang (#3660)
 * The cppcheck option 'missingInclude' is now enabled (#3657)
+* An unnecessary include of sys/signal.h causing a compile warning on MUSL-C has been removed (#3678)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
