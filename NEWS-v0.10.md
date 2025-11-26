@@ -33,7 +33,7 @@ None
 - Do not overwrite a VNC port set by the user when not using sesman (#3674)
 
 ## Internal changes
-None
+- An unnecessary include of sys/signal.h causing a compile warning on MUSL-C has been removed (#3679)
 
 ## Changes for users
 None
