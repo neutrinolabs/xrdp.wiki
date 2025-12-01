@@ -101,6 +101,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Prevent some possible crashes when the RFX encoder is resized (#3590 #3600)
 * Do not overwrite a VNC port set by the user when not using sesman (#3671)
 * Fix regression from 0.9.x when freerdp client uses /workarea (#3618 #3636)
+* Fixes a crash where a resize is attempted with drdynvc disabled (#3672 #3677)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
