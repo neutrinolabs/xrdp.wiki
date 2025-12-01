@@ -32,6 +32,7 @@ None
 - Fixes a regression introduced by #2974 which resulted in the xrdp PID file being deleted unexpectedly (#3650)
 - Do not overwrite a VNC port set by the user when not using sesman (#3674)
 - Fix regression from 0.9.x when freerdp client uses /workarea (#3618 #3676)
+- Fixes a crash where a resize is attempted with drdynvc disabled (#3672 #3680)
 
 ## Internal changes
 - An unnecessary include of sys/signal.h causing a compile warning on MUSL-C has been removed (#3679)
