@@ -151,7 +151,7 @@ None
 
 
 ## Internal changes
-* FreeBSD CI bumped to 14.2 (#3427)
+* FreeBSD CI bumped to 14.3 (#3427 #3685)
 
 ## Changes for users
 None
