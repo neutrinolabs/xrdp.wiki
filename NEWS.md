@@ -102,6 +102,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Do not overwrite a VNC port set by the user when not using sesman (#3671)
 * Fix regression from 0.9.x when freerdp client uses /workarea (#3618 #3636)
 * Fixes a crash where a resize is attempted with drdynvc disabled (#3672 #3677)
+* Fix a possible race when creating the same directory path from different threads (#3683)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
