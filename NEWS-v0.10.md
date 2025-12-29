@@ -19,6 +19,7 @@ None
 - Alternate shell names can now be passed to startwm.sh in an environment variable for more system management control (#3624 #3651)
 - Updated Xorg paths in sesman.ini to include more recent distros (#3663)
 - Add Slovenian keyboard (#3668 #3670)
+- xrdpapi: Add a way to monitor connect/disconnect events (#3693)
 
 
 ## Bug fixes
