@@ -105,6 +105,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Fix regression from 0.9.x when freerdp client uses /workarea (#3618 #3636)
 * Fixes a crash where a resize is attempted with drdynvc disabled (#3672 #3677)
 * Fix a possible race when creating the same directory path from different threads (#3683)
+* Allow username-affixed token to be used with RDP_AUTO_LOGON flag set in client (#3698)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
