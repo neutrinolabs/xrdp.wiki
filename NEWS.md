@@ -52,6 +52,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Login screen now uses fastpath PDUs where available (#3613)
 * Alternate shell names can now be passed to startwm.sh in an environment variable for more system management control (#3624 #3642)
 * xrdpapi: Add a way to monitor connect/disconnect events (#3640 #3694)
+* Allow sessions to be distinguished based on XRDP instance_name configuration by using new policy (#3686)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
