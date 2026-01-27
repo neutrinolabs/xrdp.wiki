@@ -34,6 +34,9 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - Do not overwrite a VNC port set by the user when not using sesman (#3674)
 - Fix regression from 0.9.x when freerdp client uses /workarea (#3618 #3676)
 - Fixes a crash where a resize is attempted with drdynvc disabled (#3672 #3680)
+- getgrouplist() now compiles on MacOS (#3575)
+- Various Coverity warnings have been addressed (#3656)
+- Documentation improvements (#3665)
 
 ## Internal changes
 - An unnecessary include of sys/signal.h causing a compile warning on MUSL-C has been removed (#3679)
