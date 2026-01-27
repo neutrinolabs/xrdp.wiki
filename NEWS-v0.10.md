@@ -1,4 +1,4 @@
-# Release notes for xrdp v0.10.5 (2025/??/??)
+# Release notes for xrdp v0.10.5 (2026/01/27)
 
 ## General announcements
 
