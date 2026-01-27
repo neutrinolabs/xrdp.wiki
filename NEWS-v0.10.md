@@ -10,7 +10,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 * The use_vsock parameter in xrdp.ini is deprecated. Use 'port=vsock://' instead.
 
 ## Security fixes
-* [CVE-2025-68670: TO_BE_FILLED](https://nvd.nist.gov/vuln/detail/CVE-2025-68670)
+* [CVE-2025-68670: Improper bounds checking of domain string length leads to Stack-based Buffer Overflow](https://nvd.nist.gov/vuln/detail/CVE-2025-68670)
 
 ## New features
 - It is now possible to start the xrdp daemon entirely unprivileged from the service manager (#3599 #3603). If you do this certain restrictions will apply. See https://github.com/neutrinolabs/xrdp/wiki/Running-the-xrdp-process-as-non-root for details.
