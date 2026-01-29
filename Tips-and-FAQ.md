@@ -57,7 +57,7 @@ Here's a [detailed description](Copy-Paste-and-network-drives-don't-work-on-a-re
 ## Is it safe to set up xrdp to listen on the Internet?
 Short answer; no
 
-Long answer; The [RDP protocol](#what-is-rdp) has a long history of being hacked by brute force or credential stuffing. You shouldn't expose any kind of RDP server to an unsafe network.
+Long answer; The [RDP protocol](#what-is-rdp) has a long history of being hacked by brute force or credential stuffing. You shouldn't expose any kind of RDP server to an unsafe network. Additionally, xrdp itself may contain undiscovered bugs which make this dangerous. See, for example, [CVE-2025-68670: Improper bounds checking of domain string length leads to Stack-based Buffer Overflow](https://nvd.nist.gov/vuln/detail/CVE-2025-68670).
 
 If you want to connect to xrdp over the Internet, consider setting up a VPN. For a small system, [Wireguard](https://www.wireguard.com/) is a good option. This will allow you to export other services securely as well.
 
