@@ -158,3 +158,31 @@ Set `RestrictOutboundClipboard` to `true` in `sesman.ini` and restart xrdp-sesma
 It is possible _since v0.9.15_. Set `EnableFuseMount` to `false` in `sesman.ini` and restart xrdp-sesman. See also man sesman.ini(5).
 
 If `EnableFuseMount` is set to `false`, also drive redirection will be disabled at the same time. These cannot be controlled separately.
+
+# Support
+## Why do you offer support for Alma/Rocky Linux but not for RHEL?
+We are unable to offer direct support for RHEL, as this involves the developers of xrdp being exposed to financial risk.
+
+The *Red Hat Developer Subscriptions for Individuals* would allow us to download RHEL for free. As of 2026-01-03, the terms and conditions of this product contain the following definitions:
+
+| Definition | Meaning |
+| ------- | ---------- |
+| Individual Development Use |  means one individual working independently (with their own installation of Red Hat Software) to develop software (including open source software), perform prototyping or quality assurance testing and/or for demonstration purposes. |
+| Individual Production Use | means any use other than for Individual Development Use including, but not limited to, using the Software (a) in a production environment, (b) with live data and/or applications and/or (c) for backup instances. |
+
+Under these definitions, providing support for others to use `xrdp` counts as *Individual Production Use*.
+
+This is allowed under the T&Cs as of 2026-01-03:
+
+> The Individual Developer Subscription includes entitlements to run any combination of the Red Hat Software included in the Individual
+Developer Subscription on up to sixteen (16) Physical Nodes or Virtual Nodes for Individual Development Use and/or Individual
+Production Use. “Physical Node” means a physical system which contains or executes all or a portion of Red Hat Software
+including, without limitation, a server, work station, laptop, blade or other physical system. “Virtual Node” means an instance of
+Red Hat Software executed, in whole or in part, on a virtual machine or in a container.
+
+However:
+> If you use the Individual Developer Subscriptions for any other purposes or beyond the parameters described in these Program
+Terms, **you are in violation of Red Hat’s Enterprise Agreement and are required to pay the Subscription fees that would apply to
+such use, in addition to any and all other remedies available to Red Hat under applicable law.**
+
+The risk is that the T&Cs change, particularly around Production Use, and the developers do not notice this change.
