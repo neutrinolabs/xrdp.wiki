@@ -54,6 +54,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Alternate shell names can now be passed to startwm.sh in an environment variable for more system management control (#3624 #3642)
 * xrdpapi: Add a way to monitor connect/disconnect events (#3640 #3694)
 * Allow sessions to be distinguished based on XRDP instance_name configuration by using new policy (#3686)
+- Add support for 2.2.9.1.1.4.2 Pointer Position Update (#3714)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
