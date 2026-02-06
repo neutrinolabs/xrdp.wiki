@@ -68,6 +68,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Fix a systemd dependency ("network-online.target") #3086 
 * A problem in session list processing which could result in incorrect display assignments has been fixed (#3103)
 * A problem in GFX resizing which could lead to a SEGV in xrdp has been fixed (#3107)
+* Some code quality issues with the libxrdp notify interface which could lead to a SEGV have been addressed (#3719)
 * A problem with the US Dvorak keyboard layout has been resolved (#3081 #3112)
 * Fix a regression when the server tries to negotiate GFX when max_bpp is not high enough (#3118 #3121)
 * Fix a GFX multi-monitor screen placing issue on minimise/maximize (#3075 #3111)
