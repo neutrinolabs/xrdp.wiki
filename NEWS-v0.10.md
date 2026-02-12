@@ -17,6 +17,7 @@ None
 
 ## Bug fixes
 - Honour `pass_shell_as_env` setting only if user sets a shell (#3725)
+- We no longer try to create a NULL authentication file when using VNC over UDS (#3727)
 
 ## Internal changes
 None
