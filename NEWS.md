@@ -51,7 +51,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * TLS pre-master secrets can now be recorded for packet captures (#3616)
 * Add a `FuseRootReportMaxFree` to work around 'no free space' issues with some file managers (#3632)
 * Login screen now uses fastpath PDUs where available (#3613)
-* Alternate shell names can now be passed to startwm.sh in an environment variable for more system management control (#3624 #3642)
+* Alternate shell names can now be passed to startwm.sh in an environment variable for more system management control (#3624 #3642 #3695)
 * xrdpapi: Add a way to monitor connect/disconnect events (#3640 #3694)
 * Allow sessions to be distinguished based on XRDP instance_name configuration by using new policy (#3686)
 - Add support for 2.2.9.1.1.4.2 Pointer Position Update (#3714)
