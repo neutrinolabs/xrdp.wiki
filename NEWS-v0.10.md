@@ -16,7 +16,7 @@ None
 - Support for xorgxrdp bug fixes #249 and #342 (#3721)
 
 ## Bug fixes
-None
+- Honour `pass_shell_as_env` setting only if user sets a shell (#3725)
 
 ## Internal changes
 None
