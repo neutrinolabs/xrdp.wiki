@@ -76,7 +76,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Using 'I' in the session selection policy now works correctly (#3167 #3170)
 * A potential name buffer overflow in the redirector has been fixed [no security implications] (#3172)
 * An unnecessary licensing exchange during connection setup has been removed. This was causing problems for FIPS-compliant clients (#3132 #3143)
-* Bug #2518 which affects FIPS-compliant Enterprise installations can be addressed by using the new 'Xvnc over UDS' session type (#3452)
+* Bug #2518 which affects FIPS-compliant Enterprise installations can be addressed by using the new 'Xvnc over UDS' session type (#3452 #3726)
 * Redirector improvements. Removed some unnecessary limitations on filename lengths, and improved compatibility with FreeRDP (#3165 #3173). Special thanks to @tsz8899 for raising this and working with the team.
 * Various bugs associated with not using evdev keycode mappings are fixed (#355, #621)
 * Fix misreported cache size (#3209)
