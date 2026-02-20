@@ -126,7 +126,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * The BSD `strlcpy()` function is now used internally (#3477)
 * The `struct xrdp_client_info` is now longer shared with `xorgxrdp`. A new structure `struct xup_client_info` is provided for this purpose (#3534)
 * The -Wextra flag is added to the compilation command for gcc / clang (#3660)
-* The cppcheck option 'missingInclude' is now enabled (#3657)
+* More cppcheck options are now enabled (#3657 #3732)
 * An unnecessary include of sys/signal.h causing a compile warning on MUSL-C has been removed (#3678)
 
 ## Known issues
