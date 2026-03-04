@@ -33,25 +33,25 @@ For this version of xrdp, `$SockdirGroup` is normally set to `root`. xrdp acquir
 Where sesman is not used to manage sessions, the value of `$SockdirGroup` can be set to the runtime group of the
 xrdp process. This allows the xrdp process to access these directories directly.
 
-Within each of the per-user directories, the following socket files can be found.
+Within each of the per-user directories, the following socket files can be found. `$dname` refers to the display name (e.g. `X11-10` or `wayland-1`).
 
 Sockets are owned by `$uid`:`$SockdirGroup` with a permissions mask of 660.
 
 | File   |  Created by? | Used by? | More info  |
 |:--     | :--          | :--      | :--      |
-| `xrdpapi_$DISPLAY`                 | chansrv   | session applications | [see below](#xrdpapi_display) |
-| `xrdp_chansrv_socket_$DISPLAY`     | chansrv   | XRDP process         | [see below](#xrdp_chansrv_socket_display) |
-| `xrdp_chansrv_audio_in_socket_$DISPLAY`  | chansrv   | session pulseaudio/pipewire server | [see below](#xrdp_chansrv_audio_)  |
-| `xrdp_chansrv_audio_out_socket_$DISPLAY` | chansrv   | session pulseaudio/pipewire server | [see below](#xrdp_chansrv_audio_)  |
-| `xrdp_display_$DISPLAY`            | xorgxrdp module  | XRDP process         | [see below](#xrdp_display_display) |
-| `xrdp_disconnect_display_$DISPLAY` | xorgxrdp module  | session applications | [see below](#xrdp_disconnect_display_display) |
+| `xrdpapi_$dname`                 | chansrv   | session applications | [see below](#xrdpapi_display) |
+| `xrdp_chansrv_socket_$dname`     | chansrv   | XRDP process         | [see below](#xrdp_chansrv_socket_display) |
+| `xrdp_chansrv_audio_in_socket_$dname`  | chansrv   | session pulseaudio/pipewire server | [see below](#xrdp_chansrv_audio_)  |
+| `xrdp_chansrv_audio_out_socket_$dname` | chansrv   | session pulseaudio/pipewire server | [see below](#xrdp_chansrv_audio_)  |
+| `xrdp_display_$dname`            | xorgxrdp module  | XRDP process         | [see below](#xrdp_display_display) |
+| `xrdp_disconnect_display_$dname` | xorgxrdp module  | session applications | [see below](#xrdp_disconnect_display_display) |
 
 An up-to-date list can be found in the source file `common/xrdp_sockets.h`.
 
-## xrdpapi_$DISPLAY
+## xrdpapi_$dname
 Socket used for communicating with chansrv by libxrdpapi applications (e.g. `vrplayer`)
 
-## xrdp_chansrv_socket_$DISPLAY
+## xrdp_chansrv_socket_$dname
 This socket is connected to by the XRDP process (`xrdp(8)`). It carries virtual channel data between XRDP and chansrv.
 
 This socket is only present in the file system while chansrv is awaiting a connection from `xrdp(8)`. The listening socket is removed when `xrdp(8)` connects to prevent concurrent connections to chansrv. It is re-created when the connection to `xrdp(8)` is closed.
@@ -60,10 +60,10 @@ This socket is only present in the file system while chansrv is awaiting a conne
 These sockets are connected to by the pulseaudio server in the user's session.
 See the [pulseaudio-module-xrdp wiki](https://github.com/neutrinolabs/pulseaudio-module-xrdp/wiki) for more information on this facility.
 
-## xrdp_display_$DISPLAY
+## xrdp_display_$dname
 This socket is only present for Xorg-based sessions.
 This socket is connected to by the XRDP process. It carries RDP data between XRDP and the X server.
 
-## xrdp_disconnect_display_$DISPLAY
+## xrdp_disconnect_display_$dname
 This socket is only present for Xorg-based sessions.
 This socket can be used to disconnect a session. It is used by `xrdp-dis(1)`.
