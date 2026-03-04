@@ -128,6 +128,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * The -Wextra flag is added to the compilation command for gcc / clang (#3660)
 * More cppcheck options are now enabled (#3657 #3731 #3732)
 * An unnecessary include of sys/signal.h causing a compile warning on MUSL-C has been removed (#3678)
+* CI: Add sanitized build with UndefinedBehaviorSanitizer (#3659)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
