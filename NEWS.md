@@ -143,3 +143,4 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * `xrdp.ini` and `sesman.ini` are now dynamically substituted during the build process (it was not working as intended before) (#3187 #3189)
 * The libfuse version required is now > 3.1.0 (#3275)
 * The config subdirectory (`xrdp` part of `/etc/xrdp`) also can be configured (#3368)
+* The names of files in the sockets directory have changed to allow for Wayland support (#3729)
