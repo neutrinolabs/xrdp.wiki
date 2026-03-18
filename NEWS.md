@@ -144,3 +144,4 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * The libfuse version required is now > 3.1.0 (#3275)
 * The config subdirectory (`xrdp` part of `/etc/xrdp`) also can be configured (#3368)
 * The names of files in the sockets directory have changed to allow for Wayland support (#3729)
+* The unfinished PIV smartcard support is now disabled by default, but can be re-enabled by adding `--enable-smartcard` to the configure command. Because of possible security issues with this code, this should only be done by developers working in non-production environments (#3758)
