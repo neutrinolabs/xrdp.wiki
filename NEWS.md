@@ -109,6 +109,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Fixes a crash where a resize is attempted with drdynvc disabled (#3672 #3677)
 * Fix a possible race when creating the same directory path from different threads (#3683)
 * Allow username-affixed token to be used with RDP_AUTO_LOGON flag set in client (#3698)
+* Prevented error messages on connect related to mixed IPv4/IPv6 code (#3391)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
