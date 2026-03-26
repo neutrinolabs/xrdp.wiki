@@ -130,6 +130,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * More cppcheck options are now enabled (#3657 #3731 #3732)
 * An unnecessary include of sys/signal.h causing a compile warning on MUSL-C has been removed (#3678)
 * CI: Add sanitized build with UndefinedBehaviorSanitizer (#3659)
+* The unused Kerberos and pam_userpass authentication modules have now been removed (#3768)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
