@@ -33,7 +33,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 * Support for Colemak keyboard (#2192 #3319)
 * Add Czech keyboard (#3348 #3359)
 * Add Hungarian keyboard (#3424 #3429)
-* Add Latvian keyboards (#3511 #3518)
+* Add Latvian keyboards (#3511 #3518 #3779)
 * Add Slovenian keyboard (#3668 #3669)
 * The statvfs system call is now supported on the FUSE filesystem (#3304)
 * A path can now be specified for the chansrv log file (#3345)
