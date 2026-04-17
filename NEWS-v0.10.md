@@ -11,7 +11,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 
 ## Security fixes
 
-Thanks to @explitintel, @smittix and @hessandrew!
+Thanks to @exploitintel, @smittix and @hessandrew!
 
 - [CVE-2026-32105](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-j2jm-c596-c5q3)
 - [CVE-2026-32107](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-p5m6-7m43-pjv9)
