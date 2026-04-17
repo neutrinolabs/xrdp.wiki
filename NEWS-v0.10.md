@@ -10,6 +10,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 * The use_vsock parameter in xrdp.ini is deprecated. Use 'port=vsock://' instead.
 
 ## Security fixes
+
 Thanks to @explitintel, @smittix and @hessandrew!
 
 - [CVE-2026-32105](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-j2jm-c596-c5q3)
