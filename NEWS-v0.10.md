@@ -23,7 +23,7 @@ Thanks to @exploitintel, @smittix and @hessandrew!
 - [CVE-2026-35512](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-jg6p-7fg8-9hh6)
 
 ## New features
-- Support for xorgxrdp bug fixes #249 and #342 (#3721)
+- Support for xorgxrdp bug fixes neutrinolabs/xorgxrdp#249 and neutrinolabs/xorgxrdp#342 (#3721)
 
 ## Bug fixes
 - Honour `pass_shell_as_env` setting only if user sets a shell (#3725)
