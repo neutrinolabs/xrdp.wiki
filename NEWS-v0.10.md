@@ -19,7 +19,7 @@ None
 - regression: Fix SEGV in xrdp when running over TLS (#3793)
 
 ## Internal changes
-None
+- CI: Switch FreeBSD CI from Cirrus CI to GitHub Actions (#3800)
 
 ## Changes for users
 None
