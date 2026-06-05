@@ -12,7 +12,9 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 ## Security fixes
 
 - [CVE-2026-41521](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-v8w6-pf78-9458)
+- [CVE-2026-44178](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-hh7r-2rmq-q4g4)
 - [CVE-2026-42218](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-3wr5-fwmh-qh34)
+
 
 
 ## New features
