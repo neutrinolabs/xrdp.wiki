@@ -20,6 +20,9 @@ Configuring the xrdp server:
 * [Xvnc multi-monitor / resize support](https://github.com/neutrinolabs/xrdp/wiki/Xvnc-backend-:-Multi-monitor-and-resize-support)
 * [Using Authy/Google authenticator for 2FA with XRDP](/neutrinolabs/xrdp/wiki/Using-Authy-or-Google-Authenticator-for-2FA-with-XRDP)
 
+Other user information
+* [The xrdp-chansrv program](/neutrinolabs/xrdp/wiki/The-xrdp%E2%80%90chansrv-program)
+
 ## Supported Features
 
 * [Drive redirection features](/neutrinolabs/xrdp/wiki/Drive-redirection-features)
@@ -61,7 +64,6 @@ Project Architecture
 * SCP Sequence Diagrams ([release](/neutrinolabs/xrdp/wiki/SCP-Sequence-Diagrams), [development](/neutrinolabs/xrdp/wiki/devel-SCP-Sequence-Diagrams))
 * [Keyboard mappings](/neutrinolabs/xrdp/wiki/Keyboard-mappings)
 * libipm protocols ([release](/neutrinolabs/xrdp/wiki/libipm-protocols), [development](/neutrinolabs/xrdp/wiki/devel-libipm-protocols))
-
 
 Future direction of the project
 * [TODOs](/neutrinolabs/xrdp/wiki/XRDP-TODOs)
