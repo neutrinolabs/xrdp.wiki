@@ -17,6 +17,12 @@ You might see the following symptoms:
 3) Copy-paste operations between the server and the client will no longer work.
 4) Unicode input may no longer work.
 
+## Why does xrdp-chansrv fail?
+
+This is normally caused by a defect in `xrdp-chansrv`.
+
+Please [report any failures](/neutrinolabs/xrdp/issues/new?template=bug_report.yml) of `xrdp-chansrv` you encounter to the project. This helps to make xrdp better for everyone.
+
 ## How do I see if xrdp-chansrv is running?
 
 Query the system for the process using (for example):
