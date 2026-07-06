@@ -1,6 +1,8 @@
-# Release notes for xrdp v0.10.6.1 (2026/??/??)
+# Release notes for xrdp v0.10.6.1 (2026/07/06)
 
 ## General announcements
+
+This release fixes 9 vulnerabilities and 1 regression introduced by a vulnerability fix in the previous release.
 
 If you like xrdp, please consider sponsoring or donating to the project. We accept financial contributions through [Open Collective](https://opencollective.com/xrdp-project), and direct donations to individual developers via GitHub Sponsors are also welcome.
 
@@ -20,7 +22,6 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - [CVE-2026-55626](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-m3xx-cpc4-982r)
 - [CVE-2026-55639](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-6g36-mxcf-r3gc)
 - [CVE-2026-55645](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-3m4m-h22g-c7xx)
-
 
 ## New features
 None
