@@ -133,6 +133,7 @@ Thanks to @exploitintel, @smittix and @hessandrew!
 * Allow username-affixed token to be used with RDP_AUTO_LOGON flag set in client (#3698)
 * Prevented error messages on connect related to mixed IPv4/IPv6 code (#3391)
 * Allow username-affixed token to be used with INFO_AUTOLOGON flag set in client (#3698)
+* A problem which prevented DRDYNVC PDUs fragmented at the DRDYNVC channel level has been found and addressed. Thanks to @the-deniss for this one (#3829)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
