@@ -11,6 +11,8 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 
 
 ## Bug fixes
+- A problem which prevented DRDYNVC PDUs fragmented at the DRDYNVC channel level has been found and addressed. Thanks to @the-deniss for this one (#3831)
+
 
 
 ## Internal changes
