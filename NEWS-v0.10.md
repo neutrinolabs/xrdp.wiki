@@ -13,7 +13,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - A problem which prevented DRDYNVC PDUs fragmented at the DRDYNVC channel level has been found and addressed. Thanks to @the-deniss for this one (#3831)
 
 ## Internal changes
-- The Ulalaca module, which was suffering from a lack of development has been removed for now (#3789)
+None
 
 ## Changes for users
 None
@@ -23,6 +23,7 @@ None
 * (from v0.10.3) The config file subdirectory (`xrdp` part of `/etc/xrdp`) can now be configured (#3369)
 * (from v0.10.3) Packagers using TigerVNC to provide the Xvnc backend may wish to configure the 'Xvnc over UDS' session type as a default by using a `code=1` line in xrdp.ini. Instructions are provided in the released xrdp.ini file.
 * The unfinished PIV smartcard support is now disabled by default, but can be re-enabled by adding `--enable-smartcard` to the configure command. Because of possible security issues with this code, this should only be done by developers working in non-production environments (#3759)
+* The Ulalaca module, which was suffering from a lack of development has been removed for now (#3789)
 
 -----------------------
 
