@@ -4,6 +4,7 @@
 ## General announcements
 
 If you like xrdp, please consider sponsoring or donating to the project. We accept financial contributions through [Open Collective](https://opencollective.com/xrdp-project), and direct donations to individual developers via GitHub Sponsors are also welcome.
+- The compile-time support for rdesktop's custom microphone extension has been removed (#3860). This was disabled by default.
 
 ## Security fixes
 - [CVE-2026-69161](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-p5ww-6v77-pvqh)
