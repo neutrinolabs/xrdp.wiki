@@ -35,6 +35,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 - [CVE-2026-55645](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-3m4m-h22g-c7xx)
 - [CVE-2026-69161](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-p5ww-6v77-pvqh)
 - [CVE-2026-69169](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-hx5m-g763-j33x)
+- [CVE-2026-81171](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-m4qv-wr9r-xpjr)
 
 Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 
