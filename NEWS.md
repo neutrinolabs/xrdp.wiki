@@ -83,6 +83,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * xrdpapi: Add a way to monitor connect/disconnect events (#3640 #3694)
 * Allow sessions to be distinguished based on XRDP instance_name configuration by using new policy (#3686)
 - Add support for 2.2.9.1.1.4.2 Pointer Position Update (#3714)
+- The FreeBSD TLS certificate is now generated on first startup, to prevent issues with creating VM images with xrdp (#3873)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
