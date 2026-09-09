@@ -21,6 +21,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - Fixes RDP display channel triggers endless resize loop (#3749)
 - Fixes Regression : Black screen when using xrdp to connect to VNC server on console (#3833)
 - Refine FreeBSD specific RC script to generate keys and certificate on first startup (#3874)
+- Add Turkish Q keyboard (#3865 #3875)
 
 ## Internal changes
 None
