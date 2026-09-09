@@ -20,6 +20,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - A problem which prevented DRDYNVC PDUs fragmented at the DRDYNVC channel level has been found and addressed. Thanks to @the-deniss for this one (#3831)
 - Fixes RDP display channel triggers endless resize loop (#3749)
 - Fixes Regression : Black screen when using xrdp to connect to VNC server on console (#3833)
+- Refine FreeBSD specific RC script to generate keys and certificate on first startup (#3874)
 
 ## Internal changes
 None
