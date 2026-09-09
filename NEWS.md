@@ -163,6 +163,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * CI: Add sanitized build with UndefinedBehaviorSanitizer (#3659)
 * The unused Kerberos and pam_userpass authentication modules have now been removed (#3768)
 * CI: Switch FreeBSD CI from Cirrus CI to GitHub Actions (#3798)
+- Refine FreeBSD specific RC script to generate keys and certificate on first startup (#3873)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
