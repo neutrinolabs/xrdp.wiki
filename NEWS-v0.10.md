@@ -32,8 +32,10 @@ None
 * (from v0.10.3) The `--enable-utmp` needs to be added to enable UTMP support.
 * (from v0.10.3) The config file subdirectory (`xrdp` part of `/etc/xrdp`) can now be configured (#3369)
 * (from v0.10.3) Packagers using TigerVNC to provide the Xvnc backend may wish to configure the 'Xvnc over UDS' session type as a default by using a `code=1` line in xrdp.ini. Instructions are provided in the released xrdp.ini file.
-* The unfinished PIV smartcard support is now disabled by default, but can be re-enabled by adding `--enable-smartcard` to the configure command. Because of possible security issues with this code, this should only be done by developers working in non-production environments (#3759)
-* The Ulalaca module, which was suffering from a lack of development has been removed for now (#3789)
+* (from v0.10.6) The unfinished PIV smartcard support is now disabled by default, but can be re-enabled by adding `--enable-smartcard` to the configure command. Because of possible security issues with this code, this should only be done by developers working in non-production environments (#3759)
+* (from v0.10.7) The Ulalaca module, which was suffering from a lack of development has been removed for now (#3789)
+* (from v0.10.7) The FreeBSD TLS certificate is now generated on first startup, to prevent issues with creating VM images with xrdp (#3874)
+
 
 -----------------------
 
