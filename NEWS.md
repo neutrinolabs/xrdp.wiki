@@ -63,6 +63,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * Add Hungarian keyboard (#3424 #3429)
 * Add Latvian keyboards (#3511 #3518 #3779)
 * Add Slovenian keyboard (#3668 #3669)
+* Add Turkish Q keyboard (#3865 #3872)
 * The statvfs system call is now supported on the FUSE filesystem (#3304)
 * A path can now be specified for the chansrv log file (#3345)
 * The number of threads assigned to the x264 encoder can now be configured (#3366 #3368)
@@ -83,7 +84,6 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * xrdpapi: Add a way to monitor connect/disconnect events (#3640 #3694)
 * Allow sessions to be distinguished based on XRDP instance_name configuration by using new policy (#3686)
 - Add support for 2.2.9.1.1.4.2 Pointer Position Update (#3714)
-- The FreeBSD TLS certificate is now generated on first startup, to prevent issues with creating VM images with xrdp (#3873)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
@@ -181,3 +181,4 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * The config subdirectory (`xrdp` part of `/etc/xrdp`) also can be configured (#3368)
 * The names of files in the sockets directory have changed to allow for Wayland support (#3729)
 * The unfinished PIV smartcard support is now disabled by default, but can be re-enabled by adding `--enable-smartcard` to the configure command. Because of possible security issues with this code, this should only be done by developers working in non-production environments (#3758)
+* The FreeBSD TLS certificate is now generated on first startup, to prevent issues with creating VM images with xrdp (#3873)
