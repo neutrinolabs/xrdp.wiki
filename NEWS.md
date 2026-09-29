@@ -76,6 +76,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * The VNC back-end interface now understands RFB versions 3.7 and 3.8, in addition to version 3.3 (#3460)
 * When running as a Hyper-V VM, additional security features can be provided by setting the `vmconnect` parameter in xrdp.ini. Thanks to @gpotter2 for this great feature (#3514)
 * Connecting to a session managed by sesman now closes other connections to that session (#3543 #3567)
+* The connection close status is now correctly reported to the client (#3890)
 * VNC module now supports forwarded resize requests (#3592)
 * TLS pre-master secrets can now be recorded for packet captures (#3616)
 * Add a `FuseRootReportMaxFree` to work around 'no free space' issues with some file managers (#3632)
