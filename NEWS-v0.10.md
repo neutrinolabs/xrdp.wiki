@@ -25,7 +25,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - Invalidate stale pointer bookkeeping on cache reset (#3879)
 
 ## Internal changes
-None
+-The BSD explicit_bzero() call is now available on all platforms (#3894)
 
 ## Changes for users
 None
