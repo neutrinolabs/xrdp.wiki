@@ -11,6 +11,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
   * Sessions started by the xrdp-sesrun command do not have a FROM address.
 - The `use_vsock` parameter in xrdp.ini is deprecated. Use 'port=vsock://' instead.
 - The compile-time support for rdesktop's custom microphone extension has been removed (#3857). This was disabled by default.
+- A new login UI using LVGL is available in this release (#3876)
 
 ## Security fixes
 - Unauthenticated RDP security scan finding / partial auth bypass (no CVE). Thanks to @txtdawg for reporting this.
