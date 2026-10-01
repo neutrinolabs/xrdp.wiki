@@ -23,9 +23,10 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - Refine FreeBSD specific RC script to generate keys and certificate on first startup (#3874)
 - Add Turkish Q keyboard (#3865 #3875)
 - Invalidate stale pointer bookkeeping on cache reset (#3879)
+- imlib2 version 1.12.7 is now supported (#3881)
 
 ## Internal changes
--The BSD explicit_bzero() call is now available on all platforms (#3894)
+- The BSD explicit_bzero() call is now available on all platforms (#3894)
 
 ## Changes for users
 None
