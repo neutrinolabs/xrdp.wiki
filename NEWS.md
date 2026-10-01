@@ -144,6 +144,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * Allow username-affixed token to be used with INFO_AUTOLOGON flag set in client (#3698)
 * A problem which prevented DRDYNVC PDUs fragmented at the DRDYNVC channel level has been found and addressed. Thanks to @the-deniss for this one (#3829)
 * Invalidate stale pointer bookkeeping on cache reset (#3878)
+* imlib2 version 1.12.7 is now supported (#3880)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
