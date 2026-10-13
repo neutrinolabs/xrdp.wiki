@@ -146,6 +146,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * A problem which prevented DRDYNVC PDUs fragmented at the DRDYNVC channel level has been found and addressed. Thanks to @the-deniss for this one (#3829)
 * Invalidate stale pointer bookkeeping on cache reset (#3878)
 * imlib2 version 1.12.7 is now supported (#3880)
+* xrdp can now read sesman's ListenPort properly (#3902)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
