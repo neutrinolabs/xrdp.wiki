@@ -24,6 +24,8 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - Add Turkish Q keyboard (#3865 #3875)
 - Invalidate stale pointer bookkeeping on cache reset (#3879)
 - imlib2 version 1.12.7 is now supported (#3881)
+- xrdp can now read sesman's ListenPort properly (#3908)
+
 
 ## Internal changes
 - The BSD explicit_bzero() call is now available on all platforms (#3894)
