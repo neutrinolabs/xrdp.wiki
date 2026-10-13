@@ -148,6 +148,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * Invalidate stale pointer bookkeeping on cache reset (#3878)
 * imlib2 version 1.12.7 is now supported (#3880)
 * xrdp can now read sesman's ListenPort properly (#3902)
+* a monitor layout change at the same bounding box is a resize (#3907)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
