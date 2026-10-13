@@ -25,6 +25,8 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - Invalidate stale pointer bookkeeping on cache reset (#3879)
 - imlib2 version 1.12.7 is now supported (#3881)
 - xrdp can now read sesman's ListenPort properly (#3908)
+- a monitor layout change at the same bounding box is a resize (#3909)
+
 
 
 ## Internal changes
