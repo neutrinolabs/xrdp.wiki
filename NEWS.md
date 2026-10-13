@@ -86,6 +86,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * xrdpapi: Add a way to monitor connect/disconnect events (#3640 #3694)
 * Allow sessions to be distinguished based on XRDP instance_name configuration by using new policy (#3686)
 - Add support for 2.2.9.1.1.4.2 Pointer Position Update (#3714)
+- A session is now told the codec a client has connected with via the `XRDP_SESSION_CODEC`environent variable (#3903)
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#2942)
