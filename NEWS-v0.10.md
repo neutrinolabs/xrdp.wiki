@@ -31,6 +31,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 
 ## Internal changes
 - The BSD explicit_bzero() call is now available on all platforms (#3894)
+* CI removes snap from Ubuntu runners before installing updates (#3926)
 
 ## Changes for users
 None
