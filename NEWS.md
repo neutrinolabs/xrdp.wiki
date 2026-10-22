@@ -159,6 +159,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * Compiler option `-Wmissing-prototypes` is now enabled for gcc and clang (#2829)
 * FreeBSD CI bumped to 14.4/15.1 (#3104 #3428 #3684 #3798 #3905)
 * CI version updates : cppcheck to v2.20.0 and astyle to 3.4.14 (#3037 #3291 #3312 #3439 #3572 #3700 #3743)
+* CI removes snap from Ubuntu runners before installing updates (#3925)
 * (librfxcodec) Remove use of __m128i_u (neutrinolabs/rfxcodec#69)
 * Add coverity scan (#3059)
 * Remove xrdp_sec_in_mcs_data() function (#3263)
