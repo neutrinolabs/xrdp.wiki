@@ -174,6 +174,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * CI: Switch FreeBSD CI from Cirrus CI to GitHub Actions (#3798)
 - Refine FreeBSD specific RC script to generate keys and certificate on first startup (#3873)
 -The BSD explicit_bzero() call is now available on all platforms (#3892)
+- The unused back-end module libmc.so has been removed (#3921)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
