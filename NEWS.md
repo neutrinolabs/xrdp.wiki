@@ -177,6 +177,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 - The BSD explicit_bzero() call is now available on all platforms (#3892)
 - The unused back-end module libmc.so has been removed (#3921)
 - Incorrect alpha data is no longer sent when the planar codec is used (#3869 #3951)
+- xup now validates everything received from the display backend (#3935)
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
