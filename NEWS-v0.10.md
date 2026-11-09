@@ -15,7 +15,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - [CVE-2026-81171](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-m4qv-wr9r-xpjr)
 
 ## New features
-- GFX resizing has been simplified and made standard compliant (#3834 #3950)
+- GFX resizing has been simplified and made standards compliant (#3834 #3950)
 
 ## Bug fixes
 - A problem which prevented DRDYNVC PDUs fragmented at the DRDYNVC channel level has been found and addressed. Thanks to @the-deniss for this one (#3831)
@@ -27,8 +27,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - imlib2 version 1.12.7 is now supported (#3881)
 - xrdp can now read sesman's ListenPort properly (#3908)
 - a monitor layout change at the same bounding box is a resize (#3909)
-
-
+- Failed connection to VNC sessions because of resize race condition (#3946 #3953)
 
 ## Internal changes
 - The BSD explicit_bzero() call is now available on all platforms (#3894)
