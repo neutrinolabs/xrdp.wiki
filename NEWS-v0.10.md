@@ -15,6 +15,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - [CVE-2026-81171](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-m4qv-wr9r-xpjr)
 
 ## New features
+- GFX resizing has been simplified and made standard compliant (#3834 #3950)
 
 ## Bug fixes
 - A problem which prevented DRDYNVC PDUs fragmented at the DRDYNVC channel level has been found and addressed. Thanks to @the-deniss for this one (#3831)
