@@ -149,6 +149,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * imlib2 version 1.12.7 is now supported (#3880)
 * xrdp can now read sesman's ListenPort properly (#3902)
 * a monitor layout change at the same bounding box is a resize (#3907)
+* Failed connection to VNC sessions because of resize race condition (#3946 #3947)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
