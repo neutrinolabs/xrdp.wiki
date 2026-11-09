@@ -28,6 +28,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - xrdp can now read sesman's ListenPort properly (#3908)
 - a monitor layout change at the same bounding box is a resize (#3909)
 - Failed connection to VNC sessions because of resize race condition (#3946 #3953)
+- Incorrect alpha data is no longer sent when the planar codec is used (#3869 #3951)
 
 ## Internal changes
 - The BSD explicit_bzero() call is now available on all platforms (#3894)
