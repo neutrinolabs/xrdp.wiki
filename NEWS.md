@@ -12,7 +12,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 - The `use_vsock` parameter in xrdp.ini is deprecated. Use 'port=vsock://' instead.
 - The compile-time support for rdesktop's custom microphone extension has been removed (#3857). This was disabled by default.
 - A new login UI using LVGL is available in this release (#3876)
-- The xrdp process will no longer run as root, due to the attack surface it presents to the network. Either start xrdp as non-root, or configure `runtime_user` and `runtime_group` in xrdp.ini to provide a suitable user.
+- The xrdp process will no longer run as root, due to the attack surface it presents to the network. Either create the unprivileged user:group xrdp:xrdp, or set suitable defaults for `runtime_user` and `runtime_group` in xrdp.ini.
 
 ## Security fixes
 - Unauthenticated RDP security scan finding / partial auth bypass (no CVE). Thanks to @txtdawg for reporting this.
@@ -196,4 +196,4 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * The names of files in the sockets directory have changed to allow for Wayland support (#3729)
 * The unfinished PIV smartcard support is now disabled by default, but can be re-enabled by adding `--enable-smartcard` to the configure command. Because of possible security issues with this code, this should only be done by developers working in non-production environments (#3758)
 * The FreeBSD TLS certificate is now generated on first startup, to prevent issues with creating VM images with xrdp (#3873)
-* It may be necessary during package installation to create a non-privileged user and group (e.g. xrdp:xrdp) to run the xrdp daemon under.
+* The xrdp daemon can no longer run as root. During package installation, create the non-privileged user and group (e.g. xrdp:xrdp) to run the xrdp daemon under, or make other arrangements to achieve this (#3933)
