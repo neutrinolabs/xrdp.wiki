@@ -30,6 +30,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - a monitor layout change at the same bounding box is a resize (#3909)
 - Failed connection to VNC sessions because of resize race condition (#3946 #3953)
 - Incorrect alpha data is no longer sent when the planar codec is used (#3869 #3951)
+- A non-standard padding value for PDUs in FIPS mode from Windows client is now accepted (#3963). This prevented Windows FIPS mode clients from connecting properly in v0.10.6.1.
 
 ## Internal changes
 - The BSD explicit_bzero() call is now available on all platforms (#3894)
