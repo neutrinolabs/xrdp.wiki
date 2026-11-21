@@ -8,6 +8,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - **The xrdp process will no longer run as root, due to the attack surface it presents to the network** (#3957). This is a breaking change which was not present in v0.10.6.1. The change is a defensive measure forced by the large number of security vulnerabilities being identified by automated tools. Either create the unprivileged user:group `xrdp:xrdp`, or set suitable defaults for `runtime_user` and `runtime_group` in `xrdp.ini`.
 
 ## Security fixes
+- The checking of messages between xorgxrdp and xup has been generally tightened (#3972)
 - [CVE-2026-69161](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-p5ww-6v77-pvqh)
 - [CVE-2026-69169](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-hx5m-g763-j33x)
 - [CVE-2026-79928](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-72g7-fgfh-fc89)
