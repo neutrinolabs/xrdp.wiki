@@ -71,7 +71,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - xrdp can now read sesman's ListenPort properly (#3908)
 - a monitor layout change at the same bounding box is a resize (#3909)
 - Failed connection to VNC sessions because of resize race condition (#3946 #3953)
-- Incorrect alpha data is no longer sent when the planar codec is used (#3869 #3951)
+- Incorrect alpha data is no longer sent when the planar codec is used (#3869 #3952)
 - A non-standard padding value for PDUs in FIPS mode from Windows client is now accepted (#3963). This prevented Windows FIPS mode clients from connecting properly in v0.10.6.1.
 - A regression on files opened with O_TRUNC in the FUSE filesystem has been fixed (#3971)
 
@@ -80,6 +80,11 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - The BSD explicit_bzero() call is now available on all platforms (#3894)
 - CI removes snap from Ubuntu runners before installing updates (#3926)
 - Various Coverity warnings have been addressed (#3928)
+- Some minor hardening fixes have been backported from devel (#3842)
+- An interface to allocate non-paged memory has been aded (#3924)
+- vsock errors are logged as errors rather than debug messages (#3853)
+- Incoming chunks on channels are now handled by a common module (#3838 #3847)
+- the BSD strlcpy() function is now available on all platforms (#3832)
 
 ## Changes for users
 None
