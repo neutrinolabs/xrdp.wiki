@@ -74,6 +74,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - Incorrect alpha data is no longer sent when the planar codec is used (#3869 #3952)
 - A non-standard padding value for PDUs in FIPS mode from Windows client is now accepted (#3963). This prevented Windows FIPS mode clients from connecting properly in v0.10.6.1.
 - A regression on files opened with O_TRUNC in the FUSE filesystem has been fixed (#3971)
+- Salted MAC support has been added to the fix for [CVE-2026-32105](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-j2jm-c596-c5q3) which allows some older clients to connect again (#3979)
 
 
 ## Internal changes
@@ -85,6 +86,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - vsock errors are logged as errors rather than debug messages (#3853)
 - Incoming chunks on channels are now handled by a common module (#3838 #3847)
 - the BSD strlcpy() function is now available on all platforms (#3832)
+- The EGFX test suite has been expanded (#3978)
 
 ## Changes for users
 None
