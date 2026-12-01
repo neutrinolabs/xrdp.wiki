@@ -19,7 +19,7 @@ https://github.com/neutrinolabs/xrdp/wiki/NEWS-v0.10#branch-v010
 - If the machine is configured in FIPS mode, classic RDP security will not be negotiated (#3455)
 - [CVE-2025-68670: Improper bounds checking of domain string length leads to Stack-based Buffer Overflow](https://nvd.nist.gov/vuln/detail/CVE-2025-68670)
 - The checking of messages between xorgxrdp and xup has been generally tightened (no CVE) (#3935, #3961)
-- [CVE-2026-32105](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-j2jm-c596-c5q3)
+- [CVE-2026-32105](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-j2jm-c596-c5q3) (see also #3975)
 - [CVE-2026-32107](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-p5m6-7m43-pjv9)
 - [CVE-2026-32623](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-phw3-qp59-x2v4)
 - [CVE-2026-32624](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-7q2g-6fjr-h6pp)
@@ -181,6 +181,12 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 - The unused back-end module libmc.so has been removed (#3921)
 - Incorrect alpha data is no longer sent when the planar codec is used (#3869 #3951)
 - xup now validates everything received from the display backend (#3935)
+- Minor hardening fixes (#3837)
+- An interface to allocate non-paged memory has been added (#3923)
+- vsock errors are logged as errors rather than debug messages (#3852)
+- Incoming chunks on channels are now handled by a common module (#3839 #3845)
+- The EGFX test suite has been expanded (#3970)
+
 
 ## Known issues
 * On-the-fly resolution change with the Microsoft Store version of Remote Desktop client sometimes crashes on connect (#1869)
