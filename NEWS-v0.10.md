@@ -53,6 +53,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - [CVE-2026-81170](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-8h29-j5f6-f5j2)
 - [CVE-2026-81171](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-m4qv-wr9r-xpjr)
 - [GHSA-3rww-h298-82rx](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-3rww-h298-82rx)
+- [GHSA-4f65-7399-xj6j](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-4f65-7399-xj6j)
 - [GHSA-6w94-9fjm-2x39](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-6w94-9fjm-2x39)
 - [GHSA-8cr2-vv4g-h23f](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-8cr2-vv4g-h23f)
 
