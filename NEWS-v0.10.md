@@ -5,7 +5,7 @@
 
 If you like xrdp, please consider sponsoring or donating to the project. We accept financial contributions through [Open Collective](https://opencollective.com/xrdp-project), and direct donations to individual developers via GitHub Sponsors are also welcome.
 - The compile-time support for rdesktop's custom microphone extension has been removed (#3860). This was disabled by default.
-- **The xrdp process will no longer run as root, due to the attack surface it presents to the network** (#3957). This is a breaking change which was not present in v0.10.6.1. The change is a defensive measure forced by the large number of security vulnerabilities being identified by automated tools. Either create the unprivileged user:group `xrdp:xrdp`, or set suitable defaults for `runtime_user` and `runtime_group` in `xrdp.ini`.
+- **The xrdp process will no longer run as root, due to the attack surface it presents to the network** (#3957 #3959). This is a breaking change which was not present in v0.10.6.1. The change is a defensive measure forced by the large number of security vulnerabilities being identified by automated tools. Either create the unprivileged user:group `xrdp:xrdp`, or set suitable defaults for `runtime_user` and `runtime_group` in `xrdp.ini`.
 
 ## Security fixes
 - The checking of messages between xorgxrdp and xup has been generally tightened (#3972)
