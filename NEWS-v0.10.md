@@ -9,6 +9,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 
 ## Security fixes
 - The checking of messages between xorgxrdp and xup has been generally tightened (#3972)
+- Some cryptographic material is now cleared from the stack when running classic RDP security (#3983)
 - [CVE-2026-54667](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-gg96-2xx4-74mq)
 - [CVE-2026-54669](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-4c86-mwc9-88c2)
 - [CVE-2026-69161](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-p5ww-6v77-pvqh)
