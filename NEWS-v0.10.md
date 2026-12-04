@@ -1,9 +1,12 @@
-
 # Release notes for xrdp v0.10.7 (2026/12/04)
 
 ## General announcements
 
 If you like xrdp, please consider sponsoring or donating to the project. We accept financial contributions through [Open Collective](https://opencollective.com/xrdp-project), and direct donations to individual developers via GitHub Sponsors are also welcome.
+
+### Breaking changes
+To improve security, this release removes unused and potentially vulnerable code and applies the principle of least privilege. This results in the following breaking changes:
+
 - The compile-time support for rdesktop's custom microphone extension has been removed (#3860). This was disabled by default.
 - **The xrdp process will no longer run as root, due to the attack surface it presents to the network** (#3957 #3959). This is a breaking change which was not present in v0.10.6.1. The change is a defensive measure forced by the large number of security vulnerabilities being identified by automated tools. Either create the unprivileged user:group `xrdp:xrdp`, or set suitable defaults for `runtime_user` and `runtime_group` in `xrdp.ini`.
 
@@ -88,6 +91,7 @@ If you like xrdp, please consider sponsoring or donating to the project. We acce
 - Incoming chunks on channels are now handled by a common module (#3838 #3847)
 - the BSD strlcpy() function is now available on all platforms (#3832)
 - The EGFX test suite has been expanded (#3978)
+- Add install instructions for openSUSE to the README (#3983)
 
 ## Changes for users
 None
