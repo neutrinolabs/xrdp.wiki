@@ -1,4 +1,4 @@
-# Release notes for xrdp v0.x.y (YYYY/MM/DD)
+# Release notes for xrdp v0.10.8 (YYYY/MM/DD)
 
 ## General announcements
 
@@ -11,7 +11,8 @@ None
 None
 
 ## Bug fixes
-None
+
+- Switch FreeBSD's snakeoil certificate to P-384 (#3989⁠)
 
 ## Internal changes
 None
