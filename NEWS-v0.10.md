@@ -1,3 +1,35 @@
+# Release notes for xrdp v0.x.y (YYYY/MM/DD)
+
+## General announcements
+
+Please consider sponsoring or making a donation to the project if you like xrdp. We accept financial contributions via [Open Collective](https://opencollective.com/xrdp-project). Direct donations to each developer via GitHub Sponsors are also welcomed.
+
+## Security fixes
+None
+
+## New features
+None
+
+## Bug fixes
+None
+
+## Internal changes
+None
+
+## Changes for users
+None
+
+## Changes for packagers or developers
+* (from v0.10.3) The `--enable-utmp` needs to be added to enable UTMP support.
+* (from v0.10.3) The config file subdirectory (`xrdp` part of `/etc/xrdp`) can now be configured (#3369)
+* (from v0.10.3) Packagers using TigerVNC to provide the Xvnc backend may wish to configure the 'Xvnc over UDS' session type as a default by using a `code=1` line in xrdp.ini. Instructions are provided in the released xrdp.ini file.
+* (from v0.10.6) The unfinished PIV smartcard support is now disabled by default, but can be re-enabled by adding `--enable-smartcard` to the configure command. Because of possible security issues with this code, this should only be done by developers working in non-production environments (#3759)
+* (from v0.10.7) The Ulalaca module, which was suffering from a lack of development, has been removed for now (#3789)
+* (from v0.10.7) The FreeBSD TLS certificate is now generated on first startup, to prevent issues with creating VM images with xrdp (#3874)
+* (from v0.10.7) **Breaking change**. The xrdp daemon can no longer run as root. During package installation, create the non-privileged user and group (e.g. xrdp:xrdp) to run the xrdp daemon under, or make other arrangements to achieve this (#3957)
+
+-----------------------
+
 # Release notes for xrdp v0.10.7 (2026/12/04)
 
 ## General announcements
