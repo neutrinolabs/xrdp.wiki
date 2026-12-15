@@ -154,6 +154,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * a monitor layout change at the same bounding box is a resize (#3907)
 * Failed connection to VNC sessions because of resize race condition (#3946 #3947)
 * A regression on files opened with O_TRUNC in the FUSE filesystem has been fixed (#3969)
+* A rounding error with log timestamps has been fixed (#3994)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
