@@ -93,6 +93,7 @@ To improve security, this release removes unused and potentially vulnerable code
 - [GHSA-4f65-7399-xj6j](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-4f65-7399-xj6j)
 - [GHSA-6w94-9fjm-2x39](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-6w94-9fjm-2x39)
 - [GHSA-8cr2-vv4g-h23f](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-8cr2-vv4g-h23f)
+- [GHSA-q78h-v6gv-p36p](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-q78h-v6gv-p36p)
 
 ## New features
 - GFX resizing has been simplified and made standards compliant (#3834 #3950)
