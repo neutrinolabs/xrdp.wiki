@@ -24,6 +24,7 @@ None
 ## Bug fixes
 - Switch FreeBSD's snakeoil certificate to P-384 (#3989⁠)
 - A rounding error with log timestamps has been fixed (#4007)
+- A way to build Arch packages on system with low nonpaged quotas has been provided (#4013)
 
 ## Internal changes
 - Skip an out-of-spec strlcpy() call when validating a chansrv path (#3990)
