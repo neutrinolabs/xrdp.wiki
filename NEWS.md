@@ -155,6 +155,7 @@ Thanks to @exploitintel, @smittix, @hessandrew and @the-deniss!
 * Failed connection to VNC sessions because of resize race condition (#3946 #3947)
 * A regression on files opened with O_TRUNC in the FUSE filesystem has been fixed (#3969)
 * A rounding error with log timestamps has been fixed (#3994)
+* No attempt is now made to start an X11 session when one is not available (#3889)
 
 ## Internal changes
 * Remove tcutils channel from xrdp.ini which was already removed in #1943 (#2970)
