@@ -16,6 +16,7 @@ Please consider sponsoring or making a donation to the project if you like xrdp.
 - [GHSA-949j-3xv3-cm65](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-949j-3xv3-cm65)
 - [GHSA-46hm-8p7r-ghrm](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-46hm-8p7r-ghrm)
 - [GHSA-87xq-x5c7-v2qh](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-87xq-x5c7-v2qh)
+- [GHSA-4mhr-p8p6-mh9h](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-4mhr-p8p6-mh9h)
 - [GHSA-q78h-v6gv-p36p](https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-q78h-v6gv-p36p) (the fix in 0.10.7 was incomplete)
 
 ## New features
