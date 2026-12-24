@@ -30,6 +30,7 @@ None
 
 ## Internal changes
 - Skip an out-of-spec strlcpy() call when validating a chansrv path (#3990)
+- Address some Coverity warnings (#3993)
 
 ## Changes for users
 None
